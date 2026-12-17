@@ -1,0 +1,3 @@
+datasets/manifests/*.csv -text
+datasets/splits/*.txt -text
+*.gz binary

@@ -1,0 +1,25 @@
+{
+  "experiment_id": "yolov5n_rgb",
+  "status": "completed",
+  "best_epoch": 48,
+  "completed_epochs": 50,
+  "best_checkpoint_sha256": "96b05aa602ca648beec24435389fda5a277e15f904d8217171eb389905a3f366",
+  "dataset_fingerprint": "7036460215153fdd05c7a899f6ac11da73de3b57ba133c685a461e379862d3db",
+  "best_validation_metrics": {
+    "map": 0.7606478333473206,
+    "map_50": 0.9899365901947021,
+    "map_75": 0.9312864542007446,
+    "map_small": -1.0,
+    "map_medium": -1.0,
+    "map_large": 0.7607622742652893,
+    "mar_1": 0.8153043389320374,
+    "mar_10": 0.8154782652854919,
+    "mar_100": 0.8156521916389465,
+    "mar_small": -1.0,
+    "mar_medium": -1.0,
+    "mar_large": 0.8156521916389465,
+    "map_per_class": -1.0,
+    "mar_100_per_class": -1.0,
+    "classes": 1
+  }
+}

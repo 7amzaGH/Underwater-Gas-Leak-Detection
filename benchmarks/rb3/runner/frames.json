@@ -1,0 +1,3632 @@
+[
+  {
+    "dataset": "Laboratory",
+    "frame": "001741",
+    "phase": "warmup",
+    "iteration": 1,
+    "image": "001741.jpg",
+    "rgb_sha256": "9eb15d985fc2aae1a402a551f61a4cb67a96aa568696159c9b2173605fd292b0",
+    "sha256": "7f175b38429023a7ac911de607d4eb559288d98541b70dd067ffaed9b1623cc9",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006820",
+    "phase": "warmup",
+    "iteration": 2,
+    "image": "006820.jpg",
+    "rgb_sha256": "baac748bb71917212ab70cbc05e231669f7695926830c3d8d51315cc38bd6a07",
+    "sha256": "f4987edf81bcc0653624d19c3d6931aca8378b55b5335397484717eb61539335",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001823",
+    "phase": "warmup",
+    "iteration": 3,
+    "image": "001823.jpg",
+    "rgb_sha256": "41e31af646c31c8dd3c581ae9c5519c368ec19b93cb1805e2fc3a32c4aaa2d73",
+    "sha256": "7f2a723981628965d77426fc455cc7c0ab25bd3171861e5b4fa53fae325e3039",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "008601",
+    "phase": "warmup",
+    "iteration": 4,
+    "image": "008601.jpg",
+    "rgb_sha256": "5e2c532669c9a018c3d0cc0decaa8608c99fa6a86a9950dbfde212bcef4cb5fd",
+    "sha256": "c4cb81bf1f883f261be7cce7c2c7090a6632b37e7168f20ace5b344e50f28cec",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007381",
+    "phase": "warmup",
+    "iteration": 5,
+    "image": "007381.jpg",
+    "rgb_sha256": "eb7bf83127e69887b79d15e01a02cb783e6550fc3e7ec7f0f5aef6fd44e48485",
+    "sha256": "5cbac90652e24bba673ab1dc1d78912d633529bd853c8ee2f4b49f776ffbb334",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004616",
+    "phase": "warmup",
+    "iteration": 6,
+    "image": "004616.jpg",
+    "rgb_sha256": "572490dc8f76f146288fcd6938a036c2e4359be895580a76987c75524729655b",
+    "sha256": "d588d520e5c533fb1f13fa3675d1dd572b071805cc0aee7c733071885eb2a992",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006386",
+    "phase": "warmup",
+    "iteration": 7,
+    "image": "006386.jpg",
+    "rgb_sha256": "b1185ed2ab008f33bb9d993ac700155f88040c64b2c6e96f97080b169ae29b37",
+    "sha256": "520aa1a28f29ffecf69efc3365e71c8acc77833060be3fed7834dc97adee7536",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000715",
+    "phase": "warmup",
+    "iteration": 8,
+    "image": "000715.jpg",
+    "rgb_sha256": "97e4befbf2bfcf793f45327ec2630403cf7f4a2852cc644d66624841d0fee056",
+    "sha256": "e4c221564c20abcdc777328f34ba35004fbbb349d65ee7096fa46ac942e058ef",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004216",
+    "phase": "warmup",
+    "iteration": 9,
+    "image": "004216.jpg",
+    "rgb_sha256": "1ba2d5f79bfe82596a28ec322fccfda373d985d6cfa120dacaad4f4ee1747f5f",
+    "sha256": "70fc488435df35461c68a34110f78617814c98725646b538b86f8abcfa9d88fb",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004190",
+    "phase": "warmup",
+    "iteration": 10,
+    "image": "004190.jpg",
+    "rgb_sha256": "2bf045f2cd4df9326aee3ad3b8c6f9ea9e35b827b54a6e5b6db0f3b980c4202a",
+    "sha256": "cb4c98ca56f428fb8b2e9b43b9908aceda52a5618f1c8ebd8a6eb209dbc83adf",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006381",
+    "phase": "warmup",
+    "iteration": 11,
+    "image": "006381.jpg",
+    "rgb_sha256": "ee69d703337e7f99b3adfa8c708e4b4299b5f0588717178d637f9516ebb7879b",
+    "sha256": "dac3a8c9dba843d3ea3447e0f63a1273fc8db675686937d769a850a6e004f54b",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005083",
+    "phase": "warmup",
+    "iteration": 12,
+    "image": "005083.jpg",
+    "rgb_sha256": "6c9860d55c1c9d39f3ce0be3d0977f743535506e02c4c3a33109640554aba403",
+    "sha256": "4efa789c926534573236a13545dfa347a5e71a40ca4c3cbcd9492b6250b569ce",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005723",
+    "phase": "warmup",
+    "iteration": 13,
+    "image": "005723.jpg",
+    "rgb_sha256": "25f8f94c6068f050e4f670c161f28c09a268abfcdf5fff3ada25458695191f52",
+    "sha256": "783f0b62492ea8a7cb5ab68d0cc9964ac996059f39ee09bfe2885f1369c839a6",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002821",
+    "phase": "warmup",
+    "iteration": 14,
+    "image": "002821.jpg",
+    "rgb_sha256": "8b9f05d9d9f866d5a8aeaa8e9c868e5efc8577b045e1a069ec8c0c3d91b8cb8f",
+    "sha256": "7c7757e802f48decdb581737ad884ba08071f50ebb1210f339b1c837b54a18b7",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005960",
+    "phase": "warmup",
+    "iteration": 15,
+    "image": "005960.jpg",
+    "rgb_sha256": "9d0efa1fe50f7772b3465c109a9fc852db83ebf3648e72fc50c338ba69dc1b32",
+    "sha256": "48205500c4169bf3e4d0c555b7d5850adbfbb6ed025693e5146af8152ad7a57c",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000148",
+    "phase": "warmup",
+    "iteration": 16,
+    "image": "000148.jpg",
+    "rgb_sha256": "d58fa62718c953b577d12eaf2fa8fe571caba0ca960600dc1fa15e033dd4887f",
+    "sha256": "6c7e1b892c096259d4f1120a751ca6f87e31974898fd208b89bed701aa7193ca",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007852",
+    "phase": "warmup",
+    "iteration": 17,
+    "image": "007852.jpg",
+    "rgb_sha256": "a01ea1f493d4baec09aece681630b89f5c7639e064dd752114c1a4203af4299f",
+    "sha256": "ed5f0d50f29cbcbe7f360111768a3c2c7847a59965b90f7100f16befd2f2e436",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001300",
+    "phase": "warmup",
+    "iteration": 18,
+    "image": "001300.jpg",
+    "rgb_sha256": "de96d4b07674fa6281ddc1c2a277f3489bba9662c987ef180035107fbb8ee99d",
+    "sha256": "1429dd6cfdf25a0d58b7358085d849a5a2958a0428e78739b8644f063dcdc822",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007394",
+    "phase": "warmup",
+    "iteration": 19,
+    "image": "007394.jpg",
+    "rgb_sha256": "15a865bec417540e2521dbb80a2a2d56cb9a30937461ad8744f8565d031f2606",
+    "sha256": "57982a1cc1530597eba5ba33ba6a5c115abeb650db35aabe651ef0450f7132f2",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005822",
+    "phase": "warmup",
+    "iteration": 20,
+    "image": "005822.jpg",
+    "rgb_sha256": "8345fd71b1aceeee10cc8d06e98179dbc884022154df5d9aa9928b181ac02291",
+    "sha256": "c8982839b330e1c4fb07af2298c8c661085351c3eb30b1e38d43ace4e87dafed",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001038",
+    "phase": "measured",
+    "iteration": 1,
+    "image": "001038.jpg",
+    "rgb_sha256": "1b4e2c7a472140527e0c305a01cb57f12886e85434536ccc2a85e911bb4009d8",
+    "sha256": "edd1d841bd8e0f7d1b82aa6b3e6ed3ac05f7081a0ac5d202b419fc416b3c2a84",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003229",
+    "phase": "measured",
+    "iteration": 2,
+    "image": "003229.jpg",
+    "rgb_sha256": "bc3e9f8e789a06c20c8ef8e32a24a1b20d1326baf6990c606d5e1f67b5cd128b",
+    "sha256": "3fe285d5975d05f9685bd903cfed237eb413c64f55d0d91f9cb3128271b93288",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002228",
+    "phase": "measured",
+    "iteration": 3,
+    "image": "002228.jpg",
+    "rgb_sha256": "78b6efc5427ea33a4e186a034f89286154319277bde327a2b3595619f1d61e19",
+    "sha256": "5b5947677763a4ee2e0df68a3c3777e926fbba6beceb88004ea7706a0d3e400b",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000896",
+    "phase": "measured",
+    "iteration": 4,
+    "image": "000896.jpg",
+    "rgb_sha256": "d9a4dde2d2372e66a23988274fe090e27634abffeb691d59848120af0fcaddec",
+    "sha256": "00ba1b357c558fc8597b9a4ec45ff2113c0412e02fdcf59b44fc241a9519f94c",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000570",
+    "phase": "measured",
+    "iteration": 5,
+    "image": "000570.jpg",
+    "rgb_sha256": "4bf9e66f7935da087b37dc953be0548961a8cbc88e7b2855643dd4cc6ac9a9b5",
+    "sha256": "53099b8a5569334a444d1231fde3397fb38266944736f5306b7fc7f112a8230f",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005148",
+    "phase": "measured",
+    "iteration": 6,
+    "image": "005148.jpg",
+    "rgb_sha256": "3886c712a916dedda8b44fdbfa84f54a8573bd862f8287ee59f4dc416c0dcede",
+    "sha256": "61b39b6b80c7fb019794fe239527fdc7ba4e9c543d715606d8a7d9cdbf128229",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006085",
+    "phase": "measured",
+    "iteration": 7,
+    "image": "006085.jpg",
+    "rgb_sha256": "1b976ae51dad12be94cbeb8fb3aec9bb7b58264fa0184674e166aac4992a0ef8",
+    "sha256": "61aa6320077c6454f76ee46135578930d4b8e6d26a912849e2b045a17ef95db8",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "008522",
+    "phase": "measured",
+    "iteration": 8,
+    "image": "008522.jpg",
+    "rgb_sha256": "2738aadf6537bd0f5e3fbf6bb501d84020c9db00d5f7aeeed2050fca1bdf037c",
+    "sha256": "7fe8b1fcb335fa69175a7dd20084a705e967e9c64d59ce6f4531d43aa98d31d9",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "008145",
+    "phase": "measured",
+    "iteration": 9,
+    "image": "008145.jpg",
+    "rgb_sha256": "3c463b58e4d91bdbce2241eee7419e27bfdbc8107a314e52a0556238d527e17c",
+    "sha256": "1b34bf2bbb40d37d4cd74d5889161a697540502dd990bf9c6048234fe5fddb1c",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003882",
+    "phase": "measured",
+    "iteration": 10,
+    "image": "003882.jpg",
+    "rgb_sha256": "cdb1891db46e7896980606d2aeb04373a9e9b30d58f99bfec686888ace90b634",
+    "sha256": "9c4972ab1f5aaaf9967a741c3da189f76da4371a6aaaae73122a9a143ac1ef09",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006150",
+    "phase": "measured",
+    "iteration": 11,
+    "image": "006150.jpg",
+    "rgb_sha256": "8e7f47a64e7726148ce5b28c70ed9a148e0f7dd8a736416e7bdf7b72fe941001",
+    "sha256": "8150826ffa3642521700d1fb3bd6c48452c0d9fb7959b2de12ea1e530c85ed63",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004952",
+    "phase": "measured",
+    "iteration": 12,
+    "image": "004952.jpg",
+    "rgb_sha256": "a723a3b70e85b6a1749c7bb6b07706d24bf9f584794c2110c505abf1c0c08ecf",
+    "sha256": "386e0777d7dc1f51d7e8409d0d929f1ef96c2c9e0a74a0fb39671b161b7d6553",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002920",
+    "phase": "measured",
+    "iteration": 13,
+    "image": "002920.jpg",
+    "rgb_sha256": "769ec2e592a9700574d349fae51e40cba89737c28884d640434a0677dc4db720",
+    "sha256": "3bc4fed28d7b97a9c9b455e7287f0314606e40ab6257cd34e769499b23958436",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000312",
+    "phase": "measured",
+    "iteration": 14,
+    "image": "000312.jpg",
+    "rgb_sha256": "9f54cba65a93c83213a82bff9191251425bfcbf39944bd4948b642af0e49d737",
+    "sha256": "a125cbc87b65b1ddd41ab0c76d94f0ae164463b219a37dc49ca9fef51eaa353b",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004614",
+    "phase": "measured",
+    "iteration": 15,
+    "image": "004614.jpg",
+    "rgb_sha256": "b6644f6cf480ba462561f92d44335950356c862ee513d93c1bab053a09482338",
+    "sha256": "eb08e998f87bb44f79996fa405bacb0b7c854acb6fa84c747f564337a4835c8b",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002359",
+    "phase": "measured",
+    "iteration": 16,
+    "image": "002359.jpg",
+    "rgb_sha256": "5f3233c15fb94a6ec2123641761ff3d45da71113c93700d26463b166f862fabb",
+    "sha256": "de8c1fe73103aa890df285f9843fce603d9206fe8199439591f4c27c0deb0714",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "008063",
+    "phase": "measured",
+    "iteration": 17,
+    "image": "008063.jpg",
+    "rgb_sha256": "cbf95deeccfa333eaa6a7d13e3d12453c78e9cd26ef74923b26e337b8bd28a0b",
+    "sha256": "9861e1b740d675e956e118be4c7e45ba5137699d20a3230f351ed124968f8ef0",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005212",
+    "phase": "measured",
+    "iteration": 18,
+    "image": "005212.jpg",
+    "rgb_sha256": "2e1c7e29c83dde0853a38196e1807d082155d029d2acf9d66da86d624840d152",
+    "sha256": "fa135cf161fe9e504e59e35c5c8b5700a464c292a572a77a91f338392a0c9494",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006319",
+    "phase": "measured",
+    "iteration": 19,
+    "image": "006319.jpg",
+    "rgb_sha256": "bec473d24d6365db8775a5abdff9b6618addddb93bb795b47bfc8417ae3e843c",
+    "sha256": "4a13abd6ebd0e50bad1038b8cbf61889b057991277036f418357ab462d05b607",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003582",
+    "phase": "measured",
+    "iteration": 20,
+    "image": "003582.jpg",
+    "rgb_sha256": "ea2c30abb4d07ae631b82b82f03b63ca7ca7be7c0aaac4f93ccd5e1b800a50df",
+    "sha256": "367bb981b2d10fffb5c7209a1166508a9c3c5c3479fe6c638ab71086c28cf560",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000104",
+    "phase": "measured",
+    "iteration": 21,
+    "image": "000104.jpg",
+    "rgb_sha256": "1974b20eb48cd87ac16ab61de9965d7d6ef0e968774ee2d9f60ae5d12857f6ae",
+    "sha256": "c13912b1d4f92f5260c59197511344accee4588396a4b0a095bea376e633c738",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006574",
+    "phase": "measured",
+    "iteration": 22,
+    "image": "006574.jpg",
+    "rgb_sha256": "bcb52b9212930b99af8153717298a713effb0c2607ba4852c56db7fb0b48a1a2",
+    "sha256": "2aa872eb4c94180bb8590a86ba7c3814d086461e7c453d95bcad8ee18257e12d",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007506",
+    "phase": "measured",
+    "iteration": 23,
+    "image": "007506.jpg",
+    "rgb_sha256": "e569e8a709b9e2092bc15a6e18275338e6c091fc45f035e5baf6affe419f7c5f",
+    "sha256": "fc17a269b3845b2db341ce8e1e8ae4dbaae16db17150383f43bed267a41c5be1",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006006",
+    "phase": "measured",
+    "iteration": 24,
+    "image": "006006.jpg",
+    "rgb_sha256": "25371d12c6741b31ba6b5177bef540502a4b3c23e316d5a0558d842d6490b09e",
+    "sha256": "9bda867901219fc9d14c39140e3190683d495ef226893fc029cac25b17847888",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004407",
+    "phase": "measured",
+    "iteration": 25,
+    "image": "004407.jpg",
+    "rgb_sha256": "24547ada7aa4580292b1220e0637ba2066377c4a0ee1447a12ee2b89845343b6",
+    "sha256": "b5199deff56d5e683a27245338a23671296bd265b5746cd44b8d7367559b9f38",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003975",
+    "phase": "measured",
+    "iteration": 26,
+    "image": "003975.jpg",
+    "rgb_sha256": "ddc94f22d65ec4fa7a39b6cf561200355e4b4e0a8d499a9f51f93a56f0f9a27f",
+    "sha256": "25680ae8ebb9844c2a67b448faf9a9df20ffa0dba65958551077566a0de524b8",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002671",
+    "phase": "measured",
+    "iteration": 27,
+    "image": "002671.jpg",
+    "rgb_sha256": "345f12dce67b0bbcf3fcfbac1daf622017a5a51606937eb4ae792ca65e9d210a",
+    "sha256": "97123b72a0ac9648a05c8699e416a3384890a892ff837adbe23525970f2157e0",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004352",
+    "phase": "measured",
+    "iteration": 28,
+    "image": "004352.jpg",
+    "rgb_sha256": "557a28d9cfc40834cb8100cd4493b225a72835003327cd45564d88475f85eb2a",
+    "sha256": "f7687265eef6b97b99c6ba9ddf07089650f2e6f08cf61380c0cf1275037be596",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001572",
+    "phase": "measured",
+    "iteration": 29,
+    "image": "001572.jpg",
+    "rgb_sha256": "17e6d9599dd3381ee46eaed866440aa55b05831bc7668b1e27c4864177d30046",
+    "sha256": "140e3c60d305cae4928d92a55838379ed62c49b59f5b45944e95ae60e0941d92",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001715",
+    "phase": "measured",
+    "iteration": 30,
+    "image": "001715.jpg",
+    "rgb_sha256": "2e7b311a9ac82b0eed2c565c1f21d68cc93477621e42b83190d6bbd91fb4113a",
+    "sha256": "ff93cc48eff0305c538fc9c8f19a0b98c7bf3c73f30ef28a108b070208470ce7",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006255",
+    "phase": "measured",
+    "iteration": 31,
+    "image": "006255.jpg",
+    "rgb_sha256": "0558ff600b847af14abf27324d71d869d4e3600c78d48a8960b8461d872b72d9",
+    "sha256": "d70f743e425f692e89e63df38968f0292aaa4420009a64486c341949b0f8a988",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001959",
+    "phase": "measured",
+    "iteration": 32,
+    "image": "001959.jpg",
+    "rgb_sha256": "9a29318577389456aa29b9c1bd946a162602cc170f5ee63ed1eade006c376511",
+    "sha256": "39ceda6c08763adbcba49af26d488012d34ca9c4b8002b83e3cec8b029f80df6",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007946",
+    "phase": "measured",
+    "iteration": 33,
+    "image": "007946.jpg",
+    "rgb_sha256": "0d1fe822cb65bc44b7eb109b9c83b410e9d2b40fe0ac348157e2a806b8c7fb01",
+    "sha256": "baea57da392e4ba423db701dfb08323d7af23e02ac3f6418a705d3f4c5cd3b0b",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006456",
+    "phase": "measured",
+    "iteration": 34,
+    "image": "006456.jpg",
+    "rgb_sha256": "f953c192c0adbe0d753622bd0ea5d49c1f9b678bb1a1bfdc83f9d149d0b51db3",
+    "sha256": "2b96c3999f91f9f177a6b93916be40978c27176127b0d3a629e05846656a3a5c",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001455",
+    "phase": "measured",
+    "iteration": 35,
+    "image": "001455.jpg",
+    "rgb_sha256": "7a4db9e3eb596c9820f59fcdd7929fb4bf37d422dff4874f0fbc0e2dda2ba15a",
+    "sha256": "a6924c37e17d9a80b7ca22405bc20852b7b51a0f62d4b70f7c7f18d39a1be69f",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005626",
+    "phase": "measured",
+    "iteration": 36,
+    "image": "005626.jpg",
+    "rgb_sha256": "f202b3fbd24a8154de4b53ba3d3db57825c15c7c646e82941c0226eeac7dcb41",
+    "sha256": "c06053deaa5ba8433ea5cd2c8d4d01c900233fc9172228200c2e83b8410efca0",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005241",
+    "phase": "measured",
+    "iteration": 37,
+    "image": "005241.jpg",
+    "rgb_sha256": "f84ef01a9018d98e397f98a7f24380ebfbdcdc7e50598d1dbf643dda354b6f71",
+    "sha256": "4956adbbe49e95ed2bc5a6cb36fe2213536cc72515fbaa19a737d82a1ba2db1b",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007288",
+    "phase": "measured",
+    "iteration": 38,
+    "image": "007288.jpg",
+    "rgb_sha256": "9da4b69eb21a34ebae8800a23429962602f197901a2aca0e970e0648cf6769b0",
+    "sha256": "c11c53cd38bc707c9f0a3b391b55dd4acc61ebc952611eb26d836c8f81c3b150",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002576",
+    "phase": "measured",
+    "iteration": 39,
+    "image": "002576.jpg",
+    "rgb_sha256": "08b05cdae511f03ad84129fb3a1714bdcc192230fdc8486f0d05197279c7a4b7",
+    "sha256": "6ffa33470f8ac57b8762fae63fe8e3e6ba07a868e41c6b90fd96bb352a0a8596",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005403",
+    "phase": "measured",
+    "iteration": 40,
+    "image": "005403.jpg",
+    "rgb_sha256": "8dc8398fd4542acf62efef58599fa02a48321b1fffd619dbd569becd2061ae52",
+    "sha256": "7c4aa8147b10d3ef5c3395073747603a7533d4bf6128ee7406642c57918e241d",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006847",
+    "phase": "measured",
+    "iteration": 41,
+    "image": "006847.jpg",
+    "rgb_sha256": "37bba81317d1f3e5743292904b38672c262f8b7913eaa8d0254ef48b8a89e85a",
+    "sha256": "99fea8bb06aa632a2a149371e3f18294477b8e63b68c8bce907c5b8cf6c9d3bd",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006727",
+    "phase": "measured",
+    "iteration": 42,
+    "image": "006727.jpg",
+    "rgb_sha256": "1051e10c849b66bd72d47ac713f9e0eb809b14bd198c1eb2096c4698f7f6f66f",
+    "sha256": "e4ec5d81f8086d20efb6e4339caa11c1f983b8f7bf9545d23d175cd993ab479e",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001123",
+    "phase": "measured",
+    "iteration": 43,
+    "image": "001123.jpg",
+    "rgb_sha256": "bbb9194ea3250ef6b0be5fcaf25250dc60ea66dde6c1c73db8edb7002968fc0e",
+    "sha256": "3bc2311046ef9e763b68a240b21dbeaa92be222c2041476ac560cad32bdaa489",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004882",
+    "phase": "measured",
+    "iteration": 44,
+    "image": "004882.jpg",
+    "rgb_sha256": "b6ef65682cbefa488bb7210c68826fc74060391390ec19dd26e49dd996ef162e",
+    "sha256": "174057c1f69bfed71e745cca385ff8e3ad22437c57406fe8ca8a640cad86dc27",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007324",
+    "phase": "measured",
+    "iteration": 45,
+    "image": "007324.jpg",
+    "rgb_sha256": "85380eb879d4f4838e13e93f47aa4018c1fc1f1bb50c9e8984f5682df52bc6a8",
+    "sha256": "5b16ecd9bcd943e8af986579295b6a95392be8080b2695bb1b3b3fbdc6747481",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002435",
+    "phase": "measured",
+    "iteration": 46,
+    "image": "002435.jpg",
+    "rgb_sha256": "c07062eeac3d26a3d1ad35616a7fe1464c8465c877fec0986c2c610bc5d3d874",
+    "sha256": "7d9ec4b2749ea595617918cbd17c32626b4971d574e9e3e3ad6aa01493b16df7",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007232",
+    "phase": "measured",
+    "iteration": 47,
+    "image": "007232.jpg",
+    "rgb_sha256": "b85daa9a62fd62b2ec95f16ca94fc8db3590800afd09f88defb3bcb23b7974b9",
+    "sha256": "e8d5d44c78a039b192c6c536f95f0faea50fb96fadd9472a1414f25157c2bf28",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007731",
+    "phase": "measured",
+    "iteration": 48,
+    "image": "007731.jpg",
+    "rgb_sha256": "a2c54811a87961c846764013485d2bc254d7cf49e9286a1b371625e06ba4020b",
+    "sha256": "76b36f27cbafcc14153d6fc04d8376e4a1659f5b700200f617231c62fbd5d330",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001464",
+    "phase": "measured",
+    "iteration": 49,
+    "image": "001464.jpg",
+    "rgb_sha256": "953dd904cd20a6104327c9e484646d5d5061533125e9b7087bd756e4bee528c2",
+    "sha256": "183dfb35811683a6894f3eaa161648f539659031e0456daf13ce13fb7ab9bef1",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005435",
+    "phase": "measured",
+    "iteration": 50,
+    "image": "005435.jpg",
+    "rgb_sha256": "7233e6b6d12200dc3dccdaa1a1410fd62f651cd0ad34fa2f6f940d1e9d6ffb3f",
+    "sha256": "31199ad900457ed0037bcd0cd914f5c1fd042a2df97e9de929c6c503ea9adf2e",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003145",
+    "phase": "measured",
+    "iteration": 51,
+    "image": "003145.jpg",
+    "rgb_sha256": "6a05df66dcfad781a68f13f3a35976f5f60c3714c213b11f4d8764a6d0f9ab96",
+    "sha256": "e2ac59e1a830f4a48d6912abc7fc456b63519b09c69e41a159778edff66c7a91",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "008350",
+    "phase": "measured",
+    "iteration": 52,
+    "image": "008350.jpg",
+    "rgb_sha256": "95e062c1117ecc73258c06d42ea4107937214588e359232f763a5a1e9cd1277a",
+    "sha256": "670aa56b0dff63623c7c141742a7b914b6e3898c5c4000cbea05ab2f56a1f1ab",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003722",
+    "phase": "measured",
+    "iteration": 53,
+    "image": "003722.jpg",
+    "rgb_sha256": "23a86f2641b63cf6438e8beff1902fef14bf2953f1eb59c1dda83d6947343edf",
+    "sha256": "2abba6a2d59f3d630a5fbcde32dae796ab8ae0c204c17650a2fe1b351c800f21",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004739",
+    "phase": "measured",
+    "iteration": 54,
+    "image": "004739.jpg",
+    "rgb_sha256": "a3d867e85a0fa3a47006ef0743096550da92d5b2f510cec1b8e94be57c1c8234",
+    "sha256": "769f2369248e7cff6351ee2f45180a5ae62afc42df3e54c607b0396bcd5ab5dc",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000729",
+    "phase": "measured",
+    "iteration": 55,
+    "image": "000729.jpg",
+    "rgb_sha256": "9950704d388f090200ddf5f51cb8eafbd6e2a0334f7051b2ffdbca73e88f7019",
+    "sha256": "a9444c00a32f1bfe72e0af5ad9f7a3da88c7909abdc407c74330207c5454b190",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004281",
+    "phase": "measured",
+    "iteration": 56,
+    "image": "004281.jpg",
+    "rgb_sha256": "cc697f31c2361833178b5b20d7dd02084406bf44ebe77632a57042caa5ca1884",
+    "sha256": "e30bebdc89aa6b5e3d6764a8210b5f80b81519181b056d900767e9cb1385cc83",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "008450",
+    "phase": "measured",
+    "iteration": 57,
+    "image": "008450.jpg",
+    "rgb_sha256": "d3d816ed1890f4ccccd38aafca454097ca24cbf5bae36cd4a8faab03a029fae8",
+    "sha256": "43a45566eeed32f06a37316fbc6ba7aa903050e69d9750ec6cf6f8e2b71c45c1",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004185",
+    "phase": "measured",
+    "iteration": 58,
+    "image": "004185.jpg",
+    "rgb_sha256": "df96eb5ca18589a5973fbcd8d16800f8475ceecb10b2c6a6175f9ae53793df96",
+    "sha256": "7f54c4de35eea2210a5bcf02a7f370c8843c3cb2c43cb3843521ae911cee050b",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000413",
+    "phase": "measured",
+    "iteration": 59,
+    "image": "000413.jpg",
+    "rgb_sha256": "0c12db1ac2cee22c75bfa7f39effad65b3ebb0eeb8e8fd8370bbc15b44c20c33",
+    "sha256": "d73e2986d0837781914973c60e1dc798a72e46c89dfce549411c3457e3a9b7f3",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004556",
+    "phase": "measured",
+    "iteration": 60,
+    "image": "004556.jpg",
+    "rgb_sha256": "a8ed99738bd010f47b5e2c1e8e8013b59ec0e870d40a3ccf632bf799839faa7f",
+    "sha256": "94e958142e5af8a0b809bb0abca1c2fbb9b011d046b9e25d7fc6f1374fd95e87",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002775",
+    "phase": "measured",
+    "iteration": 61,
+    "image": "002775.jpg",
+    "rgb_sha256": "a15c15ae385f9025a090b2d3ba815801a4764190059ef3fa5f6dd74f1df55f2c",
+    "sha256": "fb92630b70dd9297e6cb191d9ae2dc56293f2bc97f9346f796aa6e73aabba12b",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005881",
+    "phase": "measured",
+    "iteration": 62,
+    "image": "005881.jpg",
+    "rgb_sha256": "76ff76efd6244d2f8d0fcd764ffa08b7d7b1ddbc24d72bda65da10b3b8765f60",
+    "sha256": "d32050d1b0496fc36363c31b68a3d2a4351b98ee56535c1089de056d75bed736",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000488",
+    "phase": "measured",
+    "iteration": 63,
+    "image": "000488.jpg",
+    "rgb_sha256": "93acf68ddee423797abadf2e3e99ff98b0c5d5adfdc9d1c95620c63452eaba3f",
+    "sha256": "d90bffe219fe11a9a64f0b824b3075874ba6f64ea3185fad8b307642e21cfdd8",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000926",
+    "phase": "measured",
+    "iteration": 64,
+    "image": "000926.jpg",
+    "rgb_sha256": "c73189c619d801092978bf722c966536a67e7f63654b84d4d032070fe3ed2425",
+    "sha256": "63d143074b42c37af67ddbc5a3d54383cde20a4d7e07dc2fbd690b63b2efb272",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005686",
+    "phase": "measured",
+    "iteration": 65,
+    "image": "005686.jpg",
+    "rgb_sha256": "c9bb091ba09e3cec4fb811ce7e8f336034786a7d140e1f4d2396da5ed3955508",
+    "sha256": "b07b7b7cf9a6c9d03203739e409a5759d5816dc48a43e8d8baaee5849d60acb7",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000713",
+    "phase": "measured",
+    "iteration": 66,
+    "image": "000713.jpg",
+    "rgb_sha256": "ceb96a1ef5d5ffcc95d091c92061a36ebff6e2d589ee7c4677a3d953ac86f541",
+    "sha256": "6ae243d92fa7de7bd131f959c2b5fd620a5649115b2234945a86ba209c992c93",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002718",
+    "phase": "measured",
+    "iteration": 67,
+    "image": "002718.jpg",
+    "rgb_sha256": "2b5f1b3d54465de64e1ee5fb1ab438bd870d5aed8cc6b8e1a0e452617ca7415b",
+    "sha256": "927398d7f7092b87a9fb7db7cb0f06af447ffd32f72efa0895e506680a29887c",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003539",
+    "phase": "measured",
+    "iteration": 68,
+    "image": "003539.jpg",
+    "rgb_sha256": "794f0614895ceea2795bf6eb301d04454166c6dfeb062d7e887a433e08454bb1",
+    "sha256": "72ee91bb5fd1d0a8ccf0c2d3a859000bd43db47f5c02db8c4414f6ecab61d3d2",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004033",
+    "phase": "measured",
+    "iteration": 69,
+    "image": "004033.jpg",
+    "rgb_sha256": "b81c505f63571746ec61f6ea521ab4d2e8e6610f04cfd8cef939643659581b69",
+    "sha256": "6820a4a6bbcaf1ebe7420eb6ed9fc829088379021bbcbcac4920a74a9b7153da",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "008260",
+    "phase": "measured",
+    "iteration": 70,
+    "image": "008260.jpg",
+    "rgb_sha256": "aa2106669c6652c09232ba3a5e1e809a4fe12ae53d433a23f820b8d57559b640",
+    "sha256": "b5d0c1ee63f1e5ef09fb4bb6e9c9e87d1b8d27511331d2e7dff59f30d580f043",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000240",
+    "phase": "measured",
+    "iteration": 71,
+    "image": "000240.jpg",
+    "rgb_sha256": "ac875fab0d975de3a502f0fc26eb4f18d5909f58714906804eed9ac029431e4f",
+    "sha256": "a71877c9de4ab2ae98ce2736e165093c0e1cc12a132485e64a72c18fc42ba2a2",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005335",
+    "phase": "measured",
+    "iteration": 72,
+    "image": "005335.jpg",
+    "rgb_sha256": "8770b1c234a0f06842bfcdc496e67670aaebcc1fda543a3cbb1ff876e722b9a6",
+    "sha256": "df77738baae209a49227cef848fb1527c31ce466538f6d1d4d10d2da2410b694",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003692",
+    "phase": "measured",
+    "iteration": 73,
+    "image": "003692.jpg",
+    "rgb_sha256": "ef5156c5a38d7eda62070340bcafc6cd2a6b874eb2045ce3f1f7a6b8798995cc",
+    "sha256": "8bac0efc5d36e71762024b6e6b8c00f226caa88d8e39b9281f7dbdd5a40190b8",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007841",
+    "phase": "measured",
+    "iteration": 74,
+    "image": "007841.jpg",
+    "rgb_sha256": "3093e4d627f9d86fcff9b3d72e903cd1a2f5071c1b4b83ee8cc68d032d411af0",
+    "sha256": "143e6a53550f2f61c1d695554f6e2877abe4d7fdc32fbea1368c3cd01a16c674",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005825",
+    "phase": "measured",
+    "iteration": 75,
+    "image": "005825.jpg",
+    "rgb_sha256": "1c337e9239e0e7fa1a8d286c8d910b53a75b2219e5d410cfd19d28f3506795fc",
+    "sha256": "8cc6476bdee02c5180450c1cae131ea74e08f7ea8dd243bf55bbd0d9ac2de749",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005951",
+    "phase": "measured",
+    "iteration": 76,
+    "image": "005951.jpg",
+    "rgb_sha256": "9aaf31ea2d012876411cb04a8bc97946de371245ad05dc6d840c233e30d98dda",
+    "sha256": "4c16bb7a20b2a694c79656489758226b3c1bee39553745ffac3d8403854853fc",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "008006",
+    "phase": "measured",
+    "iteration": 77,
+    "image": "008006.jpg",
+    "rgb_sha256": "41c59ca7294b1b608a946b7a561f118fada53428e719e9af9a3ab0991fa4c739",
+    "sha256": "7023fdc43d4e6c167f5af72c50505a78d6c6a6899a23774de891f230a8c6dc9c",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004096",
+    "phase": "measured",
+    "iteration": 78,
+    "image": "004096.jpg",
+    "rgb_sha256": "b3bbee9d5dcd82521ec228955a2ed3cd6d1f1c0558f95988e8a082a3872633e3",
+    "sha256": "5659cae6534fdd7b0b3ae8f25bb9dcb47af7dcd706119655fe0cf41db7474986",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001750",
+    "phase": "measured",
+    "iteration": 79,
+    "image": "001750.jpg",
+    "rgb_sha256": "0aba7148e8f09e4e24d36345e1c8f6c69c239a5e6f7b97a6fbf8f4182fc4e87d",
+    "sha256": "556f27ce422fe7d88121eb013307c0c10fcaf47c86eebbdb1a91675c103828ab",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002317",
+    "phase": "measured",
+    "iteration": 80,
+    "image": "002317.jpg",
+    "rgb_sha256": "82008dd756f771b582df64d01e29b3b01bf17dff03fbb699d81d84dcdd38f0af",
+    "sha256": "2cbfc12656a42b8ac0a726629499dcfca9de8b88eec9d1bcac7a0895ba814d2f",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006625",
+    "phase": "measured",
+    "iteration": 81,
+    "image": "006625.jpg",
+    "rgb_sha256": "51745e0075234c33afe811e3e13537754b647af0c078eb694f124ec3d00733c0",
+    "sha256": "49f4ef4ef9187a3fa03d061245f419ace7eabab3f9dcbfa4cd602435dd593a2b",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007452",
+    "phase": "measured",
+    "iteration": 82,
+    "image": "007452.jpg",
+    "rgb_sha256": "599b913e1674b24b15cdbe4a781948bc7945b0b18a2594344dc5f432ab85654e",
+    "sha256": "1894914c91f7cdf907eb41b60dce0014d1426deb3b315b8c31d6fae4868043be",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007011",
+    "phase": "measured",
+    "iteration": 83,
+    "image": "007011.jpg",
+    "rgb_sha256": "739075afd1a5e598d9ca6fcfe64dc2a172b3a08619776c3fd105d5d41d3b13dd",
+    "sha256": "40ee9b175332c16bec7d82ab7bdd5f70fcad3e10015ad25f92d172b2efb06fce",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003473",
+    "phase": "measured",
+    "iteration": 84,
+    "image": "003473.jpg",
+    "rgb_sha256": "85bd07b9fad032fbdbf27b9b44ac2928e044f15c57508644f917e98c3f2ad4b2",
+    "sha256": "f8b4cac2d97b4f5f167378fe1975369f893e29c8918aefb690f10207cdce9eda",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "006958",
+    "phase": "measured",
+    "iteration": 85,
+    "image": "006958.jpg",
+    "rgb_sha256": "ed8be765976cb297f123a87d7bce138dcca50092de41fd7f540d5c4517fe0418",
+    "sha256": "638879c547427cfd18b87b3a30624541832841ca8424dad861b9a723e078fb7a",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001207",
+    "phase": "measured",
+    "iteration": 86,
+    "image": "001207.jpg",
+    "rgb_sha256": "845a6b0105af7f97efa3bb513f6b3044354a6761afdd0d9c04b629183207d572",
+    "sha256": "caf88bf514c74106f88fde9e95b95775c388108a7ee93afe51964ccaee4d724f",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007625",
+    "phase": "measured",
+    "iteration": 87,
+    "image": "007625.jpg",
+    "rgb_sha256": "6ab90e87bd3df29f2f69695ebee086f2c7bc14c5e9025dde03c760785f95f1f9",
+    "sha256": "ee8dfe897909b6db0d67df505a6d0f617bad2fea1120483cb6b562c213c74ef4",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002009",
+    "phase": "measured",
+    "iteration": 88,
+    "image": "002009.jpg",
+    "rgb_sha256": "8d3d0ff4c64dd2690b4c788c21a8dd55b2f8050c379d693a8d1d07c3e3b8fb43",
+    "sha256": "a1099c2f456ccb6f5c778c22da52e080711a36e5bd670127707460e213a5d192",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005532",
+    "phase": "measured",
+    "iteration": 89,
+    "image": "005532.jpg",
+    "rgb_sha256": "614637a8f0ed7892032f34769664543daa33daf0f12edb42fd331958a47102a0",
+    "sha256": "1828a07be818aef7db33a8feeee38200a21df3a83d0351dfb6c09e51d88a2f1e",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "002964",
+    "phase": "measured",
+    "iteration": 90,
+    "image": "002964.jpg",
+    "rgb_sha256": "2a57f99fffce3e8b451249c9831d40dfb7a93280b6b722ae3c6a8830323403ad",
+    "sha256": "748f2b1d7a60a1d7f9367827139ca5da2a5dad158cf19f5d090efc6e00c6aa46",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000029",
+    "phase": "measured",
+    "iteration": 91,
+    "image": "000029.jpg",
+    "rgb_sha256": "26aed8e464bbdcb87e308444dc89f5ea7b6b1ca73653d91326fcaf4eea8144f2",
+    "sha256": "b55e6b6d17116785015bdce911fc12152843875fed617c65668f91147a150593",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "005000",
+    "phase": "measured",
+    "iteration": 92,
+    "image": "005000.jpg",
+    "rgb_sha256": "e824478941ac9fbba5bdb8078356510824af474a9b3b83885dfdf817acca647e",
+    "sha256": "2de58d0b055ae1e3801b5a0b9da30ea2cf01644c29be23dfa529fa64a833d153",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001893",
+    "phase": "measured",
+    "iteration": 93,
+    "image": "001893.jpg",
+    "rgb_sha256": "0b5262c827e88519004935d6fd63908bda138f4f5b7ea4d57a12a7f4813270c4",
+    "sha256": "b0ba83991519d9dcefe0ab579f784ee3d8570535b283fd1107a689e8432450a2",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "004805",
+    "phase": "measured",
+    "iteration": 94,
+    "image": "004805.jpg",
+    "rgb_sha256": "e659e415baa475ba8a393bd22268c68ba7f07d80c5035eb6fd8a4b1bb1a3957f",
+    "sha256": "964ae5eccc6dc8c1f5f19fb10189537857aab96ccd78000021ffc55c58190e0e",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003290",
+    "phase": "measured",
+    "iteration": 95,
+    "image": "003290.jpg",
+    "rgb_sha256": "271b9705400e1e5394aadbf00afe166c23d92360f3a7b0e2ca65c321d4b48eed",
+    "sha256": "c0a0ff8ca3689ba9d8e47e121dcc9edaa659526ccebc1c26bb0b1bb820a0c470",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "001298",
+    "phase": "measured",
+    "iteration": 96,
+    "image": "001298.jpg",
+    "rgb_sha256": "0d57452777c1d15dbd6b2aae40df726983a9e19e207731c9a6079219710cab37",
+    "sha256": "16c1b8fab941262d28a459c54b019123eca0d6f879bd4eef5273b83df9995040",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003834",
+    "phase": "measured",
+    "iteration": 97,
+    "image": "003834.jpg",
+    "rgb_sha256": "2e0ffb4784a2c6b8ad28ff5b330f0c461edf20d231837a60c692ef3de1e37e23",
+    "sha256": "7e20c052a013f645cc95be3ed8c07f690aa90c7358b55bcd859557331d010ae5",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "007147",
+    "phase": "measured",
+    "iteration": 98,
+    "image": "007147.jpg",
+    "rgb_sha256": "559b4884df5d216bfa3489988eed6d8bf189451709b84e1470b95388ab34832b",
+    "sha256": "7bbeaac232a554c0d74fe6b1bf5e0555d04a69d5ec398746f71642c38507f8d0",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003051",
+    "phase": "measured",
+    "iteration": 99,
+    "image": "003051.jpg",
+    "rgb_sha256": "5b6fbe02521c8ff36ab2b868cad3f3b3a1ee304ef7738aad2c6d04024a5b7691",
+    "sha256": "d51cdc19048153333d41a70b395db0a63938c6eed332a69c8d94ee80a65b75ad",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "008330",
+    "phase": "measured",
+    "iteration": 100,
+    "image": "008330.jpg",
+    "rgb_sha256": "d31fd7401f897632a369f09647c8f33aa668cc12b7d04fc1d9e9e5544c670390",
+    "sha256": "9231b7a5ccf69f8db0df6c46df72dd3eb3b8a82f1d132432fdf6588516623467",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000139",
+    "phase": "warmup",
+    "iteration": 1,
+    "image": "dd_000139.jpg",
+    "rgb_sha256": "c19869efa484c81c7e94401b8f7bf7329948dcc5a5fbca95faa8241acb7d9030",
+    "sha256": "33fd242de1b0d5a6c5ebdbcff49876d29308010839cef20470e4f444e045f085",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000076",
+    "phase": "warmup",
+    "iteration": 2,
+    "image": "2_000076.jpg",
+    "rgb_sha256": "d4ba58895fc2d67de07cb932ac678665db0d1d14e25e7d16c10d3197e4b25d38",
+    "sha256": "e433db75738edacf9522be26894130a37ef8d80df40ea1f8c630f3b4d01868fa",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "3_000045",
+    "phase": "warmup",
+    "iteration": 3,
+    "image": "3_000045.jpg",
+    "rgb_sha256": "e4e6e3d81e3babc475a134f215ee37ff74a909f2df74ec4cee98bea112ef4501",
+    "sha256": "7b92d1d7bae722e391bc3e7e2979d69bf876f409b71dcbd6fc4983a8d3911030",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000063",
+    "phase": "warmup",
+    "iteration": 4,
+    "image": "2_000063.jpg",
+    "rgb_sha256": "2bc328cb2722b12064541c5e74ce0a23d534a4ceb140f71016e2f9d71135f3e2",
+    "sha256": "7665c03e696d2d8bae722f90fdf8ab9f3e6f2f9a39be2efb3527bae979ee95d2",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "3_000004",
+    "phase": "warmup",
+    "iteration": 5,
+    "image": "3_000004.jpg",
+    "rgb_sha256": "17123fb25a8091a8fb8a5bb5e3d14b350fd7d95720c0f80b152e448b362d0bd3",
+    "sha256": "b3e1294f81133410e9da9fa5a2a1791c901f17a6774c05ca87d6749d910d9c84",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000016",
+    "phase": "warmup",
+    "iteration": 6,
+    "image": "katsr_000016.jpg",
+    "rgb_sha256": "191afd153a7c67380fd05ee29b6b7ed2b35e6d4325af88ad9bac9c7b0b445800",
+    "sha256": "e30f68cf99452d664d5a1feea65f11b8e35f1ec250bc118124c3944159665bb9",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000074",
+    "phase": "warmup",
+    "iteration": 7,
+    "image": "ff_000074.jpg",
+    "rgb_sha256": "50d79ed5192d3896291f761f8bba93f261d9eee961c116bbb1082cd641eadf0e",
+    "sha256": "a03a4fc17ca05917a4c4041d5c90337d785fb5faabb53e1675ebf9ed719c96c9",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000152",
+    "phase": "warmup",
+    "iteration": 8,
+    "image": "ff_000152.jpg",
+    "rgb_sha256": "1895d00e64dd5e24fa915ead28a7f9c6cbee932e23961556d5f05adf4d68f305",
+    "sha256": "7a4802e176d8453760f9a1f0960830e8edb8c81c4670dbcb194fbe2c4e6562db",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "3_000042",
+    "phase": "warmup",
+    "iteration": 9,
+    "image": "3_000042.jpg",
+    "rgb_sha256": "99e4a970c0a75b40366e2736aa072494d3e7e12b7464105ba411c1746668ce02",
+    "sha256": "6d5ed730b0bd65aeb3f2bc3cd475f17a61ab1ee02e66d7c966876578f283d021",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000018",
+    "phase": "warmup",
+    "iteration": 10,
+    "image": "katsr_000018.jpg",
+    "rgb_sha256": "b38b328ff16d3a083fd44cbbd0026f9647e5089914946cf7b2148f453d3fb88a",
+    "sha256": "9e526a5e437ac952cdb841c3a44fecdbd7bb77e6928cc5343f03dd8588b83f51",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000022",
+    "phase": "warmup",
+    "iteration": 11,
+    "image": "katkrkl_000022.jpg",
+    "rgb_sha256": "373525865fd314304817bdce644ba27e0d7c160905e545e28f13cc4b37de8b3f",
+    "sha256": "de04d9813761425e0ff6beb67e605034696814989091a3429fc89537c3d2267b",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000137",
+    "phase": "warmup",
+    "iteration": 12,
+    "image": "dd_000137.jpg",
+    "rgb_sha256": "dd8f69257d16ab6fb65ce93e3bcb421626280e41dbf697dd3c24d082c57d0830",
+    "sha256": "ab3303840036d871b3a34347e62a856d8a234cfe0eb906bd6dc09c77150a7103",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000280",
+    "phase": "warmup",
+    "iteration": 13,
+    "image": "katsr_000280.jpg",
+    "rgb_sha256": "40cd81e164802e2904a3e9b6e2b14aef4954a65ded3ded1683c354d4c82dc387",
+    "sha256": "45a682186dc728fa573904444c51946814b49f4608a531ffcebb6776a842740d",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000018",
+    "phase": "warmup",
+    "iteration": 14,
+    "image": "katkrkl_000018.jpg",
+    "rgb_sha256": "3fb6bcf943aa74cc188a77a8f7d8a19e47b8a82cb833bb5a59d93b0b8484f741",
+    "sha256": "d4f2216dda29455474862dba44bc536fe90cec2a616a1fc9d1b1648b4aab30ee",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000104",
+    "phase": "warmup",
+    "iteration": 15,
+    "image": "dd_000104.jpg",
+    "rgb_sha256": "b9218527b01cbcf0bdc8ae6db8276c9aa29042ee184ef7a7eddb356e6bba12b5",
+    "sha256": "f9b7021ab77521f10478348d72afd7b12a2c9c03df678f7ce9ec67e48814535e",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000052",
+    "phase": "warmup",
+    "iteration": 16,
+    "image": "dd_000052.jpg",
+    "rgb_sha256": "1148b669c709ad0c484403c88c176652d09bbcd50015bbe9f9e514d8d7bcc4cc",
+    "sha256": "73f020677901e8178706d9be0dfdb442728ba6f3654b3e209421016192e9d989",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000241",
+    "phase": "warmup",
+    "iteration": 17,
+    "image": "2_000241.jpg",
+    "rgb_sha256": "a87ab57ad7a815a5c19d4664e90b0229f266e8f11d1ecf1e7b6dad3f7ce70eee",
+    "sha256": "11a053c45666bfbbd2792080cf7704844679d13aaa56d2197573d9b1f98bb057",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000061",
+    "phase": "warmup",
+    "iteration": 18,
+    "image": "2_000061.jpg",
+    "rgb_sha256": "68030803bf83f5c3ad99d8e0ebb6b8d006f129ec289ff6f0cdd384695c7c0d74",
+    "sha256": "895fee5eb2dc1a097de8dbb139aabf3fad9366d652bb05bde44197f0da391574",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000089",
+    "phase": "warmup",
+    "iteration": 19,
+    "image": "ff_000089.jpg",
+    "rgb_sha256": "655dfeff863cd4bd9cbcc8993112942e85133341dd0c5d95e030df6d0191352b",
+    "sha256": "453af987aeeb51514c3a11568532bffd2d4656c48a3aca82ab9b6e43e4b15783",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000041",
+    "phase": "warmup",
+    "iteration": 20,
+    "image": "ff_000041.jpg",
+    "rgb_sha256": "63509932b7209699a72129baeb6920630adfee54ede435faa668eda4b36fc768",
+    "sha256": "eafd19a4d42d0ed9217d0109f1a2f47d2e90d66fe21db63fe73116b70318aa53",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000009",
+    "phase": "measured",
+    "iteration": 1,
+    "image": "ff_000009.jpg",
+    "rgb_sha256": "89628fee832021ef4abe69fbe34eeb2b44e7dd0a8a9c23f2e80e0bcec83914d9",
+    "sha256": "82d0b4aff9700f7dd62eedec405ebd01b09b928bb2c43738358be42fc80c638f",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000092",
+    "phase": "measured",
+    "iteration": 2,
+    "image": "dd_000092.jpg",
+    "rgb_sha256": "081dcef10bc1288581dbf6cb2fb3b4c94c713ccde53b086d35ab6eba8ccae58d",
+    "sha256": "1839484534b08817f9620488c097fa1e78d2bfc35b19ae32a761f740746cbb5d",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000052",
+    "phase": "measured",
+    "iteration": 3,
+    "image": "1_000052.jpg",
+    "rgb_sha256": "dc86c5c19c6f6cd927f0c75652e65a8e4a76d2c2335a573d18d8e3943e30be39",
+    "sha256": "cc2e17b3ab1c18a51c4c4c12741d35f60cab1ef788ba8f007c1a3006f35b5d2e",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000134",
+    "phase": "measured",
+    "iteration": 4,
+    "image": "ff_000134.jpg",
+    "rgb_sha256": "5dd0e412a42f252467f8bf74eb23e0954dd31fcfdaace1d5e9202e0ec7ffa6b4",
+    "sha256": "460c2220357a2770d267d5d82eae6146e15e42cb81b2e63d1390328c6d14f189",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000048",
+    "phase": "measured",
+    "iteration": 5,
+    "image": "dd_000048.jpg",
+    "rgb_sha256": "255dd985a845be398049c2df2f971e478c1702417bc781a60ad65794681891c8",
+    "sha256": "0dd0cd5d5661e36558d9032469ff676791b81f1fdf01910d3f47ae6ef6bb6ffc",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "3_000019",
+    "phase": "measured",
+    "iteration": 6,
+    "image": "3_000019.jpg",
+    "rgb_sha256": "020123aefb7ef66e1149cbfd47038af0e6ea0c9f2358672ec81c92512cb757d2",
+    "sha256": "b2fc419476a889a16e445c9798bec489ce7962defd62253b0fa88d440b0fec31",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000058",
+    "phase": "measured",
+    "iteration": 7,
+    "image": "dd_000058.jpg",
+    "rgb_sha256": "47f311fc486d0b5278fd6ff9395bac1fe9b3ff43016ded114138a233d8d78a2b",
+    "sha256": "ede34059242edc91910c04e93925893225bc15f344ef68bbf2907ea8eb5ade98",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000072",
+    "phase": "measured",
+    "iteration": 8,
+    "image": "dd_000072.jpg",
+    "rgb_sha256": "4784dcec82d265bffebb8bbfe97e7f39c25c6678c58d15a35ac67eb0d9c223aa",
+    "sha256": "57bc1794ccea1f18dfb724f77ef24b8697bb2617ae4eba8dce46f51dc7735335",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000193",
+    "phase": "measured",
+    "iteration": 9,
+    "image": "katkrkl_000193.jpg",
+    "rgb_sha256": "840b489e199e7e9937e3ed3cc42f33e85bd817c976380afe14d71a43fda76d3d",
+    "sha256": "e8c8294b9623334c5eb1718fdc710fee1245b22f4e81d937bceb7aa78b1e3c9e",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000037",
+    "phase": "measured",
+    "iteration": 10,
+    "image": "katsr_000037.jpg",
+    "rgb_sha256": "5ddbe6f2d5964103e5c6cb576e66e6ba47f110dd8a95e9c6020f5294e733bea1",
+    "sha256": "d92493b3c16f263f47b2e26006f650d005abfb28a9a6c404d2dae0bc3be63d81",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000175",
+    "phase": "measured",
+    "iteration": 11,
+    "image": "katkrkl_000175.jpg",
+    "rgb_sha256": "9e3a75923c7bac399b94c5bc1b83f73ad00998b83df7319f6d355981d2315817",
+    "sha256": "d578002ef4ccb65f76d04b262b3f959ad8cbf001e7e20a1dca3badca50491151",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000078",
+    "phase": "measured",
+    "iteration": 12,
+    "image": "dd_000078.jpg",
+    "rgb_sha256": "e3fdb1c839eedca0b52776bbdddb7b113dfc56a26898d749fbad0f249cdc1731",
+    "sha256": "966ebae276f17315dc0d4c030aa7b012b6e03ff0e2bd5b677d2b4d11c42fa0d9",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000154",
+    "phase": "measured",
+    "iteration": 13,
+    "image": "dd_000154.jpg",
+    "rgb_sha256": "6619ac475e5c3ae6162a9bf4f01e083414a28c1a0c7994b7d71d3d7dc7d4919e",
+    "sha256": "6fc51e57545728a8e62da3e9e71746ac195bcc10b06d534e36917a0f4f8dc676",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000111",
+    "phase": "measured",
+    "iteration": 14,
+    "image": "dd_000111.jpg",
+    "rgb_sha256": "696a3b8354b8973706ec41006341362b5e1b9c21e7f04e1c117c35555228cd00",
+    "sha256": "fc47ced6bc30c55a631f77077269acc93ff770f2529953b1d0332095534437f5",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000123",
+    "phase": "measured",
+    "iteration": 15,
+    "image": "dd_000123.jpg",
+    "rgb_sha256": "304aa301cac6f959338f8b9972fa45d00f13503346fad68ac6d21c9fb8a91849",
+    "sha256": "7da427399cd4b0fe4aba6b6388d468b2b5a80416a53d3bde73270839118b9607",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000126",
+    "phase": "measured",
+    "iteration": 16,
+    "image": "dd_000126.jpg",
+    "rgb_sha256": "4dcaaba4065939b05413bc105a5054245094f7091299eda44d8a25bd38b78b27",
+    "sha256": "74751b42b0a94f1f99fed240a14f9e73c9baef92d3663396aa61896fc987c422",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000139",
+    "phase": "measured",
+    "iteration": 17,
+    "image": "2_000139.jpg",
+    "rgb_sha256": "0e6db8d5e6743fe6a4cd49b2cd95fddeb3a73d33efd15655bb0baa82441952db",
+    "sha256": "8bc4a7a63299f4dfb2a97559bd6b0927dc08de1b115b979c039ae45cbebecf8f",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000088",
+    "phase": "measured",
+    "iteration": 18,
+    "image": "ff_000088.jpg",
+    "rgb_sha256": "00f8e39bc47c5dffb11b62c4351909567b01deaf5f99a4fb2f259687be8be989",
+    "sha256": "0427bb9eec2699af1fa911dfc4f3ef97dc6aed522a33486eff02520e8bf8309b",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000077",
+    "phase": "measured",
+    "iteration": 19,
+    "image": "katsr_000077.jpg",
+    "rgb_sha256": "4bc098b704e335da21f9c35bfa424cf6636ee947f594f33b9466cd328ceb3f40",
+    "sha256": "d0fe014530c47cf0214c25f5b990bb2d06a6e8c8980d2efeaf98ed1ceaeec6c0",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000131",
+    "phase": "measured",
+    "iteration": 20,
+    "image": "katsr_000131.jpg",
+    "rgb_sha256": "907bc2aae78ad0c94eb49f3760a1d415d3ea32d0159be70134bc96b6b4b0198e",
+    "sha256": "0dabcd34609a802570c466a07712e774ab68d073fe3b48141439ebfd83f1f62e",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000032",
+    "phase": "measured",
+    "iteration": 21,
+    "image": "ff_000032.jpg",
+    "rgb_sha256": "b6ece2939b5d0202feb97c3b412f28944a19d59826f17361751153607fcb572f",
+    "sha256": "7d08bc81b758084a913b262b3b74920657313f1388c7ec1d842eaf10a4493edd",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000114",
+    "phase": "measured",
+    "iteration": 22,
+    "image": "2_000114.jpg",
+    "rgb_sha256": "a237d4bdb326fd6411178bd2bdb3e23477df31f79c1bceb74498b9058174a565",
+    "sha256": "cf86938f3f7908ee275778bc834b4e80483adf05d61591e769b3183abe5529f8",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000010",
+    "phase": "measured",
+    "iteration": 23,
+    "image": "2_000010.jpg",
+    "rgb_sha256": "1fdb4f42fa374e557d0bfc38e88e25e9e1ed001a3e023fccdf0d7ebb96a62ebd",
+    "sha256": "13c5f2298a66933bea0900caebcf4ba30b264590f83278a709c8f00769db2fd1",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000110",
+    "phase": "measured",
+    "iteration": 24,
+    "image": "ff_000110.jpg",
+    "rgb_sha256": "78ef37d63b4c8ec5d29101dc38de8a8cea382855d8305ad6ecf15f5ccb8e6273",
+    "sha256": "3d8eaf5f259b6ef640df491ea01240a471585fc8f492d72984ab7d11e7e844b8",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000283",
+    "phase": "measured",
+    "iteration": 25,
+    "image": "2_000283.jpg",
+    "rgb_sha256": "0bf744bd0ee132a40e078c45723c81b8d46c2887f3aa3507cc63ca98138eeb1d",
+    "sha256": "a576ab1109c21aaaee4bf39da3403cc7734d79e4a8d64c8311ad4beb3ccf16d4",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000267",
+    "phase": "measured",
+    "iteration": 26,
+    "image": "katsr_000267.jpg",
+    "rgb_sha256": "138fe9f856f23346750ec8eb96039ff3afd1a8d093ed605fe7330cf68e236168",
+    "sha256": "ef221dc285d1394b6d2fc86f6deead6718bca580efb041ea8476bc45accf3cc0",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000232",
+    "phase": "measured",
+    "iteration": 27,
+    "image": "katkrkl_000232.jpg",
+    "rgb_sha256": "c08d5e9645868e2d1011693370560b36b8508bae1f1759430335a91b9595e8a4",
+    "sha256": "204b87e09a234fd84308828ce8269e0a251ccb400a5f5545cb9fb7cb0fca3983",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000097",
+    "phase": "measured",
+    "iteration": 28,
+    "image": "ff_000097.jpg",
+    "rgb_sha256": "9e7438fadf641aa1ed9d0d58d9d9e5cd5b6ca5e1c8fdc20709c687728534482f",
+    "sha256": "e71c6c3af7e2c5d900bdaf24c1bff4ca9000c6e73422554943d8b830e7b26372",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000255",
+    "phase": "measured",
+    "iteration": 29,
+    "image": "2_000255.jpg",
+    "rgb_sha256": "843bc76900a6799c69526efcd25d797bbbf1d355eafffe4b46a7ae0469c01de3",
+    "sha256": "6392618df8c70ee340d54a25b865d80891a202d7ed5ab5fe88810b8fdffdc5cd",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000137",
+    "phase": "measured",
+    "iteration": 30,
+    "image": "2_000137.jpg",
+    "rgb_sha256": "098c05b7a01c3f1aaf6b4fa2c2e483e7a53908b6c4ca9fdc474970e72d0c7373",
+    "sha256": "720d3e5ce72c16dea46b3b2b18bfdd463151721f4d69e79ec74ac6bb239191dd",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "3_000053",
+    "phase": "measured",
+    "iteration": 31,
+    "image": "3_000053.jpg",
+    "rgb_sha256": "7b787199fddc4931aa57598973f55dc1177fc5510c48e55cfde588359c10d62e",
+    "sha256": "feadd1438533079a41742ab34455b223b1048286aa22f67d9bde7079c9536675",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000054",
+    "phase": "measured",
+    "iteration": 32,
+    "image": "katkrkl_000054.jpg",
+    "rgb_sha256": "f99f81eecd4715d76ffba7ba60efc0e9eb2be0d25cc40b951a12c52696a7284d",
+    "sha256": "1fc03917fff6418320b6b91375400645d7dc732296a1bbe505a2ec872a9d49d5",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "3_000001",
+    "phase": "measured",
+    "iteration": 33,
+    "image": "3_000001.jpg",
+    "rgb_sha256": "27e584853eb41062598d3802aa1d53e6d3c753a41146644d90257a25f04830f1",
+    "sha256": "5dd67e164ddc1ce574080afa0b74aa55c5b477e10aefc7c81de1b4d33c6a1c3b",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000097",
+    "phase": "measured",
+    "iteration": 34,
+    "image": "2_000097.jpg",
+    "rgb_sha256": "4358b0615965fffb839fd56ad2a010cc8771d630e57a804c5b20589aa6083dcf",
+    "sha256": "44f55f252acf6f5959f3258753cd748f743e19e15ba8a05f7eac7970b9607dbc",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000069",
+    "phase": "measured",
+    "iteration": 35,
+    "image": "katsr_000069.jpg",
+    "rgb_sha256": "eee4db84baad445904ad58f0a42f5a694925f0239334973cd24643675c5487cb",
+    "sha256": "0fffca87364d3e7d64c38b65a58b768349190e40b3ff8b3494994eaf6e852e0e",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000003",
+    "phase": "measured",
+    "iteration": 36,
+    "image": "dd_000003.jpg",
+    "rgb_sha256": "c240ca3eed028f0ca73fe05acf5bd69136480f7ce6b223cae32f9056b80da93f",
+    "sha256": "3c8c958ffeb895feea5ca97df9c902d38d044dd40ba586e55d3332f97bcff6cc",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "3_000071",
+    "phase": "measured",
+    "iteration": 37,
+    "image": "3_000071.jpg",
+    "rgb_sha256": "c4c4def17a36007b83020fea105d756b5347b92c1f5b860bd8f279520459bbaf",
+    "sha256": "dc4f33ba50877c5fafc6d664924973a9544fabf7f92f657735ba49ac1762add6",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000187",
+    "phase": "measured",
+    "iteration": 38,
+    "image": "katsr_000187.jpg",
+    "rgb_sha256": "51bb09ea084ed9dc1bb16172859de75ec817a3708438278899cbb6b546f9bfee",
+    "sha256": "cb3f119810393963fdb1e556cc444602618a3d76ac60ebb5dd9af545a20e9df6",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000147",
+    "phase": "measured",
+    "iteration": 39,
+    "image": "katsr_000147.jpg",
+    "rgb_sha256": "cf3eab2ba772b528fb1cd9907b010c60b96942e27b30a3093a91c4904b590c67",
+    "sha256": "ae5d7b4bd9efb3c0a4b77f3382b903c6f62c4c13461e7c5853c794c19aba7986",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000163",
+    "phase": "measured",
+    "iteration": 40,
+    "image": "katkrkl_000163.jpg",
+    "rgb_sha256": "0b2bc0d79dcaae3783bc90b49bd6297ba8fbbae4e04330f0eb0ab464862b07d7",
+    "sha256": "4bea262af10ee63304752726e370c85a6eec24615aac200703e8f6c36e89a7ba",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000086",
+    "phase": "measured",
+    "iteration": 41,
+    "image": "1_000086.jpg",
+    "rgb_sha256": "7f3b3607f25a0c883c4a7d32263a4464bb82100c04aee3c3be876353666ca7ba",
+    "sha256": "b15a602fc353e7e63d912ce3d75e3f67051b7b755fc4e74a5a8cc584155ecf78",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000026",
+    "phase": "measured",
+    "iteration": 42,
+    "image": "ff_000026.jpg",
+    "rgb_sha256": "976ebb3b771dcc5b2df196d644735e90d78fe32936fcb6259abf173ef97a32db",
+    "sha256": "82872438e5d72b077a931f44240dfadf68dd5f681aba8f33017787587639b18f",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000218",
+    "phase": "measured",
+    "iteration": 43,
+    "image": "katkrkl_000218.jpg",
+    "rgb_sha256": "db680769d747ce7f3a0b26e433bb77998f0c8ad4f8e6b66f2d1797efabee6058",
+    "sha256": "912c962c60b816cc14a2d94393597c864e08c9dde181f7031cc63b0a63ef32c4",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000112",
+    "phase": "measured",
+    "iteration": 44,
+    "image": "1_000112.jpg",
+    "rgb_sha256": "067e7d42379ccdfa8b223d2b0f19b1bd3b87a46f4e0a17864fb4c49217a262c7",
+    "sha256": "929c84726918b8bcb04f50adf3f166b64009da36d16e7dd63d63552d18774131",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000013",
+    "phase": "measured",
+    "iteration": 45,
+    "image": "dd_000013.jpg",
+    "rgb_sha256": "fe7c90da590f7a1720432e4a393fb9d27bb0693c55c4005c4a68cf343fcc4e83",
+    "sha256": "c4b6b08cbe27f0c43864296938fb633e081819a92b4a3a057e1594e3cfcf435a",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000158",
+    "phase": "measured",
+    "iteration": 46,
+    "image": "dd_000158.jpg",
+    "rgb_sha256": "732e18ac1dc9168bf330bede148f6a1c9aee923e9a07d61be80bdcd50169c1d8",
+    "sha256": "13f28f37a764d5baadbf7c1b9bced6b21b16d3ae859765359313f05061a04063",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000063",
+    "phase": "measured",
+    "iteration": 47,
+    "image": "1_000063.jpg",
+    "rgb_sha256": "83f09bbb3c6301d3a91e14efa4c95a0f87949a1be7ec6579bbd68de4a2549f83",
+    "sha256": "98529c5572db2d7aebf3f205cea5924892109d9c071868edf7addf8da37a2479",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000062",
+    "phase": "measured",
+    "iteration": 48,
+    "image": "2_000062.jpg",
+    "rgb_sha256": "583bfdf5ca52254c2ee49bcb461320e8669af38b33850dda1c6fb6c0a9120279",
+    "sha256": "dae40775add6e7cf7183127f1b34923fb07c4cdbbd943ada76d221f337e7913f",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000241",
+    "phase": "measured",
+    "iteration": 49,
+    "image": "katsr_000241.jpg",
+    "rgb_sha256": "716240db2901485c76a195b3aac22a07ac54cf4ca683884ad93e96ea553634fe",
+    "sha256": "3ecadfe6cf507add1d253b220aaca07b1a55d3f48d608af309b682440adddc74",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000060",
+    "phase": "measured",
+    "iteration": 50,
+    "image": "ff_000060.jpg",
+    "rgb_sha256": "5f7d0546126045cd91c44bd876c6e00a6d514e8f340615b369cd70b9e746efc3",
+    "sha256": "088eef11a40165d1e5ba89b34b56a439a189dc15173c0eb6f36791083e2bd35f",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000176",
+    "phase": "measured",
+    "iteration": 51,
+    "image": "1_000176.jpg",
+    "rgb_sha256": "7d26bc4d717e7a23c370c79687151e808294dc65fe93348abbe04acaaee6e618",
+    "sha256": "e437b8cccdf263c2c6bedbd4f44ba1ac1e14f93cbcb643e332b054ce220c1726",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000011",
+    "phase": "measured",
+    "iteration": 52,
+    "image": "katsr_000011.jpg",
+    "rgb_sha256": "0d80c6435b7a493ed3291577b5da595903b92437b0944edcb64d5732522fba80",
+    "sha256": "2f89ee0d52a410a7d8174049e88b34794e2136f42722aa2702870e1c59111bb8",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "3_000086",
+    "phase": "measured",
+    "iteration": 53,
+    "image": "3_000086.jpg",
+    "rgb_sha256": "89ca3df4c34064a61810d9aec51065c81b29a04e5da7ba864ae88905c7f0fd5e",
+    "sha256": "6ac0981768877c2643e0b6aef44ab035e080efb78e80f2376d86e935b077d1e1",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000168",
+    "phase": "measured",
+    "iteration": 54,
+    "image": "katkrkl_000168.jpg",
+    "rgb_sha256": "243c109193c95a0adfd6d5493eada565e15d9c69b5b2017cdb6905e3c625dff5",
+    "sha256": "bd61f79511ebe7454a3b2b58d145458211df6f734233c579cdefdca876b9bf21",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000038",
+    "phase": "measured",
+    "iteration": 55,
+    "image": "katkrkl_000038.jpg",
+    "rgb_sha256": "701a070e963580f28fe11bdb9d7f0ed6ba5cc597faf75baae18775a665edf88c",
+    "sha256": "0109630ddef22457a89c2676939818a9e588e32dedfb5cc9b8a5ec97644c0896",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000132",
+    "phase": "measured",
+    "iteration": 56,
+    "image": "katkrkl_000132.jpg",
+    "rgb_sha256": "b93e470cb61916f217a9f145068c4a0e5216abe63c11f8abf0c5b0b881421015",
+    "sha256": "d841b1d06eaae85b019998de73f64c9c1fe3538e6454810bb191441d90e2edb5",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000019",
+    "phase": "measured",
+    "iteration": 57,
+    "image": "katsr_000019.jpg",
+    "rgb_sha256": "7f788542257ce30080b44e5bfb136037aac89fd4b0477be9fb28387c9e400774",
+    "sha256": "104e2b7a2a80a15faaf2a7889f27515aa05e241b60a221672db76cfd11b45684",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000106",
+    "phase": "measured",
+    "iteration": 58,
+    "image": "katsr_000106.jpg",
+    "rgb_sha256": "971da2cb422a5fd80bee98134c3b7c89dea0eec993d08a24ca09aa243fbf8cd1",
+    "sha256": "9e14f99f5bf897cfb96b9dcae2aef902effd4237e8c7284fb0bacde248ce8f73",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000223",
+    "phase": "measured",
+    "iteration": 59,
+    "image": "katkrkl_000223.jpg",
+    "rgb_sha256": "c3680d453a7149796524c5cb7e00ffae89afe3a6df08d766a0d79e08924235aa",
+    "sha256": "70136bbef160b18a37287608cc56c45debd62f120f350221c0924268101996fc",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000222",
+    "phase": "measured",
+    "iteration": 60,
+    "image": "1_000222.jpg",
+    "rgb_sha256": "e6f26ad9f0e7ce34577650a571dfffcc3c0c7fb6fb669952dcee8fff3b240ff8",
+    "sha256": "1722c9655bb95935f4ab5300835cd51ff0e266caf2cf1db71ddc8aeafa5e5003",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000195",
+    "phase": "measured",
+    "iteration": 61,
+    "image": "katsr_000195.jpg",
+    "rgb_sha256": "0ec29f26979e3bf16692a4ce742ad2c58f53784d0de6a9812b8c24572a4ee188",
+    "sha256": "9b9567530cfc864cd5350a4caef57232ef7865c92afc99e45e4570d979c0d9db",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000223",
+    "phase": "measured",
+    "iteration": 62,
+    "image": "2_000223.jpg",
+    "rgb_sha256": "c1f2473a63d8dd224e58258f00f584f296b337fee5d8b697d411db394910456c",
+    "sha256": "eeafe0df2959de1b2f3f5e18a2fdd324f5e2c05212c3720a919d31f58a9e80cf",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000213",
+    "phase": "measured",
+    "iteration": 63,
+    "image": "1_000213.jpg",
+    "rgb_sha256": "a9b8b2df32a9f803b25943e3b08ee3974064bff4b9664732d4c1f79d298f6d40",
+    "sha256": "834b06d41c98c282175d4d26399af0c8bd33e7483cc4592f67caed22adc50473",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000278",
+    "phase": "measured",
+    "iteration": 64,
+    "image": "2_000278.jpg",
+    "rgb_sha256": "8a39cbb46341b3185ac73e6b2d200e4a2920c914037b71543fb0b777eb0f0f35",
+    "sha256": "44a857a6a6923ef828de322e102bc8132a08d8c4fc73d761ce4ee60041218370",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000049",
+    "phase": "measured",
+    "iteration": 65,
+    "image": "katsr_000049.jpg",
+    "rgb_sha256": "e9f36094a12846e7b26f1d4b79a5fa09133b2b6d9e63df823b8b0643f71f1b35",
+    "sha256": "2b0267503144c506280ef1796d45ad4350c4c51f60575918898eebd16fc59556",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000034",
+    "phase": "measured",
+    "iteration": 66,
+    "image": "dd_000034.jpg",
+    "rgb_sha256": "79d81a6f5be3f20471658463cd89d451f591afc87e10678e47cd2e26c9065ea9",
+    "sha256": "e6f0e1491ff90bd9e845ef50d9a8f86733cdbd26066784b1130057f85624d3ae",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000021",
+    "phase": "measured",
+    "iteration": 67,
+    "image": "2_000021.jpg",
+    "rgb_sha256": "c7a2900a18223be40b3efc2f4fae877f2868b1ccd8eaeb238b369ea61574de16",
+    "sha256": "0b256d180d543701ecf330d75c12bbdf9664bafbe499221032a21890f0bee473",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000095",
+    "phase": "measured",
+    "iteration": 68,
+    "image": "katkrkl_000095.jpg",
+    "rgb_sha256": "ad49da501a407e5ca08e7bfd121675c1c72e8ce3b6ecf32ba62d878e4eaa18b8",
+    "sha256": "0dacb81355f4b0b1f530ca772f54503d4a1e0587a6658940471873db5641eda2",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000209",
+    "phase": "measured",
+    "iteration": 69,
+    "image": "2_000209.jpg",
+    "rgb_sha256": "88e2d0ed2a23673fce39e2c7859c2b11f6096e867c3ac0190c8e3ab1a2e0ff95",
+    "sha256": "e9c0df1cce326bdba12fe28b48aa761f92fef8f3359a44cb6421b992b8c51a7c",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000024",
+    "phase": "measured",
+    "iteration": 70,
+    "image": "katkrkl_000024.jpg",
+    "rgb_sha256": "36c00843355f25e15a354b03fa046e5d1548a8fdc7fe921026476ab6e5f5a395",
+    "sha256": "ad374bfa071725e0097d62ab29e5168968c67b6eea22938457875080ca841cc1",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "3_000134",
+    "phase": "measured",
+    "iteration": 71,
+    "image": "3_000134.jpg",
+    "rgb_sha256": "1ecc915934b4bbc83ba6ebef027cc6c409a907abdf269049244c92fde9658957",
+    "sha256": "00b056b93cc4dada191bde733063f3d73d4f866e8f72f85aab994d3ae9899766",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000008",
+    "phase": "measured",
+    "iteration": 72,
+    "image": "1_000008.jpg",
+    "rgb_sha256": "ff58f1961f7f704fbed3c9dc475ac28527bfcf79f29b4018b9103dbecce0c8e5",
+    "sha256": "0993493513b55e4d09db7aa556d73b83b6419d11c026d75d4719408e3a313f34",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000147",
+    "phase": "measured",
+    "iteration": 73,
+    "image": "ff_000147.jpg",
+    "rgb_sha256": "2fd8d364db81cfaba8bf10747143a7df6aed31f42942134ddb39b6cc9dedcccb",
+    "sha256": "eaeb1aed1308b59c1f46d8330dcc66e9306737d84e2ae85e8b0a8653efcdbeb4",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000217",
+    "phase": "measured",
+    "iteration": 74,
+    "image": "katsr_000217.jpg",
+    "rgb_sha256": "1f729c3ab9270829020abf682a7dc0f5bc43efc93085748cc3c389b0639fb091",
+    "sha256": "297062a65f9e9a83e305575d187ccbc7c520308cf40f06e7f615a0343cdcd05f",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000052",
+    "phase": "measured",
+    "iteration": 75,
+    "image": "ff_000052.jpg",
+    "rgb_sha256": "e51744c7a396dd313504600afc530e5716e870b9724777ef78b677dd7d92ee87",
+    "sha256": "6e53981f72707257df81a64e4e97485afc1e029ac4c835caf45dbe76b625bc0d",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000028",
+    "phase": "measured",
+    "iteration": 76,
+    "image": "dd_000028.jpg",
+    "rgb_sha256": "792b2df6a3dea7e507f86d71bc5f38b777f3ffe17253c5c0c815e7b795afc35b",
+    "sha256": "6ce21997a7ffdd9899b015ebca9e2595c85a6dad4dfcc54629bbfa358cbdfcf9",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000235",
+    "phase": "measured",
+    "iteration": 77,
+    "image": "katsr_000235.jpg",
+    "rgb_sha256": "b7b7fa0dc378a218d0697589d68ea22cdb94bb7952598177c7cb645ce403efce",
+    "sha256": "71b4c0bac5bb29b6e2780b88051de196f443bc60bea97ca6ab24f6c78607da19",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000094",
+    "phase": "measured",
+    "iteration": 78,
+    "image": "dd_000094.jpg",
+    "rgb_sha256": "2159ba274d4f84d1a571fbe7be8aadc0b15981d5babd092f5f0e595032e8efac",
+    "sha256": "9912f8cf2313bcefaaa35c25475fb6effde9147114c330e2a6c6966d6eab9022",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "3_000137",
+    "phase": "measured",
+    "iteration": 79,
+    "image": "3_000137.jpg",
+    "rgb_sha256": "128c3970828a78f1e5c85834d308677f4349db630dba7999cc4b48ad9c961405",
+    "sha256": "df85b72d11f466a22505fef94715cd56ab625ecbda698cae6bcfa96b1ab61b10",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000075",
+    "phase": "measured",
+    "iteration": 80,
+    "image": "katkrkl_000075.jpg",
+    "rgb_sha256": "bf6661a2b9326951422dd8054ed139bb34cd8e298aa9baba65446419f3b513a6",
+    "sha256": "5555237b86e6acc6a81d28f86ea10658130d1e641f20e18ca0d9da4aed82cc8a",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000276",
+    "phase": "measured",
+    "iteration": 81,
+    "image": "katsr_000276.jpg",
+    "rgb_sha256": "7380f8f49f6bf2bf4f8610d98c4a09435b2c64f58cc7062f1b8ddc3ef3af9555",
+    "sha256": "7597a01a8c28dde461eab63c58ed300eb7da71aec3ee6257e976d25fc7a98e66",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000022",
+    "phase": "measured",
+    "iteration": 82,
+    "image": "1_000022.jpg",
+    "rgb_sha256": "42cefaeedd82e1b7a9241f45c6391cdb58644aa018dcca4c2d38b9955a697512",
+    "sha256": "d5decd40251b1722c00db2fd88e9315d764a0818981c2f6af7e0d00a9db2e66a",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000116",
+    "phase": "measured",
+    "iteration": 83,
+    "image": "katkrkl_000116.jpg",
+    "rgb_sha256": "8f84eb1e69da58929925d4541701a7c9d85157e63c9ae23f0031d7023deff51c",
+    "sha256": "1b27a3fe2b1019d7a80e52da614bbd4942916c85010a1d042278359dfc8f6636",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "3_000111",
+    "phase": "measured",
+    "iteration": 84,
+    "image": "3_000111.jpg",
+    "rgb_sha256": "47274536f1e1fe6881a537de98bc421cee5dd6f1b18ec27a0bf3a0c906fb586e",
+    "sha256": "1b3258be1fbe5db1906969ffb08229dad51275b11dc0a78f6bc91de6d6532501",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000068",
+    "phase": "measured",
+    "iteration": 85,
+    "image": "katkrkl_000068.jpg",
+    "rgb_sha256": "01894ec5688c636b9dfea085510e34b563f709955831ff84fb97bae08d5e024c",
+    "sha256": "56446981a6edd2f790404bd076103699d43cad4e4f03d6e7bce0b2bba4c2033d",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000151",
+    "phase": "measured",
+    "iteration": 86,
+    "image": "ff_000151.jpg",
+    "rgb_sha256": "00eeade3ed083e635dd312c38bb84841c81b831938ecb550dc10280c22155fd4",
+    "sha256": "3db03b813c84cdc7123b21433d5ce7c88b15cd86a5fab19955e96cde1bb34e5b",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000172",
+    "phase": "measured",
+    "iteration": 87,
+    "image": "katsr_000172.jpg",
+    "rgb_sha256": "65c51d6f3c2d54c3b81250fd068282fb8467db6a8c1f9fcfcb29acc1679a4f3b",
+    "sha256": "33abd8ec8c3f8f37763fe512e498d652cdbadbe4e3c19f20d29f03d26cb4915f",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000163",
+    "phase": "measured",
+    "iteration": 88,
+    "image": "dd_000163.jpg",
+    "rgb_sha256": "65f8ce531cc8253aad8315ff32702c37c9c7a9cdaeeca9f3d6066643d758da18",
+    "sha256": "3aaa2bbff2a3a215566459222a865699292ae943ba2e0d6c2f02e883392620d7",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "dd_000181",
+    "phase": "measured",
+    "iteration": 89,
+    "image": "dd_000181.jpg",
+    "rgb_sha256": "4074f39fe464f6f0da571e40a09ffce02d0cfbcae6f29f7b785c3971ac03c102",
+    "sha256": "8e5288119a71a2499effde614073d01b3fe39e00e576c6cbc94c77b525c14cd6",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000186",
+    "phase": "measured",
+    "iteration": 90,
+    "image": "1_000186.jpg",
+    "rgb_sha256": "97576adc8a37c87158a457d62bb99f4a09713ee714e1f79878becd36281d3e5e",
+    "sha256": "08c40942f73b55f79d3889af11a90b9db0d063de3a0b1cf219b2db74175bbf46",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katkrkl_000197",
+    "phase": "measured",
+    "iteration": 91,
+    "image": "katkrkl_000197.jpg",
+    "rgb_sha256": "df83cc5babd3c70b89ade7b4aa0696b467f029fafbf0e56614f4aaff33495b62",
+    "sha256": "a3c68a69a53fa0803b4199e6b3c5bf313a8bc8c581f6c864dd49f642c29e8bef",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "ff_000046",
+    "phase": "measured",
+    "iteration": 92,
+    "image": "ff_000046.jpg",
+    "rgb_sha256": "b7e19bedff5cc88538acb387206ceb75ea6beac2d617663ab2f02514c8134d9c",
+    "sha256": "d73d0d397eb0b960f2bdca8d1aa87425018ef438dffafad9eb4f5b54c682ec7b",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000097",
+    "phase": "measured",
+    "iteration": 93,
+    "image": "katsr_000097.jpg",
+    "rgb_sha256": "d3a0e1be484e23b9f407d7339308c5f01455d35be8d1e0d5a0f61f1c562bb273",
+    "sha256": "7a2d1a796357f8607566cf3327d060e8e587bcc1e911655a2f6d6e9af4e571eb",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000185",
+    "phase": "measured",
+    "iteration": 94,
+    "image": "2_000185.jpg",
+    "rgb_sha256": "9749b7dabeb4b62b2ee81f7d8f0cc90aace709aec876a993c3be91860683bc3d",
+    "sha256": "dbcfc9f6bd81bde2b01ba4aa7c7fb04786b672d9f4f6b25a89bc4f31bd571292",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000002",
+    "phase": "measured",
+    "iteration": 95,
+    "image": "katsr_000002.jpg",
+    "rgb_sha256": "ca3d473c20a62e6212eea33c51fbae7216a7623cc8894d1371b76c651337e8fc",
+    "sha256": "d0319ee42146eca789bde9a9d3aa67f228e8630f3e303b932af9b352dfe60d8a",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000175",
+    "phase": "measured",
+    "iteration": 96,
+    "image": "2_000175.jpg",
+    "rgb_sha256": "501f050c0a2ab9794e4e98dae2153cfe813b6b7f94a86ea89f19aa3531e2176c",
+    "sha256": "21193aea747727ae0b81bab251542de9784f432e0e9b2b886f1bb15599711bf2",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "2_000044",
+    "phase": "measured",
+    "iteration": 97,
+    "image": "2_000044.jpg",
+    "rgb_sha256": "427320b81c8a274ba1b7a6914933e7f2c5ec7f08725e64e17533e2f598148d79",
+    "sha256": "85358137375cdcf550d0bdb5ed23f18103f3114726e9b73a15620afe593746ac",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000136",
+    "phase": "measured",
+    "iteration": 98,
+    "image": "1_000136.jpg",
+    "rgb_sha256": "8f79e1d794ad25b378c9dd9a70ec79a0c143ad680364be4b955bfe0c29109de3",
+    "sha256": "bfe7f457aeda310fa42ca4057f8a96ddfb2e0eb3e1138f59a1a6b7ccf91daa53",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "katsr_000252",
+    "phase": "measured",
+    "iteration": 99,
+    "image": "katsr_000252.jpg",
+    "rgb_sha256": "463b03e2260c64107d77a0dc564ab311540a8e28fcdab8826a1a16a8934ca483",
+    "sha256": "1340c75ae6b9709c3669154c1926385aeb82399e7391795878155ab6f319d60d",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "Cijevi",
+    "frame": "1_000227",
+    "phase": "measured",
+    "iteration": 100,
+    "image": "1_000227.jpg",
+    "rgb_sha256": "565669ffed583ddb0628fa0a785065cfdbe04b035ae49b5cebeb9b64b4d41d3e",
+    "sha256": "d89492ac50937aeaffe2813c12b5d0c9443c82e8c6530b6acc075ea93141e7f2",
+    "resolution": "640x480"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001919",
+    "phase": "warmup",
+    "iteration": 1,
+    "image": "frame_001919.png",
+    "rgb_sha256": "f2b5508bbec99f26e018667c466f3bd971217670d3e8d3003e726480a4d0c493",
+    "sha256": "d79f4c8aaccfb05af38030fe6e3b59d71bcdf6f36a7ab6800fd35ce022c8c82f",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000268",
+    "phase": "warmup",
+    "iteration": 2,
+    "image": "frame_000268.png",
+    "rgb_sha256": "6b90854660cd2877cb1ff334def27aee0cbc3af0ca39aac600b577353e65fdd7",
+    "sha256": "3f03c8c43360cf302a79c08ab01a075531776e6c0bafaaa88ef7659b84122c6d",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002643",
+    "phase": "warmup",
+    "iteration": 3,
+    "image": "frame_002643.png",
+    "rgb_sha256": "9f1e81da4241abff62b834f11930058e5654d90a8564b76d1fd1dcf36126f841",
+    "sha256": "cf816fea53f94604ab037ef7fddca2d91d99ea432774a62814a6a806f609f045",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003361",
+    "phase": "warmup",
+    "iteration": 4,
+    "image": "frame_003361.png",
+    "rgb_sha256": "0bf3a92c7da5564e4a448e33742005b9a1935a57a87d98fcc89846983da01805",
+    "sha256": "064398deca5acba94c6e0276d9d85c9b1a3091c8164ca235a4fec1dec9fa9897",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002243",
+    "phase": "warmup",
+    "iteration": 5,
+    "image": "frame_002243.png",
+    "rgb_sha256": "7af353b11b12ffcf1c371f15df85d614f55da263a8e3767eac211792a18844f8",
+    "sha256": "570d95e19075767b48ec7cfd6373386bf998712da399475a9254ed73a647521a",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000554",
+    "phase": "warmup",
+    "iteration": 6,
+    "image": "frame_000554.png",
+    "rgb_sha256": "bb52add0199fb55c859fe501d7aef52a5e37aa99c7d5e34b4ca169d3e51fa0e5",
+    "sha256": "6202f8eb4eab3d1ceae6d1de83d84755f35887294384e9b501f9118f2484746f",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001767",
+    "phase": "warmup",
+    "iteration": 7,
+    "image": "frame_001767.png",
+    "rgb_sha256": "048324e28177520c770d941d34e4453d5e9dfb90e94bd6de12c16b27b651f4fd",
+    "sha256": "85fba9181f26539f44d59a70f8651d6ec595c5f591e2466bcbab667d4f515b63",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002636",
+    "phase": "warmup",
+    "iteration": 8,
+    "image": "frame_002636.png",
+    "rgb_sha256": "271ba9f1ef4d7cef167d78ccd8c47564130e785712200c88871f158b774862d1",
+    "sha256": "d9370205fa44cecc616aac8aac4c420b96673040cb086763a285f117ba9a6cc5",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001781",
+    "phase": "warmup",
+    "iteration": 9,
+    "image": "frame_001781.png",
+    "rgb_sha256": "46a34bd68942403aa97f904412f6787286f5551a5edbd15ee195bef9c88e7be7",
+    "sha256": "bd53dc35497a016068103c7fd568035df4a366c3ec1f510b44de80d676dcf8f8",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004182",
+    "phase": "warmup",
+    "iteration": 10,
+    "image": "frame_004182.png",
+    "rgb_sha256": "b126368fe482a08557d5b3e8fc0ca100fddc41fca91f54d33d09d033246aa335",
+    "sha256": "b8bb5a5a3bbfef052184d9c8004539f5607276913abe7af3f6469dbd1c74bf03",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003315",
+    "phase": "warmup",
+    "iteration": 11,
+    "image": "frame_003315.png",
+    "rgb_sha256": "ef50481306a4e0515d2ceb9273c016ad9d882c0f08c9037ab3a0d5030b765779",
+    "sha256": "523f9580feca879464f4de95b4cf17c586b5eee25435833c15fefc54661e8d50",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003843",
+    "phase": "warmup",
+    "iteration": 12,
+    "image": "frame_003843.png",
+    "rgb_sha256": "eabfa7447269cc7fb123588eb0bcc99970245fb4dd70724d75409d2cc9a3ee2b",
+    "sha256": "229a19bfe351bd8ccb665f8e50680b79c64fb86d29005dfd5562c33baa48d069",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001197",
+    "phase": "warmup",
+    "iteration": 13,
+    "image": "frame_001197.png",
+    "rgb_sha256": "5d887365186d168e773363b7589144d675100d41a4f5bfa6c7eea051c39d6439",
+    "sha256": "17fe74baf42170eb2fe0577f82b3d52a33e3f896b2a79d0ff5a2f0b0c873d708",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002218",
+    "phase": "warmup",
+    "iteration": 14,
+    "image": "frame_002218.png",
+    "rgb_sha256": "0e15667e13fdb3f440d8654113ddc3f796049626211d64a96b36e7541bb85e97",
+    "sha256": "9c8f53aec4a196d63e0060a13a079c5d92fa95c3868abfc766a74a81738540c4",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001169",
+    "phase": "warmup",
+    "iteration": 15,
+    "image": "frame_001169.png",
+    "rgb_sha256": "f363d9e3fdc3921cd131bbee3b658826ed8905e22c3293c0d89ceeb607191bea",
+    "sha256": "547a652e5432d74f463f9d0c2c244cdc7652c73802fb21d3842c7cedfbe2ce76",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002066",
+    "phase": "warmup",
+    "iteration": 16,
+    "image": "frame_002066.png",
+    "rgb_sha256": "9bd2278bc910782f951bde81ebdfd393d9f99601427ddc45ed7d84a6b4cb4726",
+    "sha256": "2fca57f71f8ee7f686c509f842ab6ef33c440153e900a2e67d1e4aa2c20a74a4",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002201",
+    "phase": "warmup",
+    "iteration": 17,
+    "image": "frame_002201.png",
+    "rgb_sha256": "8657b4a0813ec5c5a8b4a4ad1f44aef6d708048454377dc3d60ad96c61fd6cde",
+    "sha256": "ef696d4738fd9b8324549b94ccfbeb700630c9fb58c68de99f2d97bf08ee0f0b",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003589",
+    "phase": "warmup",
+    "iteration": 18,
+    "image": "frame_003589.png",
+    "rgb_sha256": "f7b1a1b3c85d6998f901326b752e147684a263f4d7a6422c11ed4737e429d3c9",
+    "sha256": "f1ba8dd5fad02e310d2234ae8f05ffe1e0efe033b06c140e6c9ebc94cbd1d96d",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003346",
+    "phase": "warmup",
+    "iteration": 19,
+    "image": "frame_003346.png",
+    "rgb_sha256": "fc5627ac2121dad937052f8c9e397f3bf8d38b2209a9f79e828008d24d853446",
+    "sha256": "0d348192bea4e466224a3f7ce4911b68424ff614da001277b6aaa1ef66863f0d",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003033",
+    "phase": "warmup",
+    "iteration": 20,
+    "image": "frame_003033.png",
+    "rgb_sha256": "fc32d9f5606f108e0dc83c3486c0db2e01a6c43a6fc1d7fff81d3e02b29dec37",
+    "sha256": "c9082b324c743e6d54ec0f1ba4989275dc635f5ca80dbd4a1facc6c535bb3edd",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000842",
+    "phase": "measured",
+    "iteration": 1,
+    "image": "frame_000842.png",
+    "rgb_sha256": "b55c39ed3c8347ce8992563571ce6d846e590053f45546257838d712e8c9b577",
+    "sha256": "6e1aa5cc93eb9e03b105a731c15cd8fcaf90a58b481d66ade326a0d7d49fd117",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001850",
+    "phase": "measured",
+    "iteration": 2,
+    "image": "frame_001850.png",
+    "rgb_sha256": "124a5c9853afd569d83d4e84d8456ec21f4f23849ca2d00eb32052937935b403",
+    "sha256": "4ead75299b48ac62190d33a65b3a7658ec9cb9de1a0aeabee01fc81b4c10503c",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000091",
+    "phase": "measured",
+    "iteration": 3,
+    "image": "frame_000091.png",
+    "rgb_sha256": "606ac63a48b590e87b179bab1ca7a7ffd6f1cf1115b8cad30cdd4d8ad6a07872",
+    "sha256": "778dacb54b079dc3c8da39e986a2f9aad452b82d664667c0ed4985b55a71f1de",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004408",
+    "phase": "measured",
+    "iteration": 4,
+    "image": "frame_004408.png",
+    "rgb_sha256": "5c71fff191f7c08d2e42a4b832ffc8f10da197c6ac2d4f584cf876125eb54cf4",
+    "sha256": "1e534d94dc0982ca3880b9d7f80ac2eff925463ca3f28ee327c5da2d0509c99a",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002047",
+    "phase": "measured",
+    "iteration": 5,
+    "image": "frame_002047.png",
+    "rgb_sha256": "0eb89a00cd123e4dfbbb8442235bdf097b1567d8fda2ae5f120838e2b3d5cb2b",
+    "sha256": "7acfa7da3c9ec0de327eab80d0ecf68aa7894e4adb9c44547b4331d4b0ec319f",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001367",
+    "phase": "measured",
+    "iteration": 6,
+    "image": "frame_001367.png",
+    "rgb_sha256": "eadfd4b1de66c0ee2b81a30aa9a275e1810f969a7ac0a959425c09f86284ec77",
+    "sha256": "c1ae2629b1522fc2c213e8469b75908caeadb8e7de74ec1a87a890f294b800f9",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002131",
+    "phase": "measured",
+    "iteration": 7,
+    "image": "frame_002131.png",
+    "rgb_sha256": "a93df32da03ec3204a1ca3a2f8d62ff7dd0faeb288ddb8639100fea8edec920a",
+    "sha256": "83e09501e9049b2ade6b05f8ecfdd7d6ecd76486f705ceed67b7c343483d23f3",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001196",
+    "phase": "measured",
+    "iteration": 8,
+    "image": "frame_001196.png",
+    "rgb_sha256": "5d887365186d168e773363b7589144d675100d41a4f5bfa6c7eea051c39d6439",
+    "sha256": "17fe74baf42170eb2fe0577f82b3d52a33e3f896b2a79d0ff5a2f0b0c873d708",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001124",
+    "phase": "measured",
+    "iteration": 9,
+    "image": "frame_001124.png",
+    "rgb_sha256": "fd7b7c0f0adfe09a4f320d88aa6f252b7599052bc4c29dc1cbc5907d35062936",
+    "sha256": "aaafcf2328fd6ce1b0a58e50125a469f2ff6a8162bdb5b99a9ea2cc3098c75e0",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002302",
+    "phase": "measured",
+    "iteration": 10,
+    "image": "frame_002302.png",
+    "rgb_sha256": "68709e4d647955511d83325d6cbc7a91c06e33e6431d0e7cfdf9435b4d552ab3",
+    "sha256": "a67ab00b5be30cbf7697d436ffc75947e6d74d908fe7daeb01a5b57ec969be9c",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002108",
+    "phase": "measured",
+    "iteration": 11,
+    "image": "frame_002108.png",
+    "rgb_sha256": "1fe4483c3b0da9a1ef78d84e12e9bbbb7471884aa4b73f2f264a5c98c636cbb3",
+    "sha256": "d82a3caf93f995d778425f4c200925670466847774b3198ce5b969319f88dfe9",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003340",
+    "phase": "measured",
+    "iteration": 12,
+    "image": "frame_003340.png",
+    "rgb_sha256": "3a9f6c50d20ef1e63b3d22523ff31df451a2a0b647a5392fdd01c4191d986891",
+    "sha256": "b6ef709ab363a675ac01ab7c70bd05bfb67f806749fcee6ff1ab02b32725d77b",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001914",
+    "phase": "measured",
+    "iteration": 13,
+    "image": "frame_001914.png",
+    "rgb_sha256": "a3eabc87787f6c457e3339375dadceaa12a04c979b30debcca9e0e49bc66bcc2",
+    "sha256": "2df7e43d002d77d7c5f2d7f56dffffe847642b09fbc37403696947c970059d9d",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001159",
+    "phase": "measured",
+    "iteration": 14,
+    "image": "frame_001159.png",
+    "rgb_sha256": "e621be9c06f375e3bf7a740d5e0e670566059d056979e7fc9e6e48ee18a72461",
+    "sha256": "aad16ae4656a6ff9003783c1b82f44c904cdc2274be108274548cec1ea8226b3",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004458",
+    "phase": "measured",
+    "iteration": 15,
+    "image": "frame_004458.png",
+    "rgb_sha256": "e4c6697c776366e81df02875eae3d7624a01bf3da30d3b54b3f3e19c64e73822",
+    "sha256": "84bf83b2bd50a53708481a552d0965cf829a6e8522d695ba2d398aed65f27447",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003308",
+    "phase": "measured",
+    "iteration": 16,
+    "image": "frame_003308.png",
+    "rgb_sha256": "072c7c8fa2c8fdba05260e3175b6fde3aa2e76cd59a1d5e228e97c0dd390d0dd",
+    "sha256": "2c1668e9d8b371f5bdeacbee619ab5304ebb8d165d3fb33a6758634161d745c7",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004310",
+    "phase": "measured",
+    "iteration": 17,
+    "image": "frame_004310.png",
+    "rgb_sha256": "d6d0ff40546869e2987b5bc5cf928ffe47c34f5ea2a079b69691dbdba195b876",
+    "sha256": "96efb71ab029c045288023701a9bcf9b26b1aaea38e014dc5e6b9c56226b99ff",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002792",
+    "phase": "measured",
+    "iteration": 18,
+    "image": "frame_002792.png",
+    "rgb_sha256": "12f578c5ba33afb416b7ba95ce24a0631c0c86b0c449ee6f718d7acb7b4f21dc",
+    "sha256": "41370737a1d85a30b2aeae09992cd084bfb408aa305badfd16200121d04eca51",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003975",
+    "phase": "measured",
+    "iteration": 19,
+    "image": "frame_003975.png",
+    "rgb_sha256": "fcb2e8db902592e6fac764f91f15ec5d72ebe14275fc3d0abdde472961f15a70",
+    "sha256": "9ac88a7f0cd02cab781b39c1f7a93f4ca46b1dbd470335a5f18408772db3d690",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001342",
+    "phase": "measured",
+    "iteration": 20,
+    "image": "frame_001342.png",
+    "rgb_sha256": "3729493e674b499e15ccf38e50d258f3faaf9f941ed6873fccbc25ee932921ca",
+    "sha256": "25b132c85a359069801ebb8d048acc795b6fbe3b980e686f9a92da78c7a624a3",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001229",
+    "phase": "measured",
+    "iteration": 21,
+    "image": "frame_001229.png",
+    "rgb_sha256": "9a218787deb707d43aa372694d4b86d51282885515f2eb7500a06e293ec78832",
+    "sha256": "a63aed1737defd8501fa2cda3b9dd0a5ff238831e9f319b428790b019270e9a6",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004274",
+    "phase": "measured",
+    "iteration": 22,
+    "image": "frame_004274.png",
+    "rgb_sha256": "1fb9f77adb534088814de262985c1397f6e4ac24a2e9d98d02d9f1efc7f89752",
+    "sha256": "0b9b2b7600ba9edb31c94956b9ba44bfeba3ea3a2ec540457ef0e0e0952b8435",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004334",
+    "phase": "measured",
+    "iteration": 23,
+    "image": "frame_004334.png",
+    "rgb_sha256": "df5373d4cc0ee3f0fca362b7526b28299de36523e1113a9a29bea6d82dcc860b",
+    "sha256": "b4250f124cb9d8978c5901138eef1ab813bbe2d2cf49f9d613b69807cd1334ca",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003129",
+    "phase": "measured",
+    "iteration": 24,
+    "image": "frame_003129.png",
+    "rgb_sha256": "a3cb838a37c0745f53f1a22a0c4a81ba249827401c4429daedb80938be31f7d4",
+    "sha256": "a0198c2c7a4222fc5d64a23b162c38a856d4c79d217f75d1f85a5d60b64882d9",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000733",
+    "phase": "measured",
+    "iteration": 25,
+    "image": "frame_000733.png",
+    "rgb_sha256": "6f30841e0e2ed04008ff403eb858cb7d7fab18c79e7f415a8fc04677ae9bf7d5",
+    "sha256": "3b3740c3f5775539b8fc61794ae1b2ed0344db8dee9d5f274d5a4e67c7ee501d",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002364",
+    "phase": "measured",
+    "iteration": 26,
+    "image": "frame_002364.png",
+    "rgb_sha256": "da3c47de4d83c8cdee54e58e807ebaaf00f25d3d23fcb2e86dc1aefe48bc746f",
+    "sha256": "44bda51845c8b95eacfe24d113359cff117300ce0700705889b91dbc00eee45d",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002284",
+    "phase": "measured",
+    "iteration": 27,
+    "image": "frame_002284.png",
+    "rgb_sha256": "790ccb54c6275c12b0a4de3d18924277013ed78d77491a74143a44c123d94524",
+    "sha256": "143b02c33a5a3c789a95aa6dbb8ab07162c9f37be7f92d9462419118bf228cdb",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004430",
+    "phase": "measured",
+    "iteration": 28,
+    "image": "frame_004430.png",
+    "rgb_sha256": "789888b80bae8f3e1dce9ecb52fb1fb800de267efce6b1700148ae98c7a24466",
+    "sha256": "f53c97cb4ec34f35b5e092c593a6449ad8a21fe85377592628ecacc6d200cff9",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003280",
+    "phase": "measured",
+    "iteration": 29,
+    "image": "frame_003280.png",
+    "rgb_sha256": "2a9dbe51bba32e065971bfe16fc2f90604d70a84995f1245d80850018072a694",
+    "sha256": "bb957e7a69e2b67b3ff8b2278c65baa08e2e4dfe298e3b3816105d6970aaf97f",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000980",
+    "phase": "measured",
+    "iteration": 30,
+    "image": "frame_000980.png",
+    "rgb_sha256": "ac223336c0c662f1c0f5d0ad2ee5ed874e5ce5a972ae58d83262dbbbeb6b6dae",
+    "sha256": "dd7f83e0488b8bba165ff2e062bc05046c5d65e3cf042d5043a3520e33a8fe14",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002604",
+    "phase": "measured",
+    "iteration": 31,
+    "image": "frame_002604.png",
+    "rgb_sha256": "d9c9387e0dea23dd6b8c317dcd9d494b4edda3529073cd54e11c572e6c7194e8",
+    "sha256": "850a2152000d4add11f3224984c33ee99514de35704672dfc8db14a4fa25e619",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003880",
+    "phase": "measured",
+    "iteration": 32,
+    "image": "frame_003880.png",
+    "rgb_sha256": "35825f8c94d7de98a61cf4fae70b284a7a3e0f76060c5a8d150696ca26df16fc",
+    "sha256": "6088f7d2ccabfe44f515b55de387d361f874775b86819d1ccdaa433f2291c35e",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000195",
+    "phase": "measured",
+    "iteration": 33,
+    "image": "frame_000195.png",
+    "rgb_sha256": "51a896a8a40b731eeea39fa06e2c7b73fa525a56e1faf3df47499329d51d51cf",
+    "sha256": "ca44512228d21b3d73a45f04162303e07bc8b65b24de69f38e82c0e8ee0ef922",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002002",
+    "phase": "measured",
+    "iteration": 34,
+    "image": "frame_002002.png",
+    "rgb_sha256": "0d3e2d3cc073c789d7407659424d6b0465a99906d0834e0a1fe90619e698a6bd",
+    "sha256": "2a14bd83bf0eab2a7c252585f2d95e742f44b257969acc9b48cf485b06ab762e",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001596",
+    "phase": "measured",
+    "iteration": 35,
+    "image": "frame_001596.png",
+    "rgb_sha256": "6e0326f8634a32566d67931b34dfee2db2eab7daeaeb3bcd8c5e741a71ff6292",
+    "sha256": "fd6abacd2dce6a31eb4383412f4157bc8768e532ca94d188f9ba45149325e12e",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000239",
+    "phase": "measured",
+    "iteration": 36,
+    "image": "frame_000239.png",
+    "rgb_sha256": "5a70760af326446d34d508ba1890ae8be02a6760394a5af103472f451399ab3a",
+    "sha256": "fe9f0ce113e0dd70990cdb254073966b37a4d00cf7c390d18be40dd7516a4be9",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001637",
+    "phase": "measured",
+    "iteration": 37,
+    "image": "frame_001637.png",
+    "rgb_sha256": "d38abaa03dc84a32a9163e624f1461d43976041d3119ff60ab8c2b1d4c5beea9",
+    "sha256": "918c04dfa24365e816b05cc870f07946f13e5dc415011f91fa144ab4baf426e6",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001776",
+    "phase": "measured",
+    "iteration": 38,
+    "image": "frame_001776.png",
+    "rgb_sha256": "d5da20bee11fdc02d7ca0e6cc0e6a6848aa9ca52875c0e19128d8fd9617f328c",
+    "sha256": "7a3f3f7f387650fd49d9c3cd1567f909e8fa19adc942aa37a3d57050e22e9104",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000152",
+    "phase": "measured",
+    "iteration": 39,
+    "image": "frame_000152.png",
+    "rgb_sha256": "409dbadd3b5fdfda1918e4634dc8b7a79fd02b5a51cefd10c98dabb112a3cb4b",
+    "sha256": "1c2de8765af0ff828ca03d7806ca94ec9343e0ae02b5455a1a9a3f7c65b56cb7",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000680",
+    "phase": "measured",
+    "iteration": 40,
+    "image": "frame_000680.png",
+    "rgb_sha256": "3b01d6bd0af977179b7eb56ef4c57529a9bbcf491e6bffb8580c44ce3a96f123",
+    "sha256": "5c89773c49961bb64b205b0594ddc691105ee029d400cc2561410d6bd9662217",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002712",
+    "phase": "measured",
+    "iteration": 41,
+    "image": "frame_002712.png",
+    "rgb_sha256": "fb2a7bf75c7e3b3ad7fa3f50f3b73eb5e0955cd57b20e16551d5ae20bc5c754f",
+    "sha256": "6fdd2672deff78a069fe68f276194efb08cf4f22d7f98ce6dab78fbfa65b6d0e",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003731",
+    "phase": "measured",
+    "iteration": 42,
+    "image": "frame_003731.png",
+    "rgb_sha256": "874c82695a02aca1696cb4591a2c9f79e21570fb684d83b50cc951455b97d74f",
+    "sha256": "2dd997ac7c37e971c3b17a679b74c39f9bec547bac498317e33dbb98eb2cb915",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000321",
+    "phase": "measured",
+    "iteration": 43,
+    "image": "frame_000321.png",
+    "rgb_sha256": "be0e770f90cf00b42538a545c9daec8e6727b11d2ca9dfe5756259f94ad45950",
+    "sha256": "2c4b0fe2c5e5961d7886a8b859d1f95194e9cc53654dfffec66ae0093c57eb55",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003552",
+    "phase": "measured",
+    "iteration": 44,
+    "image": "frame_003552.png",
+    "rgb_sha256": "f03df4641a97db7772b4118fba8d5eb0b46bb004f51133d1d24054698a9fc00e",
+    "sha256": "ca0fff5779cd347590472063cb9038e1fb7ac46dfd9f99a5a36a72e3e35b118f",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001395",
+    "phase": "measured",
+    "iteration": 45,
+    "image": "frame_001395.png",
+    "rgb_sha256": "286554db76f11b535716468399df26ab5834fb98aae5fac99d85bb453828efa6",
+    "sha256": "af4c87124e6681bb7705439583dcbdb46763462ad67ef16dba3dbd70d81f1186",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003572",
+    "phase": "measured",
+    "iteration": 46,
+    "image": "frame_003572.png",
+    "rgb_sha256": "f09c6b33726a65ac1b57d7c70ffcb8b1e46df4603a2e9dcb104cf315a57e2651",
+    "sha256": "99d299db737e4d50cab776e1de6c8b2ad9dbb1d17c6cfe8aaaa777b610eece2c",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002560",
+    "phase": "measured",
+    "iteration": 47,
+    "image": "frame_002560.png",
+    "rgb_sha256": "cdaacc4a6417615ad593c5a3e3f53d6b65f60df37b05ade38e2ce38ec5677a96",
+    "sha256": "bdfa5d260cc3d359dc72fbd0d44efe588830b534fc512a525b0aa41efc8caf03",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003739",
+    "phase": "measured",
+    "iteration": 48,
+    "image": "frame_003739.png",
+    "rgb_sha256": "08b7cbeefcda3b4964b8954d67ae758ad7097c3d232f62cf04a0ef69ea7b4111",
+    "sha256": "878026231a8dbb79729f3e4406a6c5f5fedc0631c6677f7db8cceb573434eda2",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003688",
+    "phase": "measured",
+    "iteration": 49,
+    "image": "frame_003688.png",
+    "rgb_sha256": "a44b80fbaee46dde89a8d02c86090fe6551382d91c5920f95d74d1d6c50eff6c",
+    "sha256": "3a940bfdd14220952ca1360737a571951e13fa2c48eb7043490a01ea3a96ae84",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003865",
+    "phase": "measured",
+    "iteration": 50,
+    "image": "frame_003865.png",
+    "rgb_sha256": "00513a8fa1778d2719d35497ed1352c1eda2763e1186bb6dc31679ce2d38e1c7",
+    "sha256": "a7b5f126c1226b622232a96db4eee7152f9fa86a889a025d7bf5126d5aefe863",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003398",
+    "phase": "measured",
+    "iteration": 51,
+    "image": "frame_003398.png",
+    "rgb_sha256": "6d322e7958091a08bbbbca11554fa9b7e85f739588f6a87cc731326b4fda3bdb",
+    "sha256": "5f89bf701595a7435e0b8944c00ced086b7fd524ec9601ef3d5c6e744f6a7ca1",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000455",
+    "phase": "measured",
+    "iteration": 52,
+    "image": "frame_000455.png",
+    "rgb_sha256": "28907c899c88e71f670f6f251c865f7167333da9b1d6bc821ab2efa16e40b593",
+    "sha256": "0e42f6e17d4fe78640942bb321d3d0c73bbadc3a990e5afc53730921f07f6142",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003818",
+    "phase": "measured",
+    "iteration": 53,
+    "image": "frame_003818.png",
+    "rgb_sha256": "c7c801a9d858cc379c5ad246f55c338fd9760964fa5cb57c3a4e37975981ba94",
+    "sha256": "e565248bfcda30feb1171b4b4b46d91e0a11ccf6a312cb4df666a1ed449c5025",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001076",
+    "phase": "measured",
+    "iteration": 54,
+    "image": "frame_001076.png",
+    "rgb_sha256": "dfdd025ba7f57562ecb707057b1e65c74763ebe542c9bc85edaac08ffd3774e2",
+    "sha256": "c986fdedef1738d813fc089fc08bbd6145571fb3fb15ce56cbc8acb8c270be12",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000439",
+    "phase": "measured",
+    "iteration": 55,
+    "image": "frame_000439.png",
+    "rgb_sha256": "5ce67b9b4a143142a7d1b21e8881699addf2712df7d6de613e405e78e0d40595",
+    "sha256": "1c5133b9939d0a1300fdb76c6f466049a2e86056369ddad8809eca8f0014bb2c",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000567",
+    "phase": "measured",
+    "iteration": 56,
+    "image": "frame_000567.png",
+    "rgb_sha256": "476e773f45a1cecbd472e31515d417031286f08d0162c3fd33b461bbb97194bf",
+    "sha256": "7857c2db57e0d9b21fb0a9e50004858f43ee1c649917e1eac1a78f8dbf2713b2",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001723",
+    "phase": "measured",
+    "iteration": 57,
+    "image": "frame_001723.png",
+    "rgb_sha256": "af5e2e514f668fbbc21e5f3e39d7ae93657a1408cfc7d078ab761e486a1668a3",
+    "sha256": "3e2d1750b79b7f6fca0a3c171db0bfbb6f1c8f2d1b9b90867f8259df0523d10c",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004119",
+    "phase": "measured",
+    "iteration": 58,
+    "image": "frame_004119.png",
+    "rgb_sha256": "1837f8ad239acaed6857d5a6e77b6fc21eddba48872c15f860351947cd5c8214",
+    "sha256": "9b52d78f0c4087bf9a0dab324a39f6079a29a039ea76f6ad3e6709b323fac93d",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002749",
+    "phase": "measured",
+    "iteration": 59,
+    "image": "frame_002749.png",
+    "rgb_sha256": "fc0b087899a5251c11d3c5245ed6244f1ba4b32dba1a90fee3c95fef26207f53",
+    "sha256": "4a0ca4f09da396ffe36d11081bfc322a25f67f4c9b6d1c6fe763ec4c88436dd9",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002390",
+    "phase": "measured",
+    "iteration": 60,
+    "image": "frame_002390.png",
+    "rgb_sha256": "48421c56661f4348246581bc8dc3ad21a56a430fa559a6b18edba592dc135b19",
+    "sha256": "aea7fac61940c5d0cbc37adc951d085952b7841bb2b14e80c98c14bfc5be0ddb",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004157",
+    "phase": "measured",
+    "iteration": 61,
+    "image": "frame_004157.png",
+    "rgb_sha256": "05863aec72ea0b83a584da8abcd4dc0d770286431c87bf4657d4a7ade71441d5",
+    "sha256": "e2d6aee5e99f177c52669a6f63641164d338aa5cb929dd1dce8d6cdf72587afa",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001806",
+    "phase": "measured",
+    "iteration": 62,
+    "image": "frame_001806.png",
+    "rgb_sha256": "640fddb090eccf1e1bbefd4f0c553c8b8592afa133ae8fb71c956e40ff20385f",
+    "sha256": "ff666e13d11282b9a4cd313e9dd4f2c53a2449dbd201c9dee72c18f6ac6c9214",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003224",
+    "phase": "measured",
+    "iteration": 63,
+    "image": "frame_003224.png",
+    "rgb_sha256": "a031b90fcaf3a3a20a0a37d1e221c88466da73d7c64f20c980001b6d581d7c4a",
+    "sha256": "f679ba6e4cb1c98b0faa8c8f5df5f7d60e866491237ac41178e0ad18c033217f",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000587",
+    "phase": "measured",
+    "iteration": 64,
+    "image": "frame_000587.png",
+    "rgb_sha256": "59616ae3dd8278b1125a764ec0853b88d2cd47312f7290275156ed0b30e164c5",
+    "sha256": "de86c47b5b55d71c34b134dfb1100433c937e7a5e13b40e5b3e922d7d063d946",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002975",
+    "phase": "measured",
+    "iteration": 65,
+    "image": "frame_002975.png",
+    "rgb_sha256": "e12b6df9afa771b501035e4116675d02b2a5d346bf9b8eaeeb4196f30e21ed33",
+    "sha256": "85fde32cb9fb05b8d14251fc52b80884ac26423073236aad6d614b57f724dbb7",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001002",
+    "phase": "measured",
+    "iteration": 66,
+    "image": "frame_001002.png",
+    "rgb_sha256": "5d68c541c9de61bd0f2c5b1f8f095f0fd2cdaad9e3afd480f42e54338a669060",
+    "sha256": "48c91b56fc012dff6562e100d6cd637d82ef4466059ba772cb64f982d7938ccd",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002894",
+    "phase": "measured",
+    "iteration": 67,
+    "image": "frame_002894.png",
+    "rgb_sha256": "022a3079cf70ec85795acb057e810cd9d5bdd67b6dbc521f40318d7319063d57",
+    "sha256": "f8e494e1be21d51f36f1fcb0cff91b257e75d7879f2653b75912bbd5db55f278",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001529",
+    "phase": "measured",
+    "iteration": 68,
+    "image": "frame_001529.png",
+    "rgb_sha256": "1726cf223651941d4519ba715490de75ab1f0f3939599b573def06c08da98126",
+    "sha256": "c6f593c9d16a264803acc5073b0b9ab1b0de65385fe29df839c0b2222fcda84b",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000040",
+    "phase": "measured",
+    "iteration": 69,
+    "image": "frame_000040.png",
+    "rgb_sha256": "ed11daa5d4fb4c5ef8cff751b4547c896984bb409e6bda586028f185b1db787d",
+    "sha256": "7b0ec0eed40a82b308b4f4616cca97d8aca908dbc062ccd0eb6c2ee90c05bc57",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002633",
+    "phase": "measured",
+    "iteration": 70,
+    "image": "frame_002633.png",
+    "rgb_sha256": "913133c684d1b33b5fd981cc1f69f3eedc04d8f17d394e31b957755b711a1192",
+    "sha256": "6948d7c36bdeddb2cdfe32a9348d392aaa4e035db73a679bbec7e293fa370c86",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004079",
+    "phase": "measured",
+    "iteration": 71,
+    "image": "frame_004079.png",
+    "rgb_sha256": "54fadfcc7ecbecc5ad6d1bb7ac50f1e5e4a6b441fdad7b6d095db3c47dea3f60",
+    "sha256": "c8b432bb946a79eda7be68531a0c81b65c4e8189112c8a9493c4de3cdd94aee6",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002493",
+    "phase": "measured",
+    "iteration": 72,
+    "image": "frame_002493.png",
+    "rgb_sha256": "d7e2de16034d98304d5c4c04dc1f3d2d2519a8d66de8c993645391c961e25233",
+    "sha256": "0b951554363a81f30d6751e3a550425a03a3f7503731dcc70530f72cfb84c343",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001674",
+    "phase": "measured",
+    "iteration": 73,
+    "image": "frame_001674.png",
+    "rgb_sha256": "82f9459b791176910b614d0dd42693268992c73c320932eff5c9280bd7b8ae38",
+    "sha256": "5d75dceb5cf1987b7002b512166958b175f748114417114408207036734afbcf",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003478",
+    "phase": "measured",
+    "iteration": 74,
+    "image": "frame_003478.png",
+    "rgb_sha256": "7f56eb91b7e4237e0a8976d97bd252efa87119c44ce3b64c714d1f8a8979ee00",
+    "sha256": "340313a394240d67bf709648a5ae4d15a7b5acd1bdf60882ae63157d7ab08c48",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001941",
+    "phase": "measured",
+    "iteration": 75,
+    "image": "frame_001941.png",
+    "rgb_sha256": "a6e4841e2ea106054e7d4ecdf9c0ff509793738395cadf086624b3ebc37e244b",
+    "sha256": "8eea42ee803a6064216760ab35073d80fa2483caff2bc441a0f0d801e4651e92",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001557",
+    "phase": "measured",
+    "iteration": 76,
+    "image": "frame_001557.png",
+    "rgb_sha256": "51c7831a04f1a8f2d34ff2876dc2b552016c9df6866da9dfac41c587d8cc5710",
+    "sha256": "27b8e4adc83cdd4bfd2144d0fcb862d68427e5ef02ee1d4b897a0c5d4a98e242",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003066",
+    "phase": "measured",
+    "iteration": 77,
+    "image": "frame_003066.png",
+    "rgb_sha256": "9582f216a28205a7f3050c53cb81f109a9cece2f3bcd13bc039277dd9c9c9c59",
+    "sha256": "4f163ad89f59756c47d4c6ec35c12a3479385c6769467f0e3cabc6a59bace20e",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004225",
+    "phase": "measured",
+    "iteration": 78,
+    "image": "frame_004225.png",
+    "rgb_sha256": "accf988d74fb4024fe145b8ecdb02abef86dc41e74bcefe92462cf5731f5deed",
+    "sha256": "a1eb612b0d35c12db8619bfb33e56535be98a4bc82e236f87a278eb22a2cdcd2",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000052",
+    "phase": "measured",
+    "iteration": 79,
+    "image": "frame_000052.png",
+    "rgb_sha256": "81032c2216075484e2d89b761d2f14d78d1df875114aabea25e8bfa74b21edd3",
+    "sha256": "3ded09efb2663bd78617ad5dd39e5fb35220b07975adf84ad0db82e25f278947",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003167",
+    "phase": "measured",
+    "iteration": 80,
+    "image": "frame_003167.png",
+    "rgb_sha256": "33a04ab1933a845a3b349363a43990a9511f68a4417aa403ec70e10712ce8814",
+    "sha256": "c94064ed3e116f1ec5cf337e072acba062e2a5a466aac4063bced9c2d7c33753",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001450",
+    "phase": "measured",
+    "iteration": 81,
+    "image": "frame_001450.png",
+    "rgb_sha256": "4f492f2dd21edcab1796c4d819d4bb7a49e589f20b562e2f2ba8da4171d046be",
+    "sha256": "9ad52d998b2ae5579134d1ea41d6fe63aacabea9574adede90238f0662cd8af1",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003029",
+    "phase": "measured",
+    "iteration": 82,
+    "image": "frame_003029.png",
+    "rgb_sha256": "96d4a480e4ba135dd0f042e3fcfc46e09541be5e39e8baba681d15eabd844852",
+    "sha256": "aad97b5ca4c25843860b47c7404f424a0719cd28eb7c16bb9734e5047a2ad3a0",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002691",
+    "phase": "measured",
+    "iteration": 83,
+    "image": "frame_002691.png",
+    "rgb_sha256": "f2a85f99ee08186485fefbfdf5641828e7d2fdb6adbdf6e734750f8a40432b0a",
+    "sha256": "682ca24f76d7f5870af3f2e991c9296d7e09d5f2859ef21b1133001d8233eeb8",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_004015",
+    "phase": "measured",
+    "iteration": 84,
+    "image": "frame_004015.png",
+    "rgb_sha256": "5902ea10876be868b4cf2958aa598dd956c3a47ad74f0e1951f3337850083e80",
+    "sha256": "734751c5addfda2f9edc914853450df17ee531344b92083059013d34620140ae",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002162",
+    "phase": "measured",
+    "iteration": 85,
+    "image": "frame_002162.png",
+    "rgb_sha256": "4e0e8dd2e69c2fd9ae1585cbd8dece0eb475f2288aa4c9625008ee12a3ef748a",
+    "sha256": "9e425b54b6dca84ca69a5b4ec8776917d94cd2fbb91cf5856fb7ee495b61dd2f",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002234",
+    "phase": "measured",
+    "iteration": 86,
+    "image": "frame_002234.png",
+    "rgb_sha256": "d8f55846f297ea2e690417a522ab8e2c269527fbd6072beda28eed54b6c3230d",
+    "sha256": "4ec040119b653a53c46a1632d1fc4b6a229c10549336635c3b9cd418715264bd",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000403",
+    "phase": "measured",
+    "iteration": 87,
+    "image": "frame_000403.png",
+    "rgb_sha256": "e50e5b804924a0fd3f6fc756ad841f8fc9f2c5a9cab959834ef8920a4e5a0817",
+    "sha256": "87a00c0a4187d73805c81c932e101648b6aafc2ad91db4ba3c8889e97b1bc389",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003442",
+    "phase": "measured",
+    "iteration": 88,
+    "image": "frame_003442.png",
+    "rgb_sha256": "8a7f3647dcd9cf0d72388c29f7ce9cc677cc8799cdb8abda9d7676485cb2443b",
+    "sha256": "134a7299000612c21c97162e8174553ecb33df18175e18110ef2513a0d062b8e",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002465",
+    "phase": "measured",
+    "iteration": 89,
+    "image": "frame_002465.png",
+    "rgb_sha256": "4e0e6f5373e1fb2333abd6f605da1f8a6cdb2cc2f3d5af0c4c75a141e27af66d",
+    "sha256": "1236bbd9ef1d34148a339d165d9a44418544cd4aa94777dab00b3f2c3ced8fc8",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003949",
+    "phase": "measured",
+    "iteration": 90,
+    "image": "frame_003949.png",
+    "rgb_sha256": "6073dd5d659b4923c87e2d7dea6eb85e783ad752cf3c60a14d56b4f0ac728a4c",
+    "sha256": "d4beaa85317e8b61d8cb9284942421d43cc8f4c5f94383df5d88c30f86c7d500",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000901",
+    "phase": "measured",
+    "iteration": 91,
+    "image": "frame_000901.png",
+    "rgb_sha256": "3dded83ef1b02c55597bc51f65e18b159ff4202de556dc22ca7ffff033cd9d83",
+    "sha256": "99cace46b75a5f67349520669a304035cbc8c7b0dbe26e19525255aee839174b",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_003644",
+    "phase": "measured",
+    "iteration": 92,
+    "image": "frame_003644.png",
+    "rgb_sha256": "fd78ec0a9d650a5e83842e6d6d9295e139d80aeeb6e692eb037e0113e97e9b02",
+    "sha256": "993fca02e1731909a7999a62712f025b834d5aab4ec78da6911ebc8f64b94350",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000893",
+    "phase": "measured",
+    "iteration": 93,
+    "image": "frame_000893.png",
+    "rgb_sha256": "36dbe26102cc7fc70e44c4aba30bb1a33b4dde60f8f5865bfea5866ab0309716",
+    "sha256": "a43ee3ae1e0c97571e393a32c62c88c62e5593597eb5874b817a6c3e2b90dc38",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000631",
+    "phase": "measured",
+    "iteration": 94,
+    "image": "frame_000631.png",
+    "rgb_sha256": "291217105810361445cb04580178b71e13b62757f77be0512bcb131ab60bcffa",
+    "sha256": "cdb8ffcb6fc22194ae1840e1a4e99a1578ed9905cd8b1ad79b73a2d3dd1c3569",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000278",
+    "phase": "measured",
+    "iteration": 95,
+    "image": "frame_000278.png",
+    "rgb_sha256": "e6aebfeb9be79474e0300005a98437462a629fef2ab804a85822bd6c03fd978f",
+    "sha256": "7737574734757f49c53188a30c786c2ff3f77bc344dc5ce85229e3ad65215851",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000532",
+    "phase": "measured",
+    "iteration": 96,
+    "image": "frame_000532.png",
+    "rgb_sha256": "6336d9761776a3983d91800d603c18e1c0ee1ca3f487e3a3b79c19d640162a50",
+    "sha256": "6c39664bde6e05d4c132ce459536053ec4ca2b5f38fecec7181bc6a6153e4024",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002877",
+    "phase": "measured",
+    "iteration": 97,
+    "image": "frame_002877.png",
+    "rgb_sha256": "94d0793824b20df0e7fc87797fb57414e875092424b27854b9f1f043bcc688d4",
+    "sha256": "97920de0559ea845ad46121767dfa688ed4dac50b54e263ea6b019816e1f7250",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_002943",
+    "phase": "measured",
+    "iteration": 98,
+    "image": "frame_002943.png",
+    "rgb_sha256": "56471ca2b1dc9ae2365093bacf7333a966cb4cc52db50545c224948db221f5a1",
+    "sha256": "0cac6cced50a8c4323d76ac2da815f86169c3cb467ed0edc41a56546d4f4c5bd",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_000779",
+    "phase": "measured",
+    "iteration": 99,
+    "image": "frame_000779.png",
+    "rgb_sha256": "3d577911405568f8afb7ba69734d6cec52335f15b742e40caa08477d1452d7ed",
+    "sha256": "1290fa505e5bf5b761ab7cef0d6ff0ecec3f661a449dbdf5a55b4ca1365c2f56",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "CoLMar",
+    "frame": "frame_001288",
+    "phase": "measured",
+    "iteration": 100,
+    "image": "frame_001288.png",
+    "rgb_sha256": "1f557530daee660126bc8fff82c79042b2394f355313e553a32b82f75a627e19",
+    "sha256": "dcfc5f8ad87b9f5b9767a1cde318440d60d0c914e10308b1da78d4b485b4acc4",
+    "resolution": "320x240"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "008259",
+    "phase": "validation",
+    "iteration": 1,
+    "image": "008259.jpg",
+    "rgb_sha256": "302a01a22a8cfd9ec61ac9035542f95e73d9722e4660b51a907ca9416f8261a6",
+    "sha256": "8132762ee16927fddaefebb2cafec38fcd241421c2d5aa0d1a28475028bd8b8d",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "003077",
+    "phase": "validation",
+    "iteration": 2,
+    "image": "003077.jpg",
+    "rgb_sha256": "f52e018366591033b85b91987edf312873c2e3e89d5ee1bf0d06d4d16a3c26f1",
+    "sha256": "e029011104a391f3b8082cc6418599161160aeb3c805554044e5ca017a02fc0d",
+    "resolution": "1280x720"
+  },
+  {
+    "dataset": "Laboratory",
+    "frame": "000762",
+    "phase": "validation",
+    "iteration": 3,
+    "image": "000762.jpg",
+    "rgb_sha256": "f05c7649208deed90c12f562c1ec12d5ebd6b5b8300a594d85f2bfb151911c75",
+    "sha256": "1b75bde5ab759e3b8012a01c20e6d998a005f153425787af6ca4d7b12139607d",
+    "resolution": "1280x720"
+  }
+]

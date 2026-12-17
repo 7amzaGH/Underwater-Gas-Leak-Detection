@@ -1,0 +1,2 @@
+-r environments/preprocessing.txt
+pycocotools==2.0.10

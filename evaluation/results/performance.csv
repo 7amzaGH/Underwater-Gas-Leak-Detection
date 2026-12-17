@@ -1,0 +1,10 @@
+﻿Dataset,Configuration,Evidence,AP50,AP75,AP50:95,ROC-AUC,R@1% (%),FPR (%)
+Laboratory,YOLOv5n (RGB),Measured,0.9899,0.9313,0.7606,—,—,—
+Laboratory,Faster R-CNN (RGB),Measured,0.9980,0.9023,0.7321,—,—,—
+Laboratory,LCC,Measured,0.2864,0.0288,0.0857,—,—,—
+CoLMar,YOLOv5n (RGB),Measured,0.0031,<0.0001,0.0006,0.7356,0.00,0.04
+CoLMar,Faster R-CNN (RGB),Measured,0.5972,0.0054,0.1585,0.9728,78.86,0.81
+CoLMar,LCC,Measured,0.0001,<0.0001,<0.0001,0.2642,0.00,0.04
+Cijevi,YOLOv5n (RGB),Measured,0.0018,<0.0001,0.0004,0.5559,1.29,0.11
+Cijevi,Faster R-CNN (RGB),Measured,0.0027,<0.0001,0.0009,0.4280,0.00,0.11
+Cijevi,LCC,Measured,0.3426,0.1254,0.1607,0.8502,43.23,0.92

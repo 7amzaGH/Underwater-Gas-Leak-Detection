@@ -1,0 +1,7 @@
+{
+  "validation": {
+    "conf_floor": 1e-06,
+    "nms_iou": 0.5,
+    "max_det": 100
+  }
+}
