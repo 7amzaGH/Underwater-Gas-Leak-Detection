@@ -16,4 +16,4 @@ The public dataset reference is [Zenodo 10.5281/zenodo.25297680](https://doi.org
 
 ## Preparation boundary
 
-The repository contains manifests and configuration evidence, not complete datasets. Annotation coordinates remain in their recorded conventions: VOC/XYXY for the laboratory preparation and the archived external manifests for CoLMar/Cijevi. RGB detector augmentation is model-specific; binary masks must use nearest-neighbour interpolation. Dataset preparation scripts and complete source archives remain in the private research workspace pending rights review.
+The repository contains manifests and configuration evidence, not complete datasets. Annotation coordinates remain in their recorded conventions: VOC/XYXY for the laboratory preparation and the archived external manifests for CoLMar/Cijevi. RGB detector augmentation is model-specific; binary masks must use nearest-neighbour interpolation.

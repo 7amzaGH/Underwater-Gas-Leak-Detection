@@ -1,24 +1,37 @@
 # Underwater Gas Leak Detection Using Binary Plume Masks
 
+<div align="center">
+
 ### A Comparative Study of Single-Stage YOLOv5n and Two-Stage Faster R-CNN
-
-<p align="center">
-  <img src="assets/demo/representative_rgb_scenarios.png" alt="Representative RGB plume detection scenarios from laboratory and external underwater imagery" width="48%">
-  <img src="assets/demo/representative_binary_scenarios.png" alt="Representative binary plume detection scenarios from laboratory and external underwater imagery" width="48%">
-</p>
-
-<p align="center">
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12"></a>
-  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.8-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch 2.8"></a>
-  <a href="https://opencv.org/"><img src="https://img.shields.io/badge/OpenCV-5.1-5C3EE8?logo=opencv&logoColor=white" alt="OpenCV 5.1"></a>
-  <a href="https://github.com/ultralytics/yolov5/tree/v7.0"><img src="https://img.shields.io/badge/YOLOv5-v7.0-111827" alt="YOLOv5 v7.0"></a>
-  <a href="https://doi.org/10.5281/zenodo.25297680"><img src="https://img.shields.io/badge/Zenodo-Cijevi-1683A8" alt="Cijevi dataset on Zenodo"></a>
-  <a href="https://doi.org/10.5281/zenodo.25301263"><img src="https://img.shields.io/badge/Zenodo-CoLMar-1683A8" alt="CoLMar annotations on Zenodo"></a>
-</p>
 
 Hamza Ghitri · Fatima Zohra Belgrana · Mourad El hadj Mimoune
 
-This repository accompanies an ELCVIA manuscript on underwater gas-plume detection across controlled laboratory imagery and external underwater environments. The central contribution is a binary plume representation that reduces dependence on appearance-specific RGB information while retaining the spatial structure needed for detection and localization.
+</div>
+
+
+<div align="center">
+
+<p>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12"></a>
+  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.8-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch 2.8"></a>
+  <a href="https://opencv.org/"><img src="https://img.shields.io/badge/OpenCV-5.1-5C3EE8?logo=opencv&logoColor=white" alt="OpenCV 5.1"></a>
+  <a href="https://onnxruntime.ai/"><img src="https://img.shields.io/badge/ONNX%20Runtime-1.22.1-005CED?logo=onnx&logoColor=white" alt="ONNX Runtime 1.22.1"></a>
+  <a href="benchmarks/qualcomm_rb3/README.md"><img src="https://img.shields.io/badge/Hardware-Qualcomm%20RB3%20Gen%202-3253DC?logo=qualcomm&logoColor=white" alt="Qualcomm RB3 Gen 2"></a>
+</p>
+
+<p>
+  <a href="https://github.com/ultralytics/yolov5/tree/v7.0"><img src="https://img.shields.io/badge/YOLOv5n-v7.0-111827" alt="YOLOv5n"></a>
+  <a href="https://docs.pytorch.org/vision/main/models/faster_rcnn.html"><img src="https://img.shields.io/badge/Faster%20R--CNN-ResNet--50--FPN-EE4C2C" alt="Faster R-CNN"></a>
+  <a href="models/lcc/README.md"><img src="https://img.shields.io/badge/Baseline-LCC-4B5563" alt="LCC"></a>
+  <a href="https://doi.org/10.5281/zenodo.25297680"><img src="https://img.shields.io/badge/Zenodo-Cijevi-1683A8" alt="Zenodo Cijevi"></a>
+  <a href="https://doi.org/10.5281/zenodo.25301263"><img src="https://img.shields.io/badge/Zenodo-CoLMar-1683A8" alt="Zenodo CoLMar"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/7amzaGH/Underwater-Gas-Leak-Detection" alt="License"></a>
+</p>
+
+</div>
+
+
+This repository represents a research project on underwater gas-plume detection across controlled laboratory imagery and external underwater environments. The central contribution is a binary plume representation that reduces dependence on appearance-specific RGB information while retaining the spatial structure needed for detection and localization.
 
 ## Contents
 
@@ -34,7 +47,7 @@ This repository accompanies an ELCVIA manuscript on underwater gas-plume detecti
 
 ## Overview
 
-Illumination, turbidity and background structure vary between laboratory and underwater scenes. The study tests how a binary plume mask affects cross-domain detection by comparing RGB and binary detector configurations with a training-free largest connected component baseline. [Browse the experimental evidence](experiments/README.md).
+Illumination, turbidity and background structure vary between laboratory and underwater scenes. The study tests how a binary plume mask affects cross-domain detection by comparing RGB and binary detector configurations with a training-free largest connected component baseline.
 
 ## Datasets
 
@@ -54,9 +67,9 @@ The target is the visible gas plume. The positive-only laboratory split contains
 
 Public dataset references:
 
-- [Cijevi: A Curated and Annotated Dataset for Underwater Gas Plume Detection](https://doi.org/10.5281/zenodo.25297680)
-- [CoLMar: Frame-Level Bounding Box Annotations for Underwater Gas Plume Detection](https://doi.org/10.5281/zenodo.25301263)
-- [Hu et al., “Underwater gas leak detection using an autonomous underwater vehicle (robotic fish)”](https://doi.org/10.1016/j.psep.2022.09.002) — source paper for the laboratory gas-plume imagery; redistribution permissions for the laboratory imagery remain under review.
+- [Cijevi: A Curated and Annotated Dataset for Underwater Gas Plume Detection](https://doi.org/10.5281/zenodo.25297680) — created by our team.
+- [CoLMar: Frame-Level Bounding Box Annotations for Underwater Gas Plume Detection](https://doi.org/10.5281/zenodo.25301263) — created by our team.
+- [Laboratory Gas-Plume Dataset (Jihao222/hahahao22)](https://github.com/Jihao222/hahahao22) — original source repository / [Hu et al., “Underwater gas leak detection using an autonomous underwater vehicle (robotic fish)”](https://doi.org/10.1016/j.psep.2022.09.002) — original reference paper for the laboratory imagery.
 
 See the [dataset guide and split manifests](datasets/README.md) for annotation provenance, access and redistribution conditions.
 
@@ -93,13 +106,16 @@ See the [method and implementation guide](preprocessing/README.md), [original re
 
 YOLOv5n predicts boxes and confidence scores in a single forward pass. Its lightweight backbone, multi-scale feature fusion and three-scale detection head provide the low-complexity reference for the embedded comparison.
 
+<p align="center">
+  <img src="assets/figures/architectures/yolov5n_architecture.png" alt="YOLOv5n architecture with backbone, feature-fusion neck and detection heads" width="85%">
+</p>
+
 ### Faster R-CNN
 
 Faster R-CNN uses a ResNet-50-FPN backbone, a Region Proposal Network and RoI Align before classification and box refinement. Its two-stage design provides a contrasting accuracy-oriented detector with substantially higher computational cost.
 
 <p align="center">
-  <img src="assets/figures/architectures/yolov5n_architecture.png" alt="YOLOv5n architecture with backbone, feature-fusion neck and detection heads" width="47%">
-  <img src="assets/figures/architectures/faster_rcnn_architecture.png" alt="Faster R-CNN ResNet-50-FPN, RPN and RoI Align architecture" width="47%">
+  <img src="assets/figures/architectures/faster_rcnn_architecture.png" alt="Faster R-CNN ResNet-50-FPN, RPN and RoI Align architecture" width="85%">
 </p>
 
 ### Largest Connected Component
@@ -159,7 +175,7 @@ The approved qualitative scenarios show the practical error modes: correct local
 
 At the fixed analysis thresholds, LCC correctly localizes 22 of 2,029 CoLMar positive frames and 18 of 155 Cijevi positive frames. The binary neural localization counts come from the same scenario-based comparison. Cijevi filename groups have not been verified as independent recordings, so group-level uncertainty must be interpreted cautiously.
 
-See [corrected localization results](experiments/localization_analysis/README.md), [Cijevi group and bootstrap analysis](experiments/statistical_analysis/README.md), and the [manuscript evidence index](experiments/README.md).
+See [corrected localization results](experiments/localization_analysis/README.md), [Cijevi group and bootstrap analysis](experiments/statistical_analysis/README.md), and the [experiment records](experiments/).
 
 ## Computational Performance
 
@@ -197,11 +213,11 @@ Qualcomm benchmark disclosure and redistribution permissions remain unresolved. 
 
 | Directory | Contents |
 | --- | --- |
-| [`assets/`](assets/) | Approved visuals and [figure provenance](assets/figure_manifest.csv) |
+| [`assets/`](assets/) | Approved visuals|
 | [`datasets/`](datasets/README.md) | Source references, metadata and split manifests |
 | [`preprocessing/`](preprocessing/README.md) | Frozen mask generation, original notebooks and archived analyses |
 | [`models/`](models/README.md) | Detector code, configurations and the LCC implementation |
-| [`experiments/`](experiments/README.md) | Training records, predictions, evaluation tables and statistical evidence |
+| [`experiments/`](experiments/) | Training records, predictions, evaluation tables and statistical evidence |
 | [`benchmarks/`](benchmarks/qualcomm_rb3/README.md) | Qualcomm RB3 CPU measurements and model-only profiles |
 
 ## Citation and License
@@ -215,7 +231,8 @@ Ghitri, H., Belgrana, F. Z., and El hadj Mimoune, M. *Underwater Gas Leak Detect
 - Ghitri, H. *Cijevi: A Curated and Annotated Dataset for Underwater Gas Plume Detection*. Zenodo. [10.5281/zenodo.25297680](https://doi.org/10.5281/zenodo.25297680)
 - Ghitri, H. *CoLMar: Frame-Level Bounding Box Annotations for Underwater Gas Plume Detection*. Zenodo. [10.5281/zenodo.25301263](https://doi.org/10.5281/zenodo.25301263)
 
-### Software and related research
+### Software License
 
-See the [citation metadata](CITATION.cff). The detector implementations and preprocessing components require attribution to their respective upstream authors and projects. The repository preserves the existing licensing boundary in [`LICENSE`](LICENSE); project-wide licensing and dataset redistribution terms remain under review.
+See the [citation metadata](CITATION.cff). The original project software is licensed under GNU GPL version 3 only (GPL-3.0-only). The [repository license file](LICENSE) includes the full GPLv3 text and upstream notices for YOLOv5 v7.0 (GPLv3) and Torchvision v0.23.0 (BSD-3-Clause).
+
 
