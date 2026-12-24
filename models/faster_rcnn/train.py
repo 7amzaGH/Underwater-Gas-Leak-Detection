@@ -66,16 +66,94 @@ print("Selected GPU:", torch.cuda.get_device_name(0))
 # CELL 2: Experiment configuration
 # ============================================================
 
-CFG = json.loads((Path(__file__).parent/"configs/rgb.json").read_text())
-CFG["dataset_root"] = str(Path(os.environ["PLUME_VOC_ROOT"]).resolve())
+CFG = {
+    "experiment_id": "M2_FRCNN_RGB_AUG_S42",
+    "representation": "RGB",
+
+    "dataset_root": os.environ.get(
+        "ELCVIA_DATASET_ROOT", str(Path.cwd() / "datasets" / "VOC1LEAK")
+    ),
+
+    "dataset_version": "VOC1LEAK_corrected_v1",
+
+    "architecture": "fasterrcnn_resnet50_fpn",
+    "pretrained_weights": "COCO_V1",
+
+    "class_map": {"leak": 1},
+    "num_classes": 2,
+
+    "image_width": 1280,
+    "image_height": 720,
+
+    "min_size": [576, 648, 720, 792, 864],
+    "max_size": 1536,
+    "evaluation_min_size": 720,
+    "evaluation_max_size": 1280,
+
+    "trainable_backbone_layers": 3,
+
+    "epochs": 15,
+    "batch_size": 4,
+    "num_workers": 4,
+
+    "optimizer": "SGD",
+    "learning_rate": 0.005,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+
+    "scheduler": "StepLR",
+    "step_size": 6,
+    "gamma": 0.1,
+
+    "amp": True,
+    "augmentation": {
+        "enabled": True,
+
+        "rotation_angles": [
+            0, 45, 90, 135, 180, 225, 270, 315
+        ],
+
+        "scale_range": [1.0, 1.0],
+
+        "horizontal_flip_probability": 0.5,
+
+        "rgb_interpolation": "bilinear",
+        "binary_interpolation": "nearest",
+
+        "padding_value_rgb": 114,
+        "padding_value_binary": 0,
+
+        "canvas_policy": "expand_to_fit",
+        "training_only": True,
+    },
+
+    "seed": 42,
+
+    "box_score_thresh": 0.000001,
+    "box_nms_thresh": 0.5,
+    "box_detections_per_img": 100,
+
+    "rpn_nms_thresh": 0.7,
+    "rpn_pre_nms_top_n_train": 2000,
+    "rpn_pre_nms_top_n_test": 1000,
+    "rpn_post_nms_top_n_train": 2000,
+    "rpn_post_nms_top_n_test": 1000,
+
+    "metric_backend": "pycocotools",
+    "selection_metric": "map",
+
+    "coordinate_convention": "xyxy_as_stored_in_xml"
+}
+
 ROOT = Path(CFG["dataset_root"])
 
 IMG_DIR = ROOT / "JPEGImages"
 ANNOT_DIR = ROOT / "Annotations"
 SPLIT_DIR = ROOT / "Imagesets" / "Main"
 
-EXPERIMENT_DIR = Path(os.environ["PLUME_RUN_DIR"]).resolve()
-EXPERIMENT_DIR.mkdir(parents=True, exist_ok=True)
+EXPERIMENT_DIR = Path(os.environ.get(
+    "ELCVIA_EXPERIMENT_DIR", str(Path.cwd() / "experiments")
+)) / CFG["experiment_id"]
 parser = argparse.ArgumentParser()
 parser.add_argument("mode", choices=("benchmark", "train"))
 parser.add_argument("--resume", action="store_true")
@@ -2523,3 +2601,4 @@ else:
 
 
     print(json.dumps(summary, indent=4))
+

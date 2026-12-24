@@ -1,0 +1,218 @@
+{
+  "comparison": [
+    {
+      "request": "cpu",
+      "actual": {
+        "CPU": 179
+      },
+      "iterations": 100,
+      "mean_ms": 132.26026999999996,
+      "sd_ms": 2.056059115876731,
+      "median_ms": 131.83350000000002,
+      "p95_ms": 136.61544999999998,
+      "FPS": 7.560849527979946,
+      "peak_range_MiB": [
+        33.3125,
+        37.94297790527344
+      ],
+      "model_bytes": 7588470,
+      "validation": "3 masks, FP32 agreement",
+      "max_raw_xywh_error_px": 0.001220703125,
+      "max_score_error": 6.556408145286241e-07,
+      "min_top_NMS_IoU": 0.9999995827674866,
+      "device_AP50": null,
+      "device_AP75": null,
+      "device_AP50_95": null,
+      "profile": "https://workbench.aihub.qualcomm.com/jobs/jgnjr3ykp/"
+    },
+    {
+      "request": "gpu32",
+      "actual": {
+        "GPU": 249
+      },
+      "iterations": 100,
+      "mean_ms": 68.4599,
+      "sd_ms": 0.8033219979082062,
+      "median_ms": 68.61099999999999,
+      "p95_ms": 69.14410000000001,
+      "FPS": 14.607091158473791,
+      "peak_range_MiB": [
+        0.5859375,
+        18.446304321289062
+      ],
+      "model_bytes": 7499056,
+      "validation": "3 masks, FP32 agreement",
+      "max_raw_xywh_error_px": 0.00091552734375,
+      "max_score_error": 1.0728644213031657e-06,
+      "min_top_NMS_IoU": 0.9999995231628418,
+      "device_AP50": null,
+      "device_AP75": null,
+      "device_AP50_95": null,
+      "profile": "https://workbench.aihub.qualcomm.com/jobs/jprz14875/"
+    },
+    {
+      "request": "NPU W8A8",
+      "actual": null,
+      "iterations": null,
+      "mean_ms": null,
+      "sd_ms": null,
+      "median_ms": null,
+      "p95_ms": null,
+      "FPS": null,
+      "peak_range_MiB": null,
+      "model_bytes": null,
+      "validation": "No usable output",
+      "max_raw_xywh_error_px": null,
+      "max_score_error": null,
+      "min_top_NMS_IoU": null,
+      "device_AP50": null,
+      "device_AP75": null,
+      "device_AP50_95": null,
+      "profile": "https://workbench.aihub.qualcomm.com/jobs/jgdj0o1zg/"
+    }
+  ],
+  "archived_pytorch_percent": {
+    "map_50": 98.98986220359802,
+    "map_75": 91.98726415634155,
+    "map": 74.55765008926392
+  },
+  "archive": "..\\..\\..\\..\\RunPod_Archives_2026-12-10\\M3_YOLOV5N_V0_AUG_S42_Complete\\official",
+  "checkpoint_sha256": "f2b3f71312002305e1a7fe9d4b130f698630d5781531d3e7f187cc85e6991fde",
+  "settings": {
+    "source": "mn1z67jy4",
+    "sha256": "945602c0c0389679f1e1b076f07c661f6ee28d5bbcc224d83346a117dd722211",
+    "dataset": "d7zk31ew7",
+    "weights": "INT8",
+    "activations": "INT8",
+    "passes": "Workbench default PTQ",
+    "calibration_sha256": "713226a142cd1548816484a2c6a5b2c1aa03559bd30e892a66e55ce5a78abffa"
+  },
+  "artifact_bytes": {
+    "cpu": {
+      "id": "mn1z67jy4",
+      "bytes": 7588470,
+      "type": "SourceModelType.ONNX"
+    },
+    "gpu": {
+      "id": "mmr6ypv8x",
+      "bytes": 7499056,
+      "type": "SourceModelType.TFLITE"
+    },
+    "quant": {
+      "id": "mnlvdr01w",
+      "bytes": 3720373,
+      "type": "SourceModelType.ONNX"
+    }
+  },
+  "graph": {
+    "operators": {
+      "QuantizeLinear": 553,
+      "DequantizeLinear": 613,
+      "Conv": 60,
+      "BatchNormalization": 57,
+      "Sigmoid": 60,
+      "Mul": 69,
+      "Add": 10,
+      "Concat": 25,
+      "MaxPool": 3,
+      "Constant": 61,
+      "Resize": 2,
+      "Unsqueeze": 24,
+      "Reshape": 6,
+      "Transpose": 3,
+      "Split": 3,
+      "Pow": 3
+    },
+    "encodings": {
+      "parameter QuantizeLinear int8": 60,
+      "activation DequantizeLinear int8": 60,
+      "activation QuantizeLinear uint8": 322,
+      "activation DequantizeLinear uint8": 493,
+      "parameter QuantizeLinear uint8": 171,
+      "parameter DequantizeLinear int32": 60
+    },
+    "initializers": {
+      "float32": 844,
+      "int8": 60,
+      "uint8": 493,
+      "int32": 120
+    },
+    "fp_bytes": 7588470,
+    "qdq_bytes": 8127731,
+    "packed_bytes": 3720373
+  },
+  "quantization_diagnostics": {
+    "/model/model.11/Resize": {
+      "scales": [
+        0.9999989867210388,
+        0.9999989867210388,
+        1.9999979734420776,
+        1.9999979734420776
+      ],
+      "effective_channels_for_128": 127
+    },
+    "/model/model.15/Resize": {
+      "scales": [
+        0.9999989867210388,
+        0.9999989867210388,
+        1.9999979734420776,
+        1.9999979734420776
+      ],
+      "effective_channels_for_128": 127
+    },
+    "output_step": 4.411087989807129,
+    "output_zero": 0,
+    "output_dtype": "uint8",
+    "fully_checked_conv_weights": 60
+  },
+  "jobs": {
+    "quant": {
+      "id": "jgjj1eneg",
+      "url": "https://workbench.aihub.qualcomm.com/jobs/jgjj1eneg/",
+      "version": "aihub-2026.12.11.0",
+      "options": "",
+      "device": "Device(name='Dragonwing RB3 Gen 2 Vision Kit', os='1.6', attributes=['os:qc_linux', 'framework:tflite', 'framework:onnx', 'vendor:qualcomm', 'abi:aarch64-oe-linux-gcc11', 'format:iot', 'chipset:qualcomm-qcs6490', 'chipset:qcs6490', 'chipset:qualcomm-dragonwing-qcs6490', 'hexagon:v68', 'soc-model:93', 'num-htp-cores:1', 'framework:qnn'])",
+      "date": "2026-12-16 11:58:57",
+      "success": true,
+      "status": "JobStatus\n---------\ncode    : SUCCESS\nmessage : \n",
+      "message": "",
+      "target": "mnlvdr01w",
+      "input": "{}",
+      "output": "{}"
+    },
+    "compile": {
+      "id": "jgz1wrdxp",
+      "url": "https://workbench.aihub.qualcomm.com/jobs/jgz1wrdxp/",
+      "version": "aihub-2026.12.11.0",
+      "options": "--target_runtime qnn_dlc --quantize_io --compute_unit npu",
+      "device": "Device(name='Dragonwing RB3 Gen 2 Vision Kit', os='1.6', attributes=['os:qc_linux', 'framework:tflite', 'framework:onnx', 'vendor:qualcomm', 'abi:aarch64-oe-linux-gcc11', 'format:iot', 'chipset:qualcomm-qcs6490', 'chipset:qcs6490', 'chipset:qualcomm-dragonwing-qcs6490', 'hexagon:v68', 'soc-model:93', 'num-htp-cores:1', 'framework:qnn'])",
+      "date": "2026-12-16 12:00:23",
+      "success": false,
+      "status": "JobStatus\n---------\ncode    : FAILED\nmessage : QNN ONNX EP converter: cannot capture the entire model, got 3 QNN-compatible subgraphs.\n\n",
+      "message": "QNN ONNX EP converter: cannot capture the entire model, got 3 QNN-compatible subgraphs.\n"
+    },
+    "ort_profile": {
+      "id": "jgdj0o1zg",
+      "url": "https://workbench.aihub.qualcomm.com/jobs/jgdj0o1zg/",
+      "version": "",
+      "options": "--compute_unit npu --onnx_options qnn_enable_htp_fp16_precision=0 --max_profiler_iterations 100 --max_profiler_time 600",
+      "device": "Device(name='Dragonwing RB3 Gen 2 Vision Kit', os='1.6', attributes=['os:qc_linux', 'framework:tflite', 'framework:onnx', 'vendor:qualcomm', 'abi:aarch64-oe-linux-gcc11', 'format:iot', 'chipset:qualcomm-qcs6490', 'chipset:qcs6490', 'chipset:qualcomm-dragonwing-qcs6490', 'hexagon:v68', 'soc-model:93', 'num-htp-cores:1', 'framework:qnn'])",
+      "date": "2026-12-16 12:02:14",
+      "success": false,
+      "status": "JobStatus\n---------\ncode    : FAILED\nmessage : Failed to profile the model: Non-zero status code returned while running QLinearConv node. Name:'/model/model.13/cv1/conv/Conv_token_143' Status Message: Input channels C is not equal to kernel channels * group. C: 255 kernel channels: 256 group: 1\n",
+      "message": "Failed to profile the model: Non-zero status code returned while running QLinearConv node. Name:'/model/model.13/cv1/conv/Conv_token_143' Status Message: Input channels C is not equal to kernel channels * group. C: 255 kernel channels: 256 group: 1"
+    }
+  },
+  "local_validation": {
+    "008259": {
+      "error": "[ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running QLinearConv node. Name:'/model/model.13/cv1/conv/Conv_token_143' Status Message: Input channels C is not equal to kernel channels * group. C: 255 kernel channels: 256 group: 1"
+    },
+    "003077": {
+      "error": "[ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running QLinearConv node. Name:'/model/model.13/cv1/conv/Conv_token_143' Status Message: Input channels C is not equal to kernel channels * group. C: 255 kernel channels: 256 group: 1"
+    },
+    "000762": {
+      "error": "[ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running QLinearConv node. Name:'/model/model.13/cv1/conv/Conv_token_143' Status Message: Input channels C is not equal to kernel channels * group. C: 255 kernel channels: 256 group: 1"
+    }
+  },
+  "device_log": "ort_profile_logs/jgdj0o1zg_runtime.log"
+}

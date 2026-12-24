@@ -1,2 +1,21 @@
--r environments/preprocessing.txt
+# Preprocessing and LCC
+numpy==2.5.5
+opencv-python==5.1.0.95
+PyYAML==6.0.4
+
+# Offline evaluation, preprocessing reports and notebook display
 pycocotools==2.0.10
+matplotlib==3.11.2
+pandas==3.1.2
+Pillow==13.0.0
+ipykernel==7.4.0
+
+# Detector entry points. Select the matching PyTorch wheel index for your platform.
+# Archived YOLOv5n training requires the CUDA 12.9 builds and original YOLOv5 checkout and hooks.
+torch==2.8.0
+torchvision==0.23.0
+torchmetrics==1.8.2
+tqdm==4.67.1
+
+# Use benchmarks/qualcomm_rb3/scripts/requirements-yolo.txt in a separate RB3
+# environment. It pins the headless OpenCV build and ONNX Runtime.

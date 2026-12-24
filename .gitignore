@@ -1,13 +1,37 @@
+# Python and tooling
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
-.venv*/
-/data/
-/runs/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Data, models, and generated artifacts
 *.pt
 *.pth
 *.onnx
-*.tflite
-*.zip
-*.rar
-.env
+*.engine
+*.ckpt
+*.safetensors
+datasets/**/images/
+datasets/**/frames/
+datasets/**/*.zip
+datasets/**/*.rar
+runs/
+outputs/
+artifacts/
+
+# Credentials and provider traces
+*.pem
+*.key
+.aws/
+.azure/
+.gcloud/
+secrets/
+credentials*
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

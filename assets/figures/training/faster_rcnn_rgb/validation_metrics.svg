@@ -1,0 +1,32 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 560'>
+<rect width='100%' height='100%' fill='white'/>
+<text x='480.0' y='32' text-anchor='middle' font-family='Arial' font-size='22' font-weight='700'>Faster R-CNN (RGB) laboratory validation</text>
+<line x1='90' y1='488.00' x2='924' y2='488.00' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='493.00' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>0</text>
+<line x1='90' y1='404.40' x2='924' y2='404.40' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='409.40' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>0.2268</text>
+<line x1='90' y1='320.80' x2='924' y2='320.80' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='325.80' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>0.4536</text>
+<line x1='90' y1='237.20' x2='924' y2='237.20' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='242.20' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>0.6804</text>
+<line x1='90' y1='153.60' x2='924' y2='153.60' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='158.60' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>0.9072</text>
+<line x1='90' y1='70.00' x2='924' y2='70.00' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='75.00' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>1.134</text>
+<line x1='90' y1='70' x2='90' y2='488' stroke='#334e68' stroke-width='1.5'/>
+<line x1='90' y1='488' x2='924' y2='488' stroke='#334e68' stroke-width='1.5'/>
+<text x='90.00' y='514' text-anchor='middle' font-family='Arial' font-size='13' fill='#52606d'>1</text>
+<text x='507.00' y='514' text-anchor='middle' font-family='Arial' font-size='13' fill='#52606d'>8</text>
+<text x='924.00' y='514' text-anchor='middle' font-family='Arial' font-size='13' fill='#52606d'>15</text>
+<polyline points='90.00,257.09 149.57,252.40 209.14,269.14 268.71,231.13 328.29,232.06 387.86,242.47 447.43,223.74 507.00,221.27 566.57,220.15 626.14,220.23 685.71,219.29 745.29,218.66 804.86,219.00 864.43,218.28 924.00,218.15' fill='none' stroke='#1f77b4' stroke-width='2.5'/>
+<line x1='90' y1='532' x2='114' y2='532' stroke='#1f77b4' stroke-width='3'/>
+<text x='120' y='537' font-family='Arial' font-size='13' fill='#243b53'>mAP</text>
+<polyline points='90.00,123.74 149.57,121.48 209.14,127.70 268.71,120.10 328.29,120.54 387.86,120.47 447.43,119.75 507.00,119.93 566.57,120.11 626.14,119.87 685.71,119.87 745.29,119.98 804.86,119.99 864.43,120.05 924.00,120.14' fill='none' stroke='#d95f02' stroke-width='2.5'/>
+<line x1='255' y1='532' x2='279' y2='532' stroke='#d95f02' stroke-width='3'/>
+<text x='285' y='537' font-family='Arial' font-size='13' fill='#243b53'>mAP@0.50</text>
+<polyline points='90.00,217.85 149.57,201.83 209.14,253.52 268.71,169.43 328.29,170.98 387.86,192.95 447.43,166.11 507.00,160.04 566.57,159.24 626.14,157.66 685.71,154.74 745.29,156.14 804.86,155.70 864.43,156.15 924.00,155.41' fill='none' stroke='#2ca02c' stroke-width='2.5'/>
+<line x1='420' y1='532' x2='444' y2='532' stroke='#2ca02c' stroke-width='3'/>
+<text x='450' y='537' font-family='Arial' font-size='13' fill='#243b53'>mAP@0.75</text>
+<text x='480.0' y='555' text-anchor='middle' font-family='Arial' font-size='14' fill='#243b53'>Epoch</text>
+<text x='18' y='280.0' text-anchor='middle' transform='rotate(-90 18 280.0)' font-family='Arial' font-size='14' fill='#243b53'>Recorded mAP</text>
+</svg>

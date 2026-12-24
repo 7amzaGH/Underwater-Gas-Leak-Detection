@@ -1,0 +1,7 @@
+dataset,model,roc_auc_delta,ap50_delta,ap75_delta,ap50_95_delta
+CoLMar,LCC,0.0,0.0,0.0,0.0
+CoLMar,YOLOv5n (Binary),0.0,0.0,0.0,0.0
+CoLMar,Faster R-CNN (Binary),0.0,0.0,0.0,0.0
+Cijevi,LCC,0.0,0.0,0.0,-2.7755575615628914e-17
+Cijevi,YOLOv5n (Binary),0.0,0.0,0.0,0.0
+Cijevi,Faster R-CNN (Binary),0.0,0.0,0.0,-1.1102230246251565e-16

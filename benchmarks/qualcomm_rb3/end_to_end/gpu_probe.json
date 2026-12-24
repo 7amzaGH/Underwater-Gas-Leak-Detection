@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"QnnGpu\": true, \"QnnTFLiteDelegate\": true, \"ai_edge_litert\": false, \"tflite_runtime\": false, \"config\": false}\n",
+  "stderr": ""
+}

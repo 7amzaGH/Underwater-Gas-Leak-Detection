@@ -1,0 +1,9 @@
+{
+  "representation": "binary",
+  "status": "protocol_only_unexecuted",
+  "input_channels": 1,
+  "mask_interpolation": "nearest",
+  "padding_value": 0,
+  "training_evidence": null,
+  "note": "Requires genuine binary training and validation; no completed binary training history is claimed."
+}

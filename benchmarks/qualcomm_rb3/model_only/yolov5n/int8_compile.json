@@ -1,0 +1,11 @@
+{
+  "id": "jgz1wrdxp",
+  "url": "https://workbench.aihub.qualcomm.com/jobs/jgz1wrdxp/",
+  "version": "aihub-2026.12.11.0",
+  "options": "--target_runtime qnn_dlc --quantize_io --compute_unit npu",
+  "device": "Device(name='Dragonwing RB3 Gen 2 Vision Kit', os='1.6', attributes=['os:qc_linux', 'framework:tflite', 'framework:onnx', 'vendor:qualcomm', 'abi:aarch64-oe-linux-gcc11', 'format:iot', 'chipset:qualcomm-qcs6490', 'chipset:qcs6490', 'chipset:qualcomm-dragonwing-qcs6490', 'hexagon:v68', 'soc-model:93', 'num-htp-cores:1', 'framework:qnn'])",
+  "date": "2026-12-16 12:00:23",
+  "success": false,
+  "status": "JobStatus\n---------\ncode    : FAILED\nmessage : QNN ONNX EP converter: cannot capture the entire model, got 3 QNN-compatible subgraphs.\n\n",
+  "message": "QNN ONNX EP converter: cannot capture the entire model, got 3 QNN-compatible subgraphs.\n"
+}

@@ -1,0 +1,11 @@
+{
+  "008259": {
+    "error": "[ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running QLinearConv node. Name:'/model/model.13/cv1/conv/Conv_token_143' Status Message: Input channels C is not equal to kernel channels * group. C: 255 kernel channels: 256 group: 1"
+  },
+  "003077": {
+    "error": "[ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running QLinearConv node. Name:'/model/model.13/cv1/conv/Conv_token_143' Status Message: Input channels C is not equal to kernel channels * group. C: 255 kernel channels: 256 group: 1"
+  },
+  "000762": {
+    "error": "[ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running QLinearConv node. Name:'/model/model.13/cv1/conv/Conv_token_143' Status Message: Input channels C is not equal to kernel channels * group. C: 255 kernel channels: 256 group: 1"
+  }
+}

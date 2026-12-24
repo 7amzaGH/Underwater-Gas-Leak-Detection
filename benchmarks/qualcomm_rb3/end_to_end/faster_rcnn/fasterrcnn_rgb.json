@@ -1,0 +1,188 @@
+{
+  "source": {
+    "model": "m2",
+    "checkpoint_sha256": "90e3b6ca9b1df45fbe820e691cd8eed4b501a777b43e46bba8dc542378cb8fa6",
+    "config_sha256": "1e81775a98361fbbad3d4260f25dc7495e8058f27c009edcbcda4f9931187801",
+    "architecture": "fasterrcnn_resnet50_fpn",
+    "device": "cpu",
+    "torch": "2.8.0+cpu",
+    "torchvision": "0.23.0+cpu",
+    "cuda": null,
+    "gpu": null,
+    "precision": "FP32",
+    "tf32": false,
+    "tta": false,
+    "settings": {
+      "box_score_thresh": 1e-06,
+      "box_nms_thresh": 0.5,
+      "box_detections_per_img": 100,
+      "rpn_nms_thresh": 0.7,
+      "rpn_pre_nms_top_n_test": 1000,
+      "rpn_post_nms_top_n_test": 1000,
+      "rpn_pre_nms_top_n_train": 2000,
+      "rpn_post_nms_top_n_train": 2000,
+      "min_size": 720,
+      "max_size": 1280
+    },
+    "timing_note": "ROI and RPN filtering/NMS are inside inference_ms"
+  },
+  "checkpoint_dtype": "torch.float32",
+  "parameters": 41352281,
+  "export": "fasterrcnn_rgb.onnx",
+  "sha256": "69f3ab579125f4ad807927f77924097edf51f9ace7933078c3b63080c5d84d35",
+  "opsets": {
+    "": 17
+  },
+  "inputs": [
+    [
+      "images",
+      "FLOAT",
+      [
+        1,
+        3,
+        720,
+        1280
+      ]
+    ]
+  ],
+  "outputs": [
+    [
+      "boxes",
+      "FLOAT",
+      [
+        "detections",
+        4
+      ]
+    ],
+    [
+      "labels",
+      "INT64",
+      [
+        "detections"
+      ]
+    ],
+    [
+      "scores",
+      "FLOAT",
+      [
+        "detections"
+      ]
+    ]
+  ],
+  "initializers": {
+    "FLOAT": 291
+  },
+  "operators": {
+    "Identity": 4,
+    "Constant": 636,
+    "Gather": 161,
+    "Sub": 20,
+    "Div": 35,
+    "ReduceMin": 6,
+    "Cast": 140,
+    "ReduceMax": 6,
+    "Reciprocal": 2,
+    "Mul": 57,
+    "Min": 5,
+    "Unsqueeze": 288,
+    "Floor": 3,
+    "Concat": 98,
+    "Shape": 136,
+    "Slice": 32,
+    "Resize": 4,
+    "Ceil": 2,
+    "ConstantOfShape": 32,
+    "Reshape": 95,
+    "Transpose": 19,
+    "Pad": 1,
+    "Conv": 76,
+    "BatchNormalization": 53,
+    "Relu": 56,
+    "MaxPool": 2,
+    "Add": 70,
+    "Range": 12,
+    "Expand": 16,
+    "Flatten": 8,
+    "Clip": 5,
+    "Exp": 4,
+    "TopK": 5,
+    "Sigmoid": 1,
+    "Split": 12,
+    "Squeeze": 21,
+    "Max": 4,
+    "GreaterOrEqual": 5,
+    "And": 2,
+    "NonZero": 8,
+    "ReduceProd": 2,
+    "Equal": 10,
+    "If": 2,
+    "NonMaxSuppression": 2,
+    "Sqrt": 1,
+    "Log": 1,
+    "RoiAlign": 4,
+    "Where": 4,
+    "ScatterElements": 4,
+    "Gemm": 4,
+    "Softmax": 1,
+    "Greater": 1
+  },
+  "checks": [
+    {
+      "mask": "Phase3_Preprocessing\\datasets\\VOC1LEAK_binary\\V0\\images\\val\\008259.png",
+      "shapes": [
+        [
+          5,
+          4
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "native_count": 5,
+      "count": 5,
+      "top_box_max_abs": 6.103515625e-05,
+      "top_score_abs": 1.3620592653751373e-08
+    },
+    {
+      "mask": "Phase3_Preprocessing\\datasets\\VOC1LEAK_binary\\V0\\images\\val\\003077.png",
+      "shapes": [
+        [
+          7,
+          4
+        ],
+        [
+          7
+        ],
+        [
+          7
+        ]
+      ],
+      "native_count": 7,
+      "count": 7,
+      "top_box_max_abs": 6.103515625e-05,
+      "top_score_abs": 7.130438461899757e-10
+    },
+    {
+      "mask": "Phase3_Preprocessing\\datasets\\VOC1LEAK_binary\\V0\\images\\val\\000762.png",
+      "shapes": [
+        [
+          8,
+          4
+        ],
+        [
+          8
+        ],
+        [
+          8
+        ]
+      ],
+      "native_count": 8,
+      "count": 8,
+      "top_box_max_abs": 9.1552734375e-05,
+      "top_score_abs": 3.4552067518234253e-07
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+    "dataset_id": "C",
+    "dataset_name": "CoLMar_EXT_v1",
+    "version": "1.0",
+    "source": {
+        "name": "Water and gas leak",
+        "url": "https://www.youtube.com/watch?v=2Zg01XE50uQ",
+        "video_sha256": "66d6bdbde61548707792ddcb685a986ad3ae628c63cf06610274f505782da13b",
+        "recordings": 1
+    },
+    "video_properties": {
+        "fps": 25,
+        "width": 320,
+        "height": 240,
+        "duration_seconds": 180.0,
+        "total_frames": 4500
+    },
+    "dataset_statistics": {
+        "total_images": 4500,
+        "positive_images": 2029,
+        "negative_images": 2471,
+        "first_positive_frame": 2032,
+        "last_positive_frame": 4060,
+        "positive_percentage": 45.08888888888889
+    },
+    "annotations": {
+        "tool": "CVAT",
+        "method": "Manual keyframes and temporal interpolation",
+        "classes": [
+            "leak"
+        ],
+        "cvat_keyframes": 57,
+        "formats": [
+            "CVAT XML",
+            "Pascal VOC",
+            "YOLO"
+        ],
+        "yolo_class_map": {
+            "leak": 0
+        },
+        "faster_rcnn_class_map": {
+            "leak": 1
+        }
+    },
+    "experimental_protocol": {
+        "usage": "External evaluation only",
+        "sampling": "All original frames",
+        "image_format": "PNG",
+        "resizing": false,
+        "augmentation": false,
+        "training": false,
+        "validation": false,
+        "exploratory_testing_before_freeze": true
+    },
+    "limitations": [
+        "Single video recording",
+        "Temporally correlated frames",
+        "Single annotator",
+        "Interpolated bounding boxes",
+        "Exact correspondence to Zhu et al. evaluation unverified",
+        "Redistribution permissions not verified"
+    ],
+    "integrity": {
+        "max_voc_coordinate_difference": 2.842170943040401e-14,
+        "max_yolo_coordinate_difference": 0.00024000000001933586
+    }
+}

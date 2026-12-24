@@ -1,0 +1,35 @@
+{
+  "groups": [
+    {
+      "index": 0,
+      "lr": 0.01,
+      "initial_lr": 0.01,
+      "momentum": 0.937,
+      "weight_decay": 0,
+      "nesterov": true,
+      "parameters": 60
+    },
+    {
+      "index": 1,
+      "lr": 0.01,
+      "initial_lr": 0.01,
+      "momentum": 0.937,
+      "weight_decay": 0.0005,
+      "nesterov": true,
+      "parameters": 60
+    },
+    {
+      "index": 2,
+      "lr": 0.01,
+      "initial_lr": 0.01,
+      "momentum": 0.937,
+      "weight_decay": 0.0,
+      "nesterov": true,
+      "parameters": 57
+    }
+  ],
+  "nominal_batch": 64,
+  "post_warmup_accumulation": 4,
+  "amp": true,
+  "optimizer": "SGD"
+}

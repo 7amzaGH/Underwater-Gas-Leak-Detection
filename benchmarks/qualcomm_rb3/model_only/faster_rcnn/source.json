@@ -1,0 +1,8 @@
+{
+  "model": "mqkkd2yvk",
+  "sha256": "69f3ab579125f4ad807927f77924097edf51f9ace7933078c3b63080c5d84d35",
+  "checkpoint": "90e3b6ca9b1df45fbe820e691cd8eed4b501a777b43e46bba8dc542378cb8fa6",
+  "bytes": 165956252,
+  "device": "Device(name='Dragonwing RB3 Gen 2 Vision Kit', os='1.6', attributes=['os:qc_linux', 'framework:tflite', 'framework:onnx', 'vendor:qualcomm', 'abi:aarch64-oe-linux-gcc11', 'format:iot', 'chipset:qualcomm-qcs6490', 'chipset:qcs6490', 'chipset:qualcomm-dragonwing-qcs6490', 'hexagon:v68', 'soc-model:93', 'num-htp-cores:1', 'framework:qnn'])",
+  "client": "0.61.0"
+}

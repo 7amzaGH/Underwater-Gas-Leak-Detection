@@ -1,11 +1,10 @@
 cff-version: 1.2.0
-message: "Cite the data records and associated manuscript when using this work."
-title: "Underwater Gas Leak Detection Using Binary Plume Masks"
-type: software
+title: Underwater Gas Leak Detection Using Binary Plume Masks
+message: Cite the manuscript using the title and authors below.
 authors:
   - family-names: Ghitri
     given-names: Hamza
   - family-names: Belgrana
     given-names: Fatima Zohra
-  - family-names: El hadj Mimoune
-    given-names: Mourad
+  - family-names: Mimoune
+    given-names: Mourad El hadj

@@ -1,0 +1,92 @@
+{
+    "dataset_id": "B",
+    "dataset_name": "Cijevi_EXT_v2",
+    "version": "2.0",
+    "source": {
+        "name": "Cijevi",
+        "platform": "Roboflow Universe",
+        "workspace": "boris-gasparovic",
+        "project": "cijevi",
+        "version": 2,
+        "url": "https://universe.roboflow.com/boris-gasparovic/cijevi",
+        "original_images": 2234,
+        "original_source_groups": 14
+    },
+    "selection_protocol": {
+        "method": "Selection of all available images from filename-derived source groups containing manually identified visible gas plumes, followed by manual cleaning and verification.",
+        "selected_source_groups": [
+            "1",
+            "2",
+            "3",
+            "dd",
+            "ff",
+            "katkrkl",
+            "katsr"
+        ],
+        "initial_selected_images": 1038,
+        "excluded_during_cleaning": 9,
+        "retained_images": 1029,
+        "class_balancing": false,
+        "random_negative_sampling": false,
+        "additional_augmentation": false,
+        "additional_resizing": false,
+        "additional_image_enhancement": false
+    },
+    "dataset_statistics": {
+        "total_images": 1029,
+        "positive_images": 155,
+        "negative_images": 874,
+        "bounding_boxes": 155,
+        "source_groups": 7,
+        "width": 640,
+        "height": 480
+    },
+    "annotations": {
+        "tool": "CVAT",
+        "method": "Manual rectangular bounding boxes",
+        "classes": [
+            "leak"
+        ],
+        "formats": [
+            "CVAT XML",
+            "Pascal VOC",
+            "YOLO"
+        ],
+        "yolo_class_map": {
+            "leak": 0
+        },
+        "faster_rcnn_class_map": {
+            "leak": 1
+        },
+        "negative_annotations": "Empty annotations",
+        "positive_definition": "Visible identifiable gas plume",
+        "negative_definition": "No visible identifiable gas plume"
+    },
+    "experimental_protocol": {
+        "usage": "External evaluation only",
+        "training": false,
+        "validation": false,
+        "evaluation_split": "test.txt",
+        "source_group_evaluation": true,
+        "recording_identity_verified": false
+    },
+    "integrity": {
+        "valid_images": 1029,
+        "unique_file_hashes": 1029,
+        "unique_pixel_hashes": 1029,
+        "exact_source_matches": 1029,
+        "max_voc_coordinate_difference": 5.684341886080802e-14,
+        "max_yolo_coordinate_difference": 0.00040000000007012204
+    },
+    "limitations": [
+        "Filename-derived source groups are not verified independent recordings",
+        "Original recording frame rates and timestamps are unavailable",
+        "Source frame identifiers contain gaps",
+        "Images within source groups may be temporally correlated",
+        "Only source groups containing identified leaks were selected",
+        "Annotations were produced by a single annotator",
+        "Exact duplicate checks do not exclude all transformed near-duplicates",
+        "Specific exclusion reasons for removed images were not recorded",
+        "The reconstructed dataset differs from the original 500-image benchmark"
+    ]
+}

@@ -1,0 +1,5 @@
+{
+  "best_epoch": 48,
+  "selection_metric": "common_map",
+  "map": 0.7606478333473206
+}

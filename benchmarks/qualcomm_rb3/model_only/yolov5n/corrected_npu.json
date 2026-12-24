@@ -1,0 +1,28 @@
+{
+  "source": "mn1z67jy4",
+  "device": "Device(name='Dragonwing RB3 Gen 2 Vision Kit', os='1.6', attributes=['os:qc_linux', 'framework:tflite', 'framework:onnx', 'vendor:qualcomm', 'abi:aarch64-oe-linux-gcc11', 'format:iot', 'chipset:qualcomm-qcs6490', 'chipset:qcs6490', 'chipset:qualcomm-dragonwing-qcs6490', 'hexagon:v68', 'soc-model:93', 'num-htp-cores:1', 'framework:qnn'])",
+  "jobs": {
+    "npu": {
+      "options": "--compute_unit npu --onnx_options qnn_enable_htp_fp16_precision=1 --max_profiler_iterations 100 --max_profiler_time 600",
+      "model": "mn1z67jy4",
+      "id": "jpxwe19l5",
+      "url": "https://workbench.aihub.qualcomm.com/jobs/jpxwe19l5/",
+      "status": "JobStatus\n---------\ncode    : SUCCESS\nmessage : \n",
+      "message": "",
+      "success": true,
+      "done": true
+    },
+    "npu_validation": {
+      "options": "--compute_unit npu --onnx_options qnn_enable_htp_fp16_precision=1",
+      "model": "mn1z67jy4",
+      "id": "jg96948qg",
+      "url": "https://workbench.aihub.qualcomm.com/jobs/jg96948qg/",
+      "status": "JobStatus\n---------\ncode    : SUCCESS\nmessage : \n",
+      "message": "",
+      "success": true,
+      "done": true
+    }
+  },
+  "supersedes": "jprz1eq05",
+  "dataset": "d2nvx30m7"
+}

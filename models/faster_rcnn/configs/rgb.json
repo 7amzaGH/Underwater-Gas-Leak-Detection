@@ -1,7 +1,7 @@
 {
-  "experiment_id": "faster_rcnn_rgb",
+  "experiment_id": "M2_FRCNN_RGB_AUG_S42",
   "representation": "RGB",
-  "dataset_root": "SET_BY_TRAINER",
+  "dataset_root": "datasets/VOC1LEAK",
   "dataset_version": "VOC1LEAK_corrected_v1",
   "architecture": "fasterrcnn_resnet50_fpn",
   "pretrained_weights": "COCO_V1",

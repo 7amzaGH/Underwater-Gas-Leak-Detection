@@ -1,0 +1,12 @@
+{
+  "id": "jp4z8vk2g",
+  "url": "https://workbench.aihub.qualcomm.com/jobs/jp4z8vk2g/",
+  "model": "mqkkd2yvk",
+  "date": "2026-12-16 12:22:31",
+  "options": "--target_runtime tflite --compute_unit gpu --truncate_64bit_io --truncate_64bit_tensors",
+  "status": "JobStatus\n---------\ncode    : FAILED\nmessage : Dynamic shape 'rois' input ((None, 4)) is not supported for RoiAlign layer : .model/roi_heads/box_roi_pool/RoiAlign\n",
+  "message": "Dynamic shape 'rois' input ((None, 4)) is not supported for RoiAlign layer : .model/roi_heads/box_roi_pool/RoiAlign",
+  "version": "aihub-2026.12.11.0",
+  "success": false,
+  "complete": true
+}

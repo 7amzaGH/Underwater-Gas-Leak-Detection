@@ -1,0 +1,14 @@
+dataset,model,images,positives,same_membership,ground_truth_differences
+Laboratory,Faster R-CNN (Binary),1725,1725,True,0
+Laboratory,LCC,1725,1725,True,0
+Laboratory,YOLOv5n (Binary),1725,1725,True,0
+CoLMar,Faster R-CNN,4500,2029,True,0
+CoLMar,Faster R-CNN (Binary),4500,2029,True,0
+CoLMar,LCC,4500,2029,True,0
+CoLMar,YOLOv5n,4500,2029,True,0
+CoLMar,YOLOv5n (Binary),4500,2029,True,0
+Cijevi,Faster R-CNN,1029,155,True,0
+Cijevi,Faster R-CNN (Binary),1029,155,True,0
+Cijevi,LCC,1029,155,True,0
+Cijevi,YOLOv5n,1029,155,True,0
+Cijevi,YOLOv5n (Binary),1029,155,True,0

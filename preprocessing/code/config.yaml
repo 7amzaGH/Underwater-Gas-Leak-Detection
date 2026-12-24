@@ -1,0 +1,23 @@
+pipeline: V0
+algorithm:
+  grayscale: 8-bit OpenCV RGB-to-gray conversion
+  clahe_clip_limit: 1.5
+  clahe_tile_grid: [16, 16]
+  percentile: 85
+  threshold_operator: strict greater-than
+  opening:
+    kernel: rectangle
+    size: [3, 3]
+    erosions: 5
+    dilations: 5
+  closing:
+    kernel: rectangle
+    size: [3, 3]
+    dilations: 1
+    erosions: 1
+  resolution: native
+  interpolation: nearest-neighbour for binary masks
+output:
+  format: PNG
+  compression: lossless
+  values: [0, 255]

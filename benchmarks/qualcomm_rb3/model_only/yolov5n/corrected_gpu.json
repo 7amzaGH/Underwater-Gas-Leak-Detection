@@ -1,0 +1,28 @@
+{
+  "source": "mn1z67jy4",
+  "device": "Device(name='Dragonwing RB3 Gen 2 Vision Kit', os='1.6', attributes=['os:qc_linux', 'framework:tflite', 'framework:onnx', 'vendor:qualcomm', 'abi:aarch64-oe-linux-gcc11', 'format:iot', 'chipset:qualcomm-qcs6490', 'chipset:qcs6490', 'chipset:qualcomm-dragonwing-qcs6490', 'hexagon:v68', 'soc-model:93', 'num-htp-cores:1', 'framework:qnn'])",
+  "jobs": {
+    "gpu": {
+      "options": "--tflite_delegates qnn-gpu --tflite_options qnn_gpu_precision=kGpuFp16 --max_profiler_iterations 100 --max_profiler_time 600",
+      "model": "mmr6ypv8x",
+      "id": "jgojevkk5",
+      "url": "https://workbench.aihub.qualcomm.com/jobs/jgojevkk5/",
+      "status": "JobStatus\n---------\ncode    : SUCCESS\nmessage : \n",
+      "message": "",
+      "success": true,
+      "done": true
+    },
+    "gpu_validation": {
+      "options": "--tflite_delegates qnn-gpu --tflite_options qnn_gpu_precision=kGpuFp16",
+      "model": "mmr6ypv8x",
+      "id": "j57qvdorp",
+      "url": "https://workbench.aihub.qualcomm.com/jobs/j57qvdorp/",
+      "status": "JobStatus\n---------\ncode    : SUCCESS\nmessage : \n",
+      "message": "",
+      "success": true,
+      "done": true
+    }
+  },
+  "supersedes": "jp1rqex85",
+  "dataset": "d704z60e2"
+}

@@ -1,0 +1,7 @@
+dataset,model,threshold,R_at_1pct,achieved_FPR,score_protocol
+Cijevi,YOLOv5n (Binary),0.564903,0.9354838709677419,0.008009153318077833,metrics.classification(primary)
+Cijevi,Faster R-CNN (Binary),0.495616,0.9483870967741935,0.009153318077803174,metrics.classification(primary)
+CoLMar,YOLOv5n (Binary),0.414764,0.9812715623459832,0.009712666936463,metrics.classification(primary)
+CoLMar,Faster R-CNN (Binary),0.414248,0.9773287333661902,0.00809388911371911,metrics.classification(primary)
+Laboratory,YOLOv5n (Binary),,0.0,,metrics.classification(primary)
+Laboratory,Faster R-CNN (Binary),,0.0,,metrics.classification(primary)

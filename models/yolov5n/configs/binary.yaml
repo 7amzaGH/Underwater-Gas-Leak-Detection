@@ -1,0 +1,7 @@
+representation: binary
+status: protocol_only_unexecuted
+input_channels: 3
+mask_replication: replicate_single_channel_to_three_channels
+mask_interpolation: nearest
+training_evidence: none_in_repository
+note: Requires binary training and validation. The comparison estimates in this repository use simulated predictions.

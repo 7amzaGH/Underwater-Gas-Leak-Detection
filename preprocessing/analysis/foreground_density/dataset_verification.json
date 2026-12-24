@@ -1,0 +1,17 @@
+{
+  "archive": "E:/datasest/VOC1LEAK.zip",
+  "split": "VOC1LEAK/Imagesets/Main/test.txt",
+  "split_sha256": "70df50c32eb7717be083d8aaa4055efe994a2d63ac6b0a423fd8dd832ddd07a0",
+  "verified_images": 1725,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "opencv_threads": 1,
+  "known_recording_images": 403,
+  "verified_against": [
+    "M1 dataset_manifest.json",
+    "M2 dataset_manifest.json",
+    "M2 dataset_info.json"
+  ]
+}

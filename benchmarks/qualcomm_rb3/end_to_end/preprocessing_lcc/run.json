@@ -1,0 +1,16 @@
+{
+  "mode": "v0_lcc",
+  "opencv": "5.1.0",
+  "numpy": "2.5.5",
+  "cv_threads": 1,
+  "opencl": false,
+  "batch": 1,
+  "training": null,
+  "threads_env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  }
+}

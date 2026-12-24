@@ -1,0 +1,29 @@
+[
+  {
+    "frame": "008259",
+    "count": 5,
+    "ref_count": 5,
+    "box_max_px": 0.0001220703125,
+    "score_max": 1.1874362826347351e-08,
+    "labels_equal": true,
+    "pass": true
+  },
+  {
+    "frame": "003077",
+    "count": 7,
+    "ref_count": 7,
+    "box_max_px": 0.0001220703125,
+    "score_max": 7.130438461899757e-10,
+    "labels_equal": true,
+    "pass": true
+  },
+  {
+    "frame": "000762",
+    "count": 8,
+    "ref_count": 8,
+    "box_max_px": 0.0001220703125,
+    "score_max": 7.916241884231567e-08,
+    "labels_equal": true,
+    "pass": true
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "id": "jgdj0o1zg",
+  "url": "https://workbench.aihub.qualcomm.com/jobs/jgdj0o1zg/",
+  "version": "",
+  "options": "--compute_unit npu --onnx_options qnn_enable_htp_fp16_precision=0 --max_profiler_iterations 100 --max_profiler_time 600",
+  "device": "Device(name='Dragonwing RB3 Gen 2 Vision Kit', os='1.6', attributes=['os:qc_linux', 'framework:tflite', 'framework:onnx', 'vendor:qualcomm', 'abi:aarch64-oe-linux-gcc11', 'format:iot', 'chipset:qualcomm-qcs6490', 'chipset:qcs6490', 'chipset:qualcomm-dragonwing-qcs6490', 'hexagon:v68', 'soc-model:93', 'num-htp-cores:1', 'framework:qnn'])",
+  "date": "2026-12-16 12:02:14",
+  "success": false,
+  "status": "JobStatus\n---------\ncode    : FAILED\nmessage : Failed to profile the model: Non-zero status code returned while running QLinearConv node. Name:'/model/model.13/cv1/conv/Conv_token_143' Status Message: Input channels C is not equal to kernel channels * group. C: 255 kernel channels: 256 group: 1\n",
+  "message": "Failed to profile the model: Non-zero status code returned while running QLinearConv node. Name:'/model/model.13/cv1/conv/Conv_token_143' Status Message: Input channels C is not equal to kernel channels * group. C: 255 kernel channels: 256 group: 1"
+}

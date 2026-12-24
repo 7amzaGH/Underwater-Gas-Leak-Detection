@@ -1,0 +1,4676 @@
+[
+  {
+    "id": "001741",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 19,
+    "box": [
+      913,
+      269,
+      1086,
+      629
+    ]
+  },
+  {
+    "id": "006820",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 28,
+    "box": [
+      849,
+      381,
+      1018,
+      720
+    ]
+  },
+  {
+    "id": "001823",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 11,
+    "components": 15,
+    "box": [
+      505,
+      376,
+      868,
+      665
+    ]
+  },
+  {
+    "id": "008601",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 11,
+    "box": [
+      815,
+      430,
+      989,
+      658
+    ]
+  },
+  {
+    "id": "007381",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 21,
+    "box": [
+      830,
+      427,
+      1007,
+      655
+    ]
+  },
+  {
+    "id": "004616",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 11,
+    "box": [
+      323,
+      325,
+      868,
+      720
+    ]
+  },
+  {
+    "id": "006386",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 29,
+    "box": [
+      548,
+      336,
+      780,
+      710
+    ]
+  },
+  {
+    "id": "000715",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      620,
+      382,
+      860,
+      711
+    ]
+  },
+  {
+    "id": "004216",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      513,
+      333,
+      756,
+      707
+    ]
+  },
+  {
+    "id": "004190",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 5,
+    "components": 14,
+    "box": [
+      588,
+      347,
+      800,
+      709
+    ]
+  },
+  {
+    "id": "006381",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 21,
+    "box": [
+      454,
+      338,
+      859,
+      709
+    ]
+  },
+  {
+    "id": "005083",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      865,
+      374,
+      975,
+      658
+    ]
+  },
+  {
+    "id": "005723",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      330,
+      329,
+      779,
+      720
+    ]
+  },
+  {
+    "id": "002821",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 29,
+    "box": [
+      229,
+      380,
+      360,
+      621
+    ]
+  },
+  {
+    "id": "005960",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 32,
+    "box": [
+      550,
+      340,
+      774,
+      707
+    ]
+  },
+  {
+    "id": "000148",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      555,
+      377,
+      779,
+      696
+    ]
+  },
+  {
+    "id": "007852",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 30,
+    "box": [
+      634,
+      341,
+      864,
+      696
+    ]
+  },
+  {
+    "id": "001300",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 20,
+    "box": [
+      506,
+      378,
+      765,
+      681
+    ]
+  },
+  {
+    "id": "007394",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 16,
+    "box": [
+      822,
+      420,
+      991,
+      685
+    ]
+  },
+  {
+    "id": "005822",
+    "dataset": "Laboratory",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 12,
+    "box": [
+      330,
+      360,
+      830,
+      720
+    ]
+  },
+  {
+    "id": "001038",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 18,
+    "box": [
+      544,
+      382,
+      795,
+      710
+    ]
+  },
+  {
+    "id": "003229",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 18,
+    "box": [
+      468,
+      363,
+      809,
+      689
+    ]
+  },
+  {
+    "id": "002228",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 23,
+    "box": [
+      486,
+      370,
+      802,
+      687
+    ]
+  },
+  {
+    "id": "000896",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 19,
+    "box": [
+      443,
+      373,
+      729,
+      709
+    ]
+  },
+  {
+    "id": "000570",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 14,
+    "box": [
+      576,
+      384,
+      925,
+      702
+    ]
+  },
+  {
+    "id": "005148",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      538,
+      360,
+      742,
+      690
+    ]
+  },
+  {
+    "id": "006085",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 34,
+    "box": [
+      572,
+      339,
+      846,
+      709
+    ]
+  },
+  {
+    "id": "008522",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 13,
+    "box": [
+      801,
+      435,
+      992,
+      686
+    ]
+  },
+  {
+    "id": "008145",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 21,
+    "box": [
+      766,
+      389,
+      995,
+      673
+    ]
+  },
+  {
+    "id": "003882",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 18,
+    "box": [
+      558,
+      337,
+      766,
+      706
+    ]
+  },
+  {
+    "id": "006150",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 29,
+    "box": [
+      610,
+      332,
+      855,
+      711
+    ]
+  },
+  {
+    "id": "004952",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 11,
+    "box": [
+      381,
+      330,
+      818,
+      709
+    ]
+  },
+  {
+    "id": "002920",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 19,
+    "box": [
+      915,
+      373,
+      1089,
+      630
+    ]
+  },
+  {
+    "id": "000312",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 15,
+    "box": [
+      589,
+      377,
+      755,
+      699
+    ]
+  },
+  {
+    "id": "004614",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 9,
+    "box": [
+      377,
+      350,
+      876,
+      712
+    ]
+  },
+  {
+    "id": "002359",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 25,
+    "box": [
+      390,
+      376,
+      846,
+      694
+    ]
+  },
+  {
+    "id": "008063",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 1,
+    "components": 28,
+    "box": [
+      850,
+      370,
+      1012,
+      720
+    ]
+  },
+  {
+    "id": "005212",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 15,
+    "box": [
+      541,
+      368,
+      773,
+      690
+    ]
+  },
+  {
+    "id": "006319",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 24,
+    "box": [
+      387,
+      334,
+      745,
+      720
+    ]
+  },
+  {
+    "id": "003582",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 21,
+    "box": [
+      509,
+      373,
+      912,
+      702
+    ]
+  },
+  {
+    "id": "000104",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      904,
+      282,
+      1024,
+      608
+    ]
+  },
+  {
+    "id": "006574",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 16,
+    "box": [
+      455,
+      366,
+      810,
+      710
+    ]
+  },
+  {
+    "id": "007506",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 16,
+    "box": [
+      446,
+      324,
+      865,
+      720
+    ]
+  },
+  {
+    "id": "006006",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 36,
+    "box": [
+      554,
+      343,
+      822,
+      709
+    ]
+  },
+  {
+    "id": "004407",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 21,
+    "box": [
+      477,
+      357,
+      733,
+      716
+    ]
+  },
+  {
+    "id": "003975",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 18,
+    "box": [
+      573,
+      360,
+      813,
+      705
+    ]
+  },
+  {
+    "id": "002671",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 23,
+    "box": [
+      928,
+      268,
+      1090,
+      629
+    ]
+  },
+  {
+    "id": "004352",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 20,
+    "box": [
+      507,
+      350,
+      757,
+      711
+    ]
+  },
+  {
+    "id": "001572",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 18,
+    "box": [
+      501,
+      373,
+      714,
+      677
+    ]
+  },
+  {
+    "id": "001715",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 20,
+    "box": [
+      433,
+      375,
+      766,
+      675
+    ]
+  },
+  {
+    "id": "006255",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 25,
+    "box": [
+      485,
+      347,
+      705,
+      713
+    ]
+  },
+  {
+    "id": "001959",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 19,
+    "box": [
+      483,
+      377,
+      1162,
+      676
+    ]
+  },
+  {
+    "id": "007946",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 34,
+    "box": [
+      629,
+      338,
+      825,
+      698
+    ]
+  },
+  {
+    "id": "006456",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      462,
+      363,
+      784,
+      707
+    ]
+  },
+  {
+    "id": "001455",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 23,
+    "box": [
+      871,
+      268,
+      1119,
+      461
+    ]
+  },
+  {
+    "id": "005626",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      446,
+      335,
+      851,
+      688
+    ]
+  },
+  {
+    "id": "005241",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 12,
+    "components": 19,
+    "box": [
+      511,
+      358,
+      781,
+      691
+    ]
+  },
+  {
+    "id": "007288",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 19,
+    "box": [
+      541,
+      346,
+      869,
+      689
+    ]
+  },
+  {
+    "id": "002576",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 28,
+    "box": [
+      465,
+      376,
+      836,
+      699
+    ]
+  },
+  {
+    "id": "005403",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 23,
+    "box": [
+      497,
+      333,
+      759,
+      685
+    ]
+  },
+  {
+    "id": "006847",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 28,
+    "box": [
+      825,
+      381,
+      1018,
+      720
+    ]
+  },
+  {
+    "id": "006727",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 16,
+    "box": [
+      466,
+      352,
+      839,
+      710
+    ]
+  },
+  {
+    "id": "001123",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      405,
+      376,
+      878,
+      709
+    ]
+  },
+  {
+    "id": "004882",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 11,
+    "box": [
+      449,
+      351,
+      869,
+      709
+    ]
+  },
+  {
+    "id": "007324",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 13,
+    "box": [
+      436,
+      357,
+      869,
+      720
+    ]
+  },
+  {
+    "id": "002435",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 20,
+    "box": [
+      180,
+      369,
+      879,
+      698
+    ]
+  },
+  {
+    "id": "007232",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 22,
+    "box": [
+      430,
+      333,
+      804,
+      720
+    ]
+  },
+  {
+    "id": "007731",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 28,
+    "box": [
+      895,
+      374,
+      1045,
+      720
+    ]
+  },
+  {
+    "id": "001464",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 20,
+    "box": [
+      536,
+      376,
+      733,
+      677
+    ]
+  },
+  {
+    "id": "005435",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 16,
+    "box": [
+      328,
+      333,
+      809,
+      720
+    ]
+  },
+  {
+    "id": "003145",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 13,
+    "box": [
+      500,
+      268,
+      1132,
+      689
+    ]
+  },
+  {
+    "id": "008350",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 22,
+    "box": [
+      606,
+      349,
+      877,
+      696
+    ]
+  },
+  {
+    "id": "003722",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 24,
+    "box": [
+      510,
+      374,
+      757,
+      703
+    ]
+  },
+  {
+    "id": "004739",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 14,
+    "box": [
+      350,
+      345,
+      844,
+      705
+    ]
+  },
+  {
+    "id": "000729",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 21,
+    "box": [
+      523,
+      379,
+      898,
+      691
+    ]
+  },
+  {
+    "id": "004281",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      574,
+      346,
+      799,
+      707
+    ]
+  },
+  {
+    "id": "008450",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 15,
+    "box": [
+      807,
+      429,
+      992,
+      659
+    ]
+  },
+  {
+    "id": "004185",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 20,
+    "box": [
+      590,
+      344,
+      780,
+      707
+    ]
+  },
+  {
+    "id": "000413",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 16,
+    "box": [
+      939,
+      378,
+      1179,
+      720
+    ]
+  },
+  {
+    "id": "004556",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      397,
+      350,
+      864,
+      717
+    ]
+  },
+  {
+    "id": "002775",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 22,
+    "box": [
+      243,
+      376,
+      374,
+      636
+    ]
+  },
+  {
+    "id": "005881",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 8,
+    "box": [
+      330,
+      341,
+      866,
+      720
+    ]
+  },
+  {
+    "id": "000488",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 19,
+    "box": [
+      617,
+      384,
+      883,
+      712
+    ]
+  },
+  {
+    "id": "000926",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 13,
+    "box": [
+      540,
+      371,
+      946,
+      713
+    ]
+  },
+  {
+    "id": "005686",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 11,
+    "box": [
+      489,
+      319,
+      885,
+      689
+    ]
+  },
+  {
+    "id": "000713",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      579,
+      382,
+      896,
+      712
+    ]
+  },
+  {
+    "id": "002718",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 23,
+    "box": [
+      928,
+      268,
+      1072,
+      630
+    ]
+  },
+  {
+    "id": "003539",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 20,
+    "box": [
+      516,
+      379,
+      749,
+      703
+    ]
+  },
+  {
+    "id": "004033",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      582,
+      343,
+      742,
+      709
+    ]
+  },
+  {
+    "id": "008260",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 33,
+    "box": [
+      608,
+      352,
+      875,
+      697
+    ]
+  },
+  {
+    "id": "000240",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 13,
+    "box": [
+      539,
+      378,
+      767,
+      699
+    ]
+  },
+  {
+    "id": "005335",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 15,
+    "box": [
+      471,
+      346,
+      773,
+      690
+    ]
+  },
+  {
+    "id": "003692",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 20,
+    "box": [
+      440,
+      377,
+      815,
+      704
+    ]
+  },
+  {
+    "id": "007841",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 30,
+    "box": [
+      652,
+      342,
+      850,
+      697
+    ]
+  },
+  {
+    "id": "005825",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 12,
+    "box": [
+      489,
+      351,
+      826,
+      688
+    ]
+  },
+  {
+    "id": "005951",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 31,
+    "box": [
+      597,
+      338,
+      751,
+      708
+    ]
+  },
+  {
+    "id": "008006",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 30,
+    "box": [
+      834,
+      369,
+      1012,
+      720
+    ]
+  },
+  {
+    "id": "004096",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 18,
+    "box": [
+      505,
+      352,
+      747,
+      705
+    ]
+  },
+  {
+    "id": "001750",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 13,
+    "box": [
+      432,
+      373,
+      788,
+      675
+    ]
+  },
+  {
+    "id": "002317",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 29,
+    "box": [
+      472,
+      375,
+      890,
+      699
+    ]
+  },
+  {
+    "id": "006625",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 22,
+    "box": [
+      424,
+      352,
+      828,
+      713
+    ]
+  },
+  {
+    "id": "007452",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 20,
+    "box": [
+      433,
+      346,
+      818,
+      720
+    ]
+  },
+  {
+    "id": "007011",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 30,
+    "box": [
+      592,
+      347,
+      833,
+      703
+    ]
+  },
+  {
+    "id": "003473",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 25,
+    "box": [
+      927,
+      270,
+      1166,
+      641
+    ]
+  },
+  {
+    "id": "006958",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 29,
+    "box": [
+      841,
+      382,
+      1018,
+      720
+    ]
+  },
+  {
+    "id": "001207",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 21,
+    "box": [
+      929,
+      270,
+      1071,
+      630
+    ]
+  },
+  {
+    "id": "007625",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      586,
+      371,
+      910,
+      694
+    ]
+  },
+  {
+    "id": "002009",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 18,
+    "box": [
+      500,
+      378,
+      913,
+      675
+    ]
+  },
+  {
+    "id": "005532",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 23,
+    "box": [
+      521,
+      342,
+      758,
+      685
+    ]
+  },
+  {
+    "id": "002964",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 20,
+    "box": [
+      521,
+      369,
+      790,
+      688
+    ]
+  },
+  {
+    "id": "000029",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 18,
+    "box": [
+      904,
+      282,
+      1137,
+      720
+    ]
+  },
+  {
+    "id": "005000",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 18,
+    "box": [
+      866,
+      372,
+      980,
+      656
+    ]
+  },
+  {
+    "id": "001893",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 18,
+    "box": [
+      447,
+      374,
+      774,
+      674
+    ]
+  },
+  {
+    "id": "004805",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 11,
+    "box": [
+      349,
+      345,
+      902,
+      715
+    ]
+  },
+  {
+    "id": "003290",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 21,
+    "box": [
+      461,
+      377,
+      861,
+      688
+    ]
+  },
+  {
+    "id": "001298",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 20,
+    "box": [
+      932,
+      378,
+      1104,
+      633
+    ]
+  },
+  {
+    "id": "003834",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 23,
+    "box": [
+      233,
+      373,
+      833,
+      711
+    ]
+  },
+  {
+    "id": "007147",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 25,
+    "box": [
+      589,
+      345,
+      756,
+      696
+    ]
+  },
+  {
+    "id": "003051",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 19,
+    "box": [
+      520,
+      375,
+      814,
+      689
+    ]
+  },
+  {
+    "id": "008330",
+    "dataset": "Laboratory",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 23,
+    "box": [
+      815,
+      431,
+      1025,
+      659
+    ]
+  },
+  {
+    "id": "dd_000139",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      0,
+      0,
+      86,
+      82
+    ]
+  },
+  {
+    "id": "2_000076",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      395,
+      360,
+      437,
+      405
+    ]
+  },
+  {
+    "id": "3_000045",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      502,
+      67,
+      538,
+      93
+    ]
+  },
+  {
+    "id": "2_000063",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      275,
+      25,
+      293,
+      44
+    ]
+  },
+  {
+    "id": "3_000004",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 14,
+    "box": [
+      528,
+      0,
+      584,
+      24
+    ]
+  },
+  {
+    "id": "katsr_000016",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 23,
+    "box": [
+      461,
+      392,
+      530,
+      480
+    ]
+  },
+  {
+    "id": "ff_000074",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      380,
+      6,
+      640,
+      160
+    ]
+  },
+  {
+    "id": "ff_000152",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      189,
+      435,
+      204,
+      447
+    ]
+  },
+  {
+    "id": "3_000042",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 11,
+    "box": [
+      512,
+      0,
+      582,
+      25
+    ]
+  },
+  {
+    "id": "katsr_000018",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 15,
+    "box": [
+      315,
+      330,
+      415,
+      468
+    ]
+  },
+  {
+    "id": "katkrkl_000022",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      380,
+      137,
+      429,
+      167
+    ]
+  },
+  {
+    "id": "dd_000137",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 7,
+    "box": [
+      566,
+      214,
+      638,
+      257
+    ]
+  },
+  {
+    "id": "katsr_000280",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      261,
+      26,
+      299,
+      44
+    ]
+  },
+  {
+    "id": "katkrkl_000018",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 6,
+    "box": [
+      310,
+      0,
+      416,
+      15
+    ]
+  },
+  {
+    "id": "dd_000104",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 6,
+    "box": [
+      600,
+      179,
+      634,
+      205
+    ]
+  },
+  {
+    "id": "dd_000052",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 6,
+    "box": [
+      383,
+      104,
+      480,
+      140
+    ]
+  },
+  {
+    "id": "2_000241",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      384,
+      0,
+      502,
+      35
+    ]
+  },
+  {
+    "id": "2_000061",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 0,
+    "box": null
+  },
+  {
+    "id": "ff_000089",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 0,
+    "box": null
+  },
+  {
+    "id": "ff_000041",
+    "dataset": "Cijevi",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      468,
+      433,
+      485,
+      462
+    ]
+  },
+  {
+    "id": "ff_000009",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      0,
+      154,
+      83
+    ]
+  },
+  {
+    "id": "dd_000092",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      294,
+      347,
+      427,
+      480
+    ]
+  },
+  {
+    "id": "1_000052",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 7,
+    "box": [
+      599,
+      133,
+      632,
+      152
+    ]
+  },
+  {
+    "id": "ff_000134",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 6,
+    "box": [
+      97,
+      80,
+      146,
+      159
+    ]
+  },
+  {
+    "id": "dd_000048",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 7,
+    "box": [
+      427,
+      154,
+      472,
+      172
+    ]
+  },
+  {
+    "id": "3_000019",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 6,
+    "box": [
+      510,
+      0,
+      578,
+      24
+    ]
+  },
+  {
+    "id": "dd_000058",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 6,
+    "box": [
+      425,
+      125,
+      468,
+      160
+    ]
+  },
+  {
+    "id": "dd_000072",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 9,
+    "box": [
+      353,
+      154,
+      463,
+      189
+    ]
+  },
+  {
+    "id": "katkrkl_000193",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 8,
+    "box": [
+      418,
+      121,
+      504,
+      156
+    ]
+  },
+  {
+    "id": "katsr_000037",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      165,
+      85,
+      185,
+      115
+    ]
+  },
+  {
+    "id": "katkrkl_000175",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      298,
+      61,
+      519,
+      135
+    ]
+  },
+  {
+    "id": "dd_000078",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      305,
+      133,
+      402,
+      165
+    ]
+  },
+  {
+    "id": "dd_000154",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      369,
+      0,
+      571,
+      157
+    ]
+  },
+  {
+    "id": "dd_000111",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 6,
+    "box": [
+      552,
+      166,
+      589,
+      189
+    ]
+  },
+  {
+    "id": "dd_000123",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      401,
+      146,
+      455,
+      169
+    ]
+  },
+  {
+    "id": "dd_000126",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      488,
+      0,
+      572,
+      35
+    ]
+  },
+  {
+    "id": "2_000139",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      306,
+      459,
+      322,
+      471
+    ]
+  },
+  {
+    "id": "ff_000088",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      172,
+      0,
+      188,
+      10
+    ]
+  },
+  {
+    "id": "katsr_000077",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      319,
+      130,
+      393,
+      182
+    ]
+  },
+  {
+    "id": "katsr_000131",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      489,
+      216,
+      566,
+      288
+    ]
+  },
+  {
+    "id": "ff_000032",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      500,
+      473,
+      511,
+      480
+    ]
+  },
+  {
+    "id": "2_000114",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      402,
+      0,
+      500,
+      131
+    ]
+  },
+  {
+    "id": "2_000010",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      537,
+      260,
+      558,
+      279
+    ]
+  },
+  {
+    "id": "ff_000110",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      303,
+      409,
+      329,
+      440
+    ]
+  },
+  {
+    "id": "2_000283",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      307,
+      0,
+      400,
+      98
+    ]
+  },
+  {
+    "id": "katsr_000267",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 0,
+    "box": null
+  },
+  {
+    "id": "katkrkl_000232",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 8,
+    "box": [
+      427,
+      111,
+      482,
+      145
+    ]
+  },
+  {
+    "id": "ff_000097",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      374,
+      400,
+      386,
+      414
+    ]
+  },
+  {
+    "id": "2_000255",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      173,
+      378,
+      188,
+      394
+    ]
+  },
+  {
+    "id": "2_000137",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      395,
+      401,
+      408,
+      416
+    ]
+  },
+  {
+    "id": "3_000053",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 8,
+    "box": [
+      534,
+      0,
+      586,
+      17
+    ]
+  },
+  {
+    "id": "katkrkl_000054",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      498,
+      47,
+      539,
+      76
+    ]
+  },
+  {
+    "id": "3_000001",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 12,
+    "box": [
+      360,
+      66,
+      454,
+      186
+    ]
+  },
+  {
+    "id": "2_000097",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      275,
+      247,
+      289,
+      260
+    ]
+  },
+  {
+    "id": "katsr_000069",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 7,
+    "box": [
+      143,
+      161,
+      167,
+      183
+    ]
+  },
+  {
+    "id": "dd_000003",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 13,
+    "box": [
+      377,
+      73,
+      463,
+      104
+    ]
+  },
+  {
+    "id": "3_000071",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 8,
+    "box": [
+      387,
+      189,
+      494,
+      264
+    ]
+  },
+  {
+    "id": "katsr_000187",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      322,
+      294,
+      365,
+      328
+    ]
+  },
+  {
+    "id": "katsr_000147",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 0,
+    "box": null
+  },
+  {
+    "id": "katkrkl_000163",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      389,
+      140,
+      425,
+      160
+    ]
+  },
+  {
+    "id": "1_000086",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 13,
+    "box": [
+      88,
+      0,
+      113,
+      14
+    ]
+  },
+  {
+    "id": "ff_000026",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      592,
+      320,
+      640,
+      352
+    ]
+  },
+  {
+    "id": "katkrkl_000218",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 12,
+    "box": [
+      168,
+      0,
+      201,
+      23
+    ]
+  },
+  {
+    "id": "1_000112",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      77,
+      187,
+      98,
+      205
+    ]
+  },
+  {
+    "id": "dd_000013",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      609,
+      175,
+      640,
+      199
+    ]
+  },
+  {
+    "id": "dd_000158",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 12,
+    "box": [
+      382,
+      157,
+      417,
+      199
+    ]
+  },
+  {
+    "id": "1_000063",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 8,
+    "box": [
+      336,
+      331,
+      379,
+      352
+    ]
+  },
+  {
+    "id": "2_000062",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      281,
+      382,
+      297,
+      399
+    ]
+  },
+  {
+    "id": "katsr_000241",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 0,
+    "box": null
+  },
+  {
+    "id": "ff_000060",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      377,
+      0,
+      451,
+      41
+    ]
+  },
+  {
+    "id": "1_000176",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      18,
+      0,
+      39,
+      21
+    ]
+  },
+  {
+    "id": "katsr_000011",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 21,
+    "box": [
+      448,
+      428,
+      497,
+      475
+    ]
+  },
+  {
+    "id": "3_000086",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      537,
+      219,
+      580,
+      249
+    ]
+  },
+  {
+    "id": "katkrkl_000168",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 8,
+    "box": [
+      504,
+      0,
+      568,
+      21
+    ]
+  },
+  {
+    "id": "katkrkl_000038",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      504,
+      0,
+      587,
+      17
+    ]
+  },
+  {
+    "id": "katkrkl_000132",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 14,
+    "box": [
+      423,
+      167,
+      465,
+      197
+    ]
+  },
+  {
+    "id": "katsr_000019",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 17,
+    "box": [
+      302,
+      371,
+      375,
+      480
+    ]
+  },
+  {
+    "id": "katsr_000106",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 0,
+    "box": null
+  },
+  {
+    "id": "katkrkl_000223",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      488,
+      0,
+      571,
+      23
+    ]
+  },
+  {
+    "id": "1_000222",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      0,
+      297,
+      164
+    ]
+  },
+  {
+    "id": "katsr_000195",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      245,
+      0,
+      281,
+      16
+    ]
+  },
+  {
+    "id": "2_000223",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      396,
+      0,
+      424,
+      14
+    ]
+  },
+  {
+    "id": "1_000213",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      0,
+      227,
+      222,
+      402
+    ]
+  },
+  {
+    "id": "2_000278",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 9,
+    "box": [
+      308,
+      0,
+      370,
+      86
+    ]
+  },
+  {
+    "id": "katsr_000049",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 0,
+    "box": null
+  },
+  {
+    "id": "dd_000034",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 7,
+    "box": [
+      575,
+      0,
+      640,
+      47
+    ]
+  },
+  {
+    "id": "2_000021",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      120,
+      449,
+      131,
+      461
+    ]
+  },
+  {
+    "id": "katkrkl_000095",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 12,
+    "box": [
+      396,
+      236,
+      455,
+      283
+    ]
+  },
+  {
+    "id": "2_000209",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 11,
+    "box": [
+      149,
+      44,
+      300,
+      74
+    ]
+  },
+  {
+    "id": "katkrkl_000024",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 11,
+    "box": [
+      464,
+      0,
+      521,
+      16
+    ]
+  },
+  {
+    "id": "3_000134",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 8,
+    "box": [
+      387,
+      115,
+      477,
+      153
+    ]
+  },
+  {
+    "id": "1_000008",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 6,
+    "box": [
+      248,
+      382,
+      279,
+      397
+    ]
+  },
+  {
+    "id": "ff_000147",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      516,
+      432,
+      533,
+      446
+    ]
+  },
+  {
+    "id": "katsr_000217",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      50,
+      0,
+      106,
+      16
+    ]
+  },
+  {
+    "id": "ff_000052",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      360,
+      442,
+      372,
+      453
+    ]
+  },
+  {
+    "id": "dd_000028",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 9,
+    "box": [
+      185,
+      0,
+      317,
+      78
+    ]
+  },
+  {
+    "id": "katsr_000235",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 0,
+    "box": null
+  },
+  {
+    "id": "dd_000094",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      334,
+      67,
+      513,
+      120
+    ]
+  },
+  {
+    "id": "3_000137",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      0,
+      0,
+      97,
+      192
+    ]
+  },
+  {
+    "id": "katkrkl_000075",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      554,
+      0,
+      579,
+      18
+    ]
+  },
+  {
+    "id": "katsr_000276",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      274,
+      28,
+      307,
+      49
+    ]
+  },
+  {
+    "id": "1_000022",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      70,
+      215,
+      87,
+      233
+    ]
+  },
+  {
+    "id": "katkrkl_000116",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 6,
+    "box": [
+      428,
+      203,
+      443,
+      221
+    ]
+  },
+  {
+    "id": "3_000111",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 9,
+    "box": [
+      335,
+      118,
+      379,
+      153
+    ]
+  },
+  {
+    "id": "katkrkl_000068",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      501,
+      0,
+      584,
+      17
+    ]
+  },
+  {
+    "id": "ff_000151",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      453,
+      218,
+      485,
+      258
+    ]
+  },
+  {
+    "id": "katsr_000172",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      285,
+      453,
+      307,
+      475
+    ]
+  },
+  {
+    "id": "dd_000163",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 12,
+    "box": [
+      144,
+      0,
+      200,
+      23
+    ]
+  },
+  {
+    "id": "dd_000181",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 10,
+    "box": [
+      404,
+      144,
+      460,
+      168
+    ]
+  },
+  {
+    "id": "1_000186",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 0,
+    "box": null
+  },
+  {
+    "id": "katkrkl_000197",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 11,
+    "box": [
+      384,
+      115,
+      478,
+      152
+    ]
+  },
+  {
+    "id": "ff_000046",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      364,
+      124,
+      375,
+      136
+    ]
+  },
+  {
+    "id": "katsr_000097",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      345,
+      367,
+      356,
+      379
+    ]
+  },
+  {
+    "id": "2_000185",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      168,
+      0,
+      198,
+      22
+    ]
+  },
+  {
+    "id": "katsr_000002",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 22,
+    "box": [
+      300,
+      262,
+      351,
+      360
+    ]
+  },
+  {
+    "id": "2_000175",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      365,
+      448,
+      382,
+      462
+    ]
+  },
+  {
+    "id": "2_000044",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 9,
+    "box": [
+      98,
+      202,
+      123,
+      219
+    ]
+  },
+  {
+    "id": "1_000136",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      80,
+      0,
+      96,
+      8
+    ]
+  },
+  {
+    "id": "katsr_000252",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 1,
+    "box": [
+      80,
+      0,
+      112,
+      8
+    ]
+  },
+  {
+    "id": "1_000227",
+    "dataset": "Cijevi",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 6,
+    "box": [
+      79,
+      387,
+      232,
+      480
+    ]
+  },
+  {
+    "id": "frame_001919",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      57,
+      52,
+      240
+    ]
+  },
+  {
+    "id": "frame_000268",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      61,
+      39,
+      240
+    ]
+  },
+  {
+    "id": "frame_002643",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      81,
+      52,
+      240
+    ]
+  },
+  {
+    "id": "frame_003361",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      73,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_002243",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      91,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_000554",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 1,
+    "components": 3,
+    "box": [
+      0,
+      56,
+      47,
+      240
+    ]
+  },
+  {
+    "id": "frame_001767",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      69,
+      52,
+      240
+    ]
+  },
+  {
+    "id": "frame_002636",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      80,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_001781",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      60,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_004182",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      68,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_003315",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      72,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_003843",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      70,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_001197",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      0,
+      60,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_002218",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      91,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_001169",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      59,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_002066",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 2,
+    "components": 5,
+    "box": [
+      0,
+      82,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_002201",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      99,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_003589",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      72,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_003346",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      71,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_003033",
+    "dataset": "CoLMar",
+    "phase": "warmup",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      69,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_000842",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      59,
+      49,
+      240
+    ]
+  },
+  {
+    "id": "frame_001850",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      61,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_000091",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 6,
+    "box": [
+      0,
+      114,
+      33,
+      240
+    ]
+  },
+  {
+    "id": "frame_004408",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      60,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_002047",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      69,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_001367",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      0,
+      66,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_002131",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      96,
+      52,
+      240
+    ]
+  },
+  {
+    "id": "frame_001196",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      0,
+      60,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_001124",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      57,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_002302",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      101,
+      52,
+      240
+    ]
+  },
+  {
+    "id": "frame_002108",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      110,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_003340",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      71,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_001914",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      57,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_001159",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      61,
+      50,
+      240
+    ]
+  },
+  {
+    "id": "frame_004458",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      66,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_003308",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      71,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_004310",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      67,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_002792",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 1,
+    "components": 2,
+    "box": [
+      0,
+      78,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_003975",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      67,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_001342",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      84,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_001229",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      56,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_004274",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      64,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_004334",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      67,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_003129",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      68,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_000733",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      51,
+      48,
+      240
+    ]
+  },
+  {
+    "id": "frame_002364",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      99,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_002284",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      92,
+      52,
+      240
+    ]
+  },
+  {
+    "id": "frame_004430",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      65,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_003280",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      71,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_000980",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      70,
+      52,
+      240
+    ]
+  },
+  {
+    "id": "frame_002604",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      81,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_003880",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      69,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_000195",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      0,
+      60,
+      37,
+      240
+    ]
+  },
+  {
+    "id": "frame_002002",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 1,
+    "components": 3,
+    "box": [
+      0,
+      65,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_001596",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      69,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_000239",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 7,
+    "box": [
+      0,
+      75,
+      39,
+      240
+    ]
+  },
+  {
+    "id": "frame_001637",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      58,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_001776",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      58,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_000152",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 7,
+    "box": [
+      0,
+      112,
+      32,
+      240
+    ]
+  },
+  {
+    "id": "frame_000680",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      0,
+      52,
+      49,
+      240
+    ]
+  },
+  {
+    "id": "frame_002712",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      80,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_003731",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      74,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_000321",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      61,
+      44,
+      240
+    ]
+  },
+  {
+    "id": "frame_003552",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      70,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_001395",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      57,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_003572",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      70,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_002560",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      85,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_003739",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      74,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_003688",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      71,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_003865",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 4,
+    "components": 3,
+    "box": [
+      0,
+      70,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_003398",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      70,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_000455",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      59,
+      45,
+      240
+    ]
+  },
+  {
+    "id": "frame_003818",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      70,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_001076",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      56,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_000439",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      66,
+      44,
+      240
+    ]
+  },
+  {
+    "id": "frame_000567",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      53,
+      46,
+      240
+    ]
+  },
+  {
+    "id": "frame_001723",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      0,
+      80,
+      52,
+      240
+    ]
+  },
+  {
+    "id": "frame_004119",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      69,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_002749",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      91,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_002390",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      92,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_004157",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      68,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_001806",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      61,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_003224",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      68,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_000587",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      59,
+      48,
+      240
+    ]
+  },
+  {
+    "id": "frame_002975",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      70,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_001002",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      68,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_002894",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      72,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_001529",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 1,
+    "components": 3,
+    "box": [
+      0,
+      68,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_000040",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 7,
+    "box": [
+      0,
+      104,
+      33,
+      240
+    ]
+  },
+  {
+    "id": "frame_002633",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      80,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_004079",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      62,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_002493",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      85,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_001674",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      59,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_003478",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      72,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_001941",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      58,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_001557",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      82,
+      52,
+      240
+    ]
+  },
+  {
+    "id": "frame_003066",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      70,
+      57,
+      240
+    ]
+  },
+  {
+    "id": "frame_004225",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      66,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_000052",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 1,
+    "components": 8,
+    "box": [
+      0,
+      104,
+      32,
+      240
+    ]
+  },
+  {
+    "id": "frame_003167",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      72,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_001450",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      68,
+      51,
+      240
+    ]
+  },
+  {
+    "id": "frame_003029",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      69,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_002691",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      77,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_004015",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      68,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_002162",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      174,
+      0,
+      247,
+      153
+    ]
+  },
+  {
+    "id": "frame_002234",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      99,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_000403",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      53,
+      44,
+      240
+    ]
+  },
+  {
+    "id": "frame_003442",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      71,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_002465",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 1,
+    "components": 2,
+    "box": [
+      0,
+      85,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_003949",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      68,
+      55,
+      240
+    ]
+  },
+  {
+    "id": "frame_000901",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      59,
+      49,
+      240
+    ]
+  },
+  {
+    "id": "frame_003644",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 5,
+    "box": [
+      0,
+      74,
+      54,
+      240
+    ]
+  },
+  {
+    "id": "frame_000893",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      59,
+      50,
+      240
+    ]
+  },
+  {
+    "id": "frame_000631",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      59,
+      47,
+      240
+    ]
+  },
+  {
+    "id": "frame_000278",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      62,
+      39,
+      240
+    ]
+  },
+  {
+    "id": "frame_000532",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      53,
+      47,
+      240
+    ]
+  },
+  {
+    "id": "frame_002877",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      91,
+      56,
+      240
+    ]
+  },
+  {
+    "id": "frame_002943",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 2,
+    "box": [
+      0,
+      70,
+      53,
+      240
+    ]
+  },
+  {
+    "id": "frame_000779",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 3,
+    "box": [
+      0,
+      60,
+      49,
+      240
+    ]
+  },
+  {
+    "id": "frame_001288",
+    "dataset": "CoLMar",
+    "phase": "measured",
+    "pixel_mismatches": 0,
+    "components": 4,
+    "box": [
+      0,
+      84,
+      49,
+      240
+    ]
+  },
+  {
+    "id": "008259",
+    "dataset": "Laboratory",
+    "phase": "validation",
+    "pixel_mismatches": 0,
+    "components": 27,
+    "box": [
+      627,
+      332,
+      957,
+      696
+    ]
+  },
+  {
+    "id": "003077",
+    "dataset": "Laboratory",
+    "phase": "validation",
+    "pixel_mismatches": 0,
+    "components": 21,
+    "box": [
+      242,
+      286,
+      367,
+      621
+    ]
+  },
+  {
+    "id": "000762",
+    "dataset": "Laboratory",
+    "phase": "validation",
+    "pixel_mismatches": 0,
+    "components": 18,
+    "box": [
+      501,
+      375,
+      1059,
+      700
+    ]
+  }
+]

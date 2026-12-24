@@ -1,0 +1,29 @@
+[
+  {
+    "frame": "008259",
+    "count": 100,
+    "xywh_max_px": 0.00067138671875,
+    "confidence_max": 3.5762786865234375e-07,
+    "ref_count": 100,
+    "top_error_px": 0.0,
+    "pass": true
+  },
+  {
+    "frame": "003077",
+    "count": 100,
+    "xywh_max_px": 0.00048828125,
+    "confidence_max": 2.384185791015625e-07,
+    "ref_count": 100,
+    "top_error_px": 0.0,
+    "pass": true
+  },
+  {
+    "frame": "000762",
+    "count": 100,
+    "xywh_max_px": 0.0006103515625,
+    "confidence_max": 4.76837158203125e-07,
+    "ref_count": 100,
+    "top_error_px": 0.0,
+    "pass": true
+  }
+]

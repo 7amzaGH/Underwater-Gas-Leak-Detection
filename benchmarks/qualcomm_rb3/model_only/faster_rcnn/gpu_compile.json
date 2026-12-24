@@ -1,0 +1,12 @@
+{
+  "id": "jp1r3ey75",
+  "url": "https://workbench.aihub.qualcomm.com/jobs/jp1r3ey75/",
+  "model": "mqkkd2yvk",
+  "date": "2026-12-16 12:21:16",
+  "options": "--target_runtime tflite --compute_unit gpu",
+  "status": "JobStatus\n---------\ncode    : FAILED\nmessage : Must use --truncate_64bit_io when output tensors have type int64.\n",
+  "message": "Must use --truncate_64bit_io when output tensors have type int64.",
+  "version": "aihub-2026.12.11.0",
+  "success": false,
+  "complete": true
+}

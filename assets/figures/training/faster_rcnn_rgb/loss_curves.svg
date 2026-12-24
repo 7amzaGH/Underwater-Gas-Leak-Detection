@@ -1,0 +1,38 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 560'>
+<rect width='100%' height='100%' fill='white'/>
+<text x='480.0' y='32' text-anchor='middle' font-family='Arial' font-size='22' font-weight='700'>Faster R-CNN (RGB) training loss</text>
+<line x1='90' y1='488.00' x2='924' y2='488.00' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='493.00' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>0</text>
+<line x1='90' y1='404.40' x2='924' y2='404.40' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='409.40' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>0.02041</text>
+<line x1='90' y1='320.80' x2='924' y2='320.80' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='325.80' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>0.04082</text>
+<line x1='90' y1='237.20' x2='924' y2='237.20' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='242.20' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>0.06122</text>
+<line x1='90' y1='153.60' x2='924' y2='153.60' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='158.60' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>0.08163</text>
+<line x1='90' y1='70.00' x2='924' y2='70.00' stroke='#d9e2ec' stroke-width='1'/>
+<text x='78' y='75.00' text-anchor='end' font-family='Arial' font-size='13' fill='#52606d'>0.102</text>
+<line x1='90' y1='70' x2='90' y2='488' stroke='#334e68' stroke-width='1.5'/>
+<line x1='90' y1='488' x2='924' y2='488' stroke='#334e68' stroke-width='1.5'/>
+<text x='90.00' y='514' text-anchor='middle' font-family='Arial' font-size='13' fill='#52606d'>1</text>
+<text x='507.00' y='514' text-anchor='middle' font-family='Arial' font-size='13' fill='#52606d'>8</text>
+<text x='924.00' y='514' text-anchor='middle' font-family='Arial' font-size='13' fill='#52606d'>15</text>
+<polyline points='90.00,100.96 149.57,199.29 209.14,221.97 268.71,230.96 328.29,236.20 387.86,243.38 447.43,274.80 507.00,278.27 566.57,277.29 626.14,280.14 685.71,278.68 745.29,280.23 804.86,283.35 864.43,284.65 924.00,283.78' fill='none' stroke='#1f77b4' stroke-width='2.5'/>
+<line x1='90' y1='532' x2='114' y2='532' stroke='#1f77b4' stroke-width='3'/>
+<text x='120' y='537' font-family='Arial' font-size='13' fill='#243b53'>total loss</text>
+<polyline points='90.00,377.06 149.57,406.31 209.14,412.92 268.71,414.45 328.29,415.74 387.86,417.01 447.43,424.11 507.00,425.12 566.57,424.96 626.14,425.78 685.71,425.49 745.29,425.62 804.86,426.29 864.43,427.39 924.00,427.10' fill='none' stroke='#d95f02' stroke-width='2.5'/>
+<line x1='255' y1='532' x2='279' y2='532' stroke='#d95f02' stroke-width='3'/>
+<text x='285' y='537' font-family='Arial' font-size='13' fill='#243b53'>classifier</text>
+<polyline points='90.00,221.77 149.57,286.82 209.14,302.41 268.71,309.52 328.29,313.51 387.86,319.25 447.43,342.73 507.00,345.05 566.57,344.31 626.14,346.30 685.71,344.94 745.29,346.34 804.86,348.72 864.43,348.99 924.00,348.43' fill='none' stroke='#2ca02c' stroke-width='2.5'/>
+<line x1='420' y1='532' x2='444' y2='532' stroke='#2ca02c' stroke-width='3'/>
+<text x='450' y='537' font-family='Arial' font-size='13' fill='#243b53'>box regression</text>
+<polyline points='90.00,484.69 149.57,486.84 209.14,487.01 268.71,487.02 328.29,486.95 387.86,487.00 447.43,487.15 507.00,487.29 566.57,487.26 626.14,487.21 685.71,487.27 745.29,487.29 804.86,487.37 864.43,487.25 924.00,487.23' fill='none' stroke='#9467bd' stroke-width='2.5'/>
+<line x1='585' y1='532' x2='609' y2='532' stroke='#9467bd' stroke-width='3'/>
+<text x='615' y='537' font-family='Arial' font-size='13' fill='#243b53'>objectness</text>
+<polyline points='90.00,481.43 149.57,483.33 209.14,483.63 268.71,483.98 328.29,484.00 387.86,484.12 447.43,484.80 507.00,484.80 566.57,484.76 626.14,484.85 685.71,484.97 745.29,484.98 804.86,484.97 864.43,485.02 924.00,485.02' fill='none' stroke='#8c564b' stroke-width='2.5'/>
+<line x1='750' y1='532' x2='774' y2='532' stroke='#8c564b' stroke-width='3'/>
+<text x='780' y='537' font-family='Arial' font-size='13' fill='#243b53'>RPN box regression</text>
+<text x='480.0' y='555' text-anchor='middle' font-family='Arial' font-size='14' fill='#243b53'>Epoch</text>
+<text x='18' y='280.0' text-anchor='middle' transform='rotate(-90 18 280.0)' font-family='Arial' font-size='14' fill='#243b53'>Recorded loss</text>
+</svg>
