@@ -233,6 +233,8 @@ Ghitri, H., Belgrana, F. Z., and El hadj Mimoune, M. *Underwater Gas Leak Detect
 
 ### Software License
 
-See the [citation metadata](CITATION.cff). The original project software is licensed under GNU GPL version 3 only (GPL-3.0-only). The [repository license file](LICENSE) includes the full GPLv3 text and upstream notices for YOLOv5 v7.0 (GPLv3) and Torchvision v0.23.0 (BSD-3-Clause).
+See the [citation metadata](CITATION.cff). The original project software is licensed under GNU GPL version 3 only (GPL-3.0-only). See the [full GPLv3 text](LICENSE) and the [third-party notices](THIRD_PARTY_NOTICES.md) for the applicable upstream terms and attribution.
+
+Datasets, annotations, third-party imagery, research figures, other research materials, and Qualcomm benchmark materials are excluded from the GPL-3.0-only grant for original software. Existing upstream licenses continue to apply to separately licensed items. Dataset and imagery reuse is subject to the applicable source terms. Disclosure and redistribution of Qualcomm benchmark materials require separate clearance. This repository grants no CC BY 4.0 license for research materials.
 
 
