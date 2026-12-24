@@ -25,7 +25,7 @@ Hamza Ghitri · Fatima Zohra Belgrana · Mourad El hadj Mimoune
   <a href="models/lcc/README.md"><img src="https://img.shields.io/badge/Baseline-LCC-4B5563" alt="LCC"></a>
   <a href="https://doi.org/10.5281/zenodo.25297680"><img src="https://img.shields.io/badge/Zenodo-Cijevi-1683A8" alt="Zenodo Cijevi"></a>
   <a href="https://doi.org/10.5281/zenodo.25301263"><img src="https://img.shields.io/badge/Zenodo-CoLMar-1683A8" alt="Zenodo CoLMar"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/7amzaGH/Underwater-Gas-Leak-Detection" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-green.svg" alt="License"></a>
 </p>
 
 </div>
